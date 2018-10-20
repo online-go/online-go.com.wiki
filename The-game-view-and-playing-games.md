@@ -3,7 +3,7 @@
 The game view gives you access to anything needed to actually play a game.
 - The **goban** is where you make your [moves](#making-moves)
 - The **play controls** shows whose turn it is and holds buttons for different [move options](#playing-games)
-- **players** shows you who playes which color, the clocks, …
+- **players** shows you who playes which color, how much time each player has left to play and how many stones each player has captured. The komi is shown besides the captures as well.
 - The **action bar** allow you to [review past moves](#reviewing-past-moves)
 - The [game chat](#chat) where you can talk to your opponents and spectators
 - On the far right is an [additional action bar](#additional-game-actions)
