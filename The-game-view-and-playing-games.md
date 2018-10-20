@@ -2,9 +2,9 @@
 
 The game view gives you access to anything needed to actually play a game.
 - The **goban** is where you make your [moves](#making-moves)
-- The **play controls** shows whose turn it is and holds buttons for different [move options](#making-moves)
+- The **play controls** shows whose turn it is and holds buttons for different [move options](#playing-games)
 - **players** shows you who playes which color, the clocks, …
-- The **action bar** allow you to [review past moves](#Reviewing-past-moves)
+- The **action bar** allow you to [review past moves](#reviewing-past-moves)
 - The [game chat](#chat) where you can talk to your opponents and spectators
 - On the far right is an additional action bar
 
@@ -25,7 +25,7 @@ You can change these behaviors in your [settings](https://online-go.com/settings
 Passing
 -------
 
-When it's your move, you have the option of passing instead of placing a stone. Note that when both players pass, this signals the end of the game and the players enter the [stone removal phase](#stone_removal_phase).
+When it's your move, you have the option of passing instead of placing a stone. Note that when both players pass, this signals the end of the game and the players enter the [stone removal phase](#stone-removal-phase).
 
 To pass, click the **Pass** button, as seen on the above.
 
@@ -78,7 +78,6 @@ Your message will appear in the chat area above, and can be seen by your opponen
 If you are a spectator, your messages will only be visible to other spectators until the end of the game (at which point the players will be able to see your messages as well). 
 
 Chat messages are saved with the game, so even if you leave and come back you will be able to see all messages anyone has written. 
-
 
 Analyze a game
 ==============
@@ -145,3 +144,10 @@ Stone removal phase
 Scoring
 -------
 <!-- TODO -->
+
+Additional Game Actions
+=======================
+
+On the right of the game view is a column of buttons. If you move the cursor over the doc expands to
+![Right Doc](https://ogs-forums.s3.dualstack.us-east-1.amazonaws.com/original/2X/1/147e3b882314de29ae49fa360a2743c466991c7d.png)
+
