@@ -218,6 +218,7 @@ Fork game
 ---------
 
 >> TODO link to create a game / fork game page <<
+
 Game forking is when you start playing a game from a particular board position. So for instance, if you want to start playing a game starting at a particular move from another game, you can click this button to challenge another player or the computer. When the game begins, you will start at the same position you were looking at when you clicked **Fork game**
 
 Call moderator
