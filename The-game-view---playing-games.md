@@ -1,0 +1,139 @@
+![Game view](https://files.readme.io/4qgz4t4NTjyuYyjHuaHw_game_screen.png)
+
+Playing games
+=============
+
+Making moves
+------------
+
+Dy default all you need to do when playing a normal **live** or **blitz** game is click on the board to make a move.
+
+When playing a **correspondence** game however the default move mode is to place your stone and then confirm your placement by hitting "**Submit Move**"
+
+![Confirmation Button](https://files.readme.io/QqZmVcomS3WQgOIKpwok_submit_move.png)
+
+You can change these behaviors in your [settings](https://online-go.com/settings).
+
+Passing
+-------
+
+When it's your move, you have the option of passing instead of placing a stone. Note that when both players pass, this signals the end of the game and the players enter the [stone removal phase](#stone_removal_phase).
+
+To pass, click the **Pass** button, as seen on the above.
+
+Resigning or Canceling a game
+-----------------------------
+
+If you are confident you have lost, it''s not necessary (or even courteous) to play out the game until the end. You may resign from a game by clicking the **Resign** icon, which is the last icon located on the right side of the screen.
+If the game is just getting started but for some reason you are unhappy with your opponent, you can also **Cancel Game** a game within the first few moves, this is done in the same way a resign is done, but the result of the game will not be counted against you or your opponent, the game is effectively annulled.
+
+You can cancel the game if the **Cancel Game** button is shown. It replaces the **Resign** button for the first few moves of the game.
+
+:grey_exclamation: A canceled game will be shown as lost game in your game history, but it will not change your rating.
+
+Requesting and granting an undo
+-------------------------------
+
+If you've made a mistake, you can request an Undo to your last move. To do this, click the **Undo** button above the chat area (Note, this button will only be visible when it's **not** your turn)
+
+![undo button](https://files.readme.io/NXcfm8ESRiGzlJ4TMZhw_undo.png)
+
+If your opponent has made a mistake and clicked the undo button, then you will see the option to accept the undo
+
+![accept undo button](https://files.readme.io/xnDp8kc1TJuoDLgzOtnb_undo_accept.png)
+
+Clicking **Accept Undo** will undo the last move made. If you don't want to accept the undo request you can place a stone or pass as normal. 
+
+:grey_exclamation: there is no obligation to accept a undo request.  
+
+Pausing and resuming a game
+---------------------------
+
+If you need to pause the game for any reason, clicking the **Pause** button will stop the game clock. Note that this only pauses the clock, the game can still be played normally if you'd like.
+
+When the game is paused, both players will see a **Resume** button which they can click to resume the clocks.
+
+![Resume button](https://files.readme.io/ENnMCHcpQJij8a8ipMfk_resume.png)
+
+:exclamation: Either player can resume the game at any point, so you should always let your opponent know the reason for the pause and let them know how long you intend to pause for, as they may not allow the pause and thus resume the game.
+
+<a name="chat"></a>Chatting with your opponent and spectators
+=============================================================
+
+To talk to your opponent simply enter the message in the area where it says "**Say hi!**" and hit enter.
+
+Your message will appear in the chat area above, and can be seen by your opponent and any spectators which may be watching the game.
+
+<a name="malkovich-chat"></a>If you click on the **Chat** button. The button will change its color to green and will read **Malkovich**. While in malkovich mode, your messages will be hidden from your opponent until the game ends. After the game ended you can read all malkovich messages your opponent had written and your opponent can read yours. Spectators can see your malkovich messages even in an ongoing game.
+>>SCREENSHOT OF THE CHAT IN MALKOVICH MODE HERE<<
+
+If you are a spectator, your messages will only be visible to other spectators until the end of the game (at which point the players will be able to see your messages as well). 
+
+Chat messages are saved with the game, so even if you leave and come back you will be able to see all messages anyone has written. 
+
+
+Analyze a game
+==============
+
+Reviewing past moves
+--------------------
+
+To see past moves in a game you can use the turn navigation arrows found at the bottom of the board. 
+
+From left to right the icons perform the following actions <br>
+<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/fast-backward.svg" height="16"> Go to the begin of the game <br>
+<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/backward.svg" height="16"> Go 10 moves backward <br>
+<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/step-backward.svg" height="16"> Go to the move before <br>
+<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/play.svg" height="16"> Auto-play the game from here on and <img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/pause.svg" height="16"> stop the replay. You can change the time between moves on your [settings page](https://online-go.com/settings). <br>
+<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/step-forward.svg" height="16"> Go 1 move forward <br>
+<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/forward.svg" height="16"> Go 10 moves forward <br>
+<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/fast-forward.svg" height="16"> Go to the last move made.
+
+You can move back to the move a stone was played by pressing shift while clicking on the stone.
+
+You can use the arrow keys on your keyboard. The left and right key will navigate you 1 move back and forth. 
+
+Explore variations
+----------------
+
+:grey_exclamation: *In an ongoing game, this feature is only available to the players if **In-game analysis** is not disabled for the game. After the game this feature is always enabled.*
+
+Clicking the **Analyze game** button will put you into a game analysis mode where you can freely explore variations of the game. It will also open up the **move tree** which looks something like this
+![move tree](https://files.readme.io/fGGk1QXhSuenTQ603G8R_gametree.png)
+
+This display shows you where you are in the game. You can click on any of the moves in this tree to go to that move and show you what state the game was in when it was made. You can freely "place" stones on the board to explore different variations and see how things play out.
+
+You can move between variations by using the up and down keys on your keyboard.
+
+If you want to share a variation (aka board position) with other members in the [chat](#chat), you can name your variation and click "Share". You can hide the variation from your opponent until the games ends my using [malkovich chat](#malkovich-chat).
+![Variation in chat](https://files.readme.io/Dv6G4DaQ2K6v5S9m3oy3_variation_sharing.png)
+
+Planing conditional moves
+-------------------------
+
+:grey_exclamation: *This feature is only available to the players if **In-game analysis** is not disabled for the game.*
+
+:grey_exclamation: *This option is only available when it is **not** your turn*
+
+When you are playing a correspondence game it is often the case that you can anticipate where your opponent might make their next move. You can use the conditional move planner to provide responses to specific moves. If your opponent makes a move you've anticipated, the system will automatically make your next move for you so that your opponent can then make their next move immediately instead of having to wait for you to respond. You can spcify as many moves in advance as you'd like, and account for as many possible variations as you can think of.
+
+![conditional move planner](https://files.readme.io/9bs7jzoPQX62j5os3IRY_conditional_moves.png)
+
+After entering the conditional move planner you can start your planning by simply making moves on the board. You'll see your "conditional move tree" (shown above) grow as you plan out your moves. To make plans for different responses from your opponent, simply click the move in the conditional move planer and continue making moves.
+
+To remove a variation, click the response move (in this case 'black') to see a red :x: appear. Clicking the red :x: will remove that conditional move branch.
+
+Once you are done, click **Accept conditional moves** to save your changes.
+
+:bangbang: If your opponent makes a move the conditional move planer will close immediately without further notice.  
+
+At the end of a game
+====================
+
+Stone removal phase
+-------------------
+<!-- TODO -->
+
+Scoring
+-------
+<!-- TODO -->
