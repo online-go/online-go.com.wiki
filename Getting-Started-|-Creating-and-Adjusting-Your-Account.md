@@ -22,16 +22,16 @@ In the left column  you can adjust:
 * Game thumbnail list threshold (limit the number of thumbnails that can be loaded - to minimize data / performance consumption)
 * Desktop notifications
 * Show offline friends on list (when disabled - only friends that are online will be listed)
-* Hide special unicode symbols... (symbols like emojis will not be visible)
+* Hide special Unicode symbols... (symbols like emojis will not be visible)
 * Never show the "needs translation"... (when enabled - you will not be notified about translations needed for your language)
-* Show tournament indicator (when disabled - you will not be notified about open sitewide tournaments)
+* Show tournament indicator (when disabled - you will not be notified about open site wide tournaments)
 
 ### Game Preferences
 * Sound (the volume of stone clicks and voice countdown)
 * Automatch Alert (the volume of the alert that your automatch game request has been accepted)
 * Game-control-dock pop-out delay (how long it takes for the game screen menu to pop in - to prevent accidental mouse overs.)
 * Voice countdown (when disabled - there will be no audible notification that your game clock is running out)
-* Board labeling (style of coordinates next to the game board)
+* Board labelling (style of coordinates next to the game board)
 * Live game submit mode (how moves will be submitted in a live match - change to double click or submit button if you need to prevent missclicks)
 * Correspondence submit mode (how moves will be submitted in a correspondence match)
 * Auto-advance... (after a move is made in a correspondence game another game will be loaded immediately if you have a move to make)
@@ -44,7 +44,7 @@ Choose what you wish to be notified about by e-mail (had you provided one of cou
 
 In the right column  you can adjust:
 ### Vacation Control
-When enabled all your correspondence games will be paused. (You get +1 day of vacation for every 8 days to a maximum of 30. Site supporters get +1 day for every 5 days to a maximum of 60)
+When enabled - all your correspondence games will be paused. (You get +1 day of vacation for every 8 days to a maximum of 30. Site supporters get +1 day for every 5 days to a maximum of 60)
 
 ### Account Settings
 Here you can add or change and e-mail address or re-send a validation e-mail to enable chat. 
@@ -57,7 +57,7 @@ You can manage how your account looks in the profile preferences. Clicking the u
 You can adjust your picture, name/nickname, country flag, and short bio about yourself by clicking "Edit" under the default avatar picture. Do not forget to save your changes by clicking "Save" on the same spot after you are done.
 
 ### Ratings
-Next to your profile avatar you can see your **Rating**. By default these are unknown and will only calculate after you have played some ranked games (usually about 5 are needed for a decent astimate). We provide ratings for different board sizes and time-settings, but for the purposes of matchmaking the overall rank is always used. The rating consists of two numbers - the first number is your rating points (the bigger the better) the second number is "give or take" i.e. your possible deviation from the first number (the more confident the system is about your rank the lower this number will be).
+Next to your profile avatar you can see your **Rating**. By default these are unknown and will only calculate after you have played some ranked games (usually about 5 are needed for a decent estimate). We provide ratings for different board sizes and time-settings, but for the purposes of matchmaking the overall rank is always used. The rating consists of two numbers - the first number is your rating points (the bigger the better) the second number is "give or take" i.e. your possible deviation from the first number (the more confident the system is about your rank the lower this number will be).
 Below these numbers is a graph of your past progress (blank until you play some games). You can "zoom-in" by dragging across a desired time period on the timeline.
 
 ### Game History
@@ -73,7 +73,7 @@ If you need to brush up on the rules of the game (and I encourage you to do so b
 # Your rating
 To be able to provide equally matched an exciting games we calculate the players rank with a system based on Glicko II formula (https://en.wikipedia.org/wiki/Glicko_rating_system). When you start your rank (next to your name) is displayed as "?" because the system has no information on your actual strength. This will quickly change if you play several ranked matches (usually about 5 are needed)
 
-Although we calculate the rating in Glicko points for easier orientation the rank next to your name is recalculated to traditional kyu/dan. Kyu (a student rank) starts on 25k and as you get better you will eventually climb to 1k (which is the highes kyu rank). If you surpass this you will become a Dan (a master rank) and starting from 1d will grow up to a maximum of 9d.
+Although we calculate the rating in Glicko points for easier orientation the rank next to your name is recalculated to traditional kyu/dan. Kyu (a student rank) starts on 25k and as you get better you will eventually climb to 1k (which is the highest kyu rank). If you surpass this you will become a Dan (a master rank) and starting from 1d will grow up to a maximum of 9d.
 
 # Terms of Service
 For a full version of our ToS visit: https://online-go.com/docs/terms-of-service
