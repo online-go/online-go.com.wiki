@@ -11,8 +11,8 @@ The game view gives you access to anything needed to actually play a game.
 Playing games
 =============
 
-<a name="making_moves"></a>Making moves
----------------------------------------
+Making moves
+------------
 
 Dy default all you need to do when playing a normal **live** or **blitz** game is click on the board to make a move.
 
@@ -138,8 +138,8 @@ Once you are done, click **Accept conditional moves** to save your changes.
 At the end of a game
 ====================
 
-## Stone removal phase
-<!-- ------------------- -->>
+Stone removal phase
+-------------------
 <!-- TODO -->
 
 Scoring
