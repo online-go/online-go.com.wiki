@@ -1,18 +1,18 @@
 ![Game view](https://ogs-forums.s3.dualstack.us-east-1.amazonaws.com/original/2X/e/e1b8dc5353963547094b76da4011370f060ca89c.jpeg)
 
 The game view gives you access to anything needed to actually play a game.
-- The **goban** is where you make your [moves](#Making_moves)
+- The **goban** is where you make your [moves](#making_moves)
+- The **play controls** shows whose turn it is and holds buttons for different [move options](#making_moves)
 - **players** shows you who playes which color, the clocks, …
-- The **action bar** allow you to [review past moves](#Reviewing_past_moves)
-- The **play controls** shows whose turn it is and holds buttons for different [move options](#Making_moves)
+- The **action bar** allow you to [review past moves](#reviewing_past_moves)
 - The [chat](#chat)
 - On the far right is an additional action bar
 
 Playing games
 =============
 
-Making moves
-------------
+<a name="making_moves"></a>Making moves
+---------------------------------------
 
 Dy default all you need to do when playing a normal **live** or **blitz** game is click on the board to make a move.
 
