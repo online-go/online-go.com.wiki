@@ -5,7 +5,7 @@ The game view gives you access to anything needed to actually play a game.
 - The **play controls** shows whose turn it is and holds buttons for different [move options](#making_moves)
 - **players** shows you who playes which color, the clocks, …
 - The **action bar** allow you to [review past moves](#Reviewing_past_moves)
-- The [chat](#chat)
+- The [game chat](#chat) where you can talk to your opponents and spectators
 - On the far right is an additional action bar
 
 Playing games
