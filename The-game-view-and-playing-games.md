@@ -1,4 +1,14 @@
-![Game view](https://files.readme.io/4qgz4t4NTjyuYyjHuaHw_game_screen.png)
+![Game view](https://ogs-forums.s3.dualstack.us-east-1.amazonaws.com/original/2X/e/e1b8dc5353963547094b76da4011370f060ca89c.jpeg)
+<< !!! AREAS RENAMED >>
+
+
+The game view gives you access to anything needed to actually play a game.
+- The **goban** is where you make your [moves](#Making_moves)
+- **players** shows you who playes which color, the clocks, …
+- The **action bar** allow you to [review past moves](#Reviewing_past_moves)
+- The **play controls** shows whose turn it is and holds buttons for different [move options](#Making_moves)
+- In the [chat](#chat), you can talk with your opponent and spectators
+- On the far right is a doc holding additional actions
 
 Playing games
 =============
