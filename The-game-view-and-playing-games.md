@@ -1,4 +1,5 @@
 ![Game view](https://ogs-forums.s3.dualstack.us-east-1.amazonaws.com/original/2X/e/e1b8dc5353963547094b76da4011370f060ca89c.jpeg)
+>> TODO RENAME BOXES IN SCREENSHOT TO FIT WITH DESCRIPTION BELOW <<
 
 The game view gives you access to anything needed to actually play a game.
 - The **goban** is where you make your [moves](#making-moves)
