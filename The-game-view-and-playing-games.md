@@ -4,7 +4,7 @@ The game view gives you access to anything needed to actually play a game.
 - The **goban** is where you make your [moves](#making_moves)
 - The **play controls** shows whose turn it is and holds buttons for different [move options](#making_moves)
 - **players** shows you who playes which color, the clocks, …
-- The **action bar** allow you to [review past moves](#reviewing_past_moves)
+- The **action bar** allow you to [review past moves](#Reviewing_past_moves)
 - The [chat](#chat)
 - On the far right is an additional action bar
 
@@ -138,8 +138,8 @@ Once you are done, click **Accept conditional moves** to save your changes.
 At the end of a game
 ====================
 
-Stone removal phase
--------------------
+## Stone removal phase
+<!-- ------------------- -->>
 <!-- TODO -->
 
 Scoring
