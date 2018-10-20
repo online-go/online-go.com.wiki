@@ -1,3 +1,3 @@
 Welcome to the online-go.com wiki!
 
-This is the future home for the OGS documentation!
+At the moment the page is under construction and most of the information is missing/can be misleading. 
