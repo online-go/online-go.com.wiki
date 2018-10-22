@@ -27,7 +27,7 @@ By clicking the "Create"  button a window with preferences will pop up.
 * Board Size (select one of the "common" board sizes or define your own by selecting custom)
 * Rules (sselect what rulesets you want to play under. Most common is Japanese. For differences check here: https://senseis.xmp.net/?RulesOfGo)
 * Game Speed (switch between Blitz, Live, or Correspondence speed.)
-* Time Control (for differences between game clocks check [here:](#Basic-Time-Controls-Explained))
+* Time Control (for differences between game clocks check [here:](#basic-time-controls-explained))
 * Pause on weekends _only avilable for correspondence games_ (the clock will be paused during weekends)
 * Handicap (enable automatic or adjust the number of handicap stones)
 * Komi (komi is the compensation for white having the second move. You can set custom ammount - _only in unranked games_)
