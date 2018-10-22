@@ -1,0 +1,57 @@
+Now is the time to actually play a game. We have two ways of getting a random match. **Automatch (Quick Match Finder)** will try to automatically find a game with similar preferences to yours. **Custom Match** allows you to specify exactly what settings you want and than show the challenge publically for anyone to handpick.
+
+# Automatch (Quick Match Finder)
+Automatch is arguably the simplest way of finding a game. Just select your board size and click a button with your preferred game speed and then wait or chat, while the computer is looking for a match to suit you.
+
+The three avilable game speeds are:
+* Blitz (very fast game with about 10s per move)
+* Normal (leasury paced game, but still done in one sitting - about 30s per move)
+* Correspondence (Game played over several days, where player are not present most of the time. About 1 day per move) _- You can press correspondence button several times to create several challenges_
+
+### Adjusting the Automatch
+If you are unhappy with the default settings, you can adjust the automatch by clicking the cog button in the upper right of the Automatch window
+
+The settings are unique for each game speed. 
+* Opponent rank range (limit the rank of opponents that will be able to play with you) - being how many ranks weaker your opponent can be and + being how many ranks stronger.
+* Handicap (you can select to prefer or require playing with or without a handicap)
+* Time Control (prefer or require certain time control)
+* Rules (prefer or require selected rules - like Japanese or Chinese)
+
+# Custom Game
+This option allows you to create a game precisely as you want and display it publically for anyone to accept.
+By clicking the "Create"  button a window with preferences will pop up.
+
+* Game name (this will be visible in your game records for easy identification of different games)
+* Private (when enabled only your opponent and our moderators will be able to observe the game. Even after the game is over it will remain inaccessible for others, unless you specifically invite them by the access settings from the dock panel)
+* Ranked (when disabled the game will not count towards player's rating - just for fun)
+* Board Size (select one of the "common" board sizes or define your own by selecting custom)
+* Rules (sselect what rulesets you want to play under. Most common is Japanese. For differences check here: https://senseis.xmp.net/?RulesOfGo)
+* Game Speed (switch between Blitz, Live, or Correspondence speed.)
+* Time Control (for differences between game clocks check here: [here](#Basic Time Controls Explained))
+* Pause on weekends _only avilable for correspondence games_ (the clock will be paused during weekends)
+* Handicap (enable automatic or adjust the number of handicap stones)
+* Komi (komi is the compensation for white having the second move. You can set custom ammount - _only in unranked games_)
+* Your Color (wandom will pick on random Automatic assings white to the strongel player or chose black or white directly)
+* Disable Analysis (when enabled you and your opponent will be unable to test variations in Analysis mode until the game is over. This also disables conditional moves in correspondence games)
+
+Click "Create Challenge" when all is set and wait for your game.
+
+# Challenging a Player (a Friend) Directly
+To issue a direct challenge you have to find the player first. Clicking the upper left OGS logo on any page brings up a menu. There is a search bar right bellow. Type until the player you are looking for is displayed. Click on his/her name and select challenge. This works anywhere on the site where you can see a player's name (in chat for example).
+
+A familiar challenge box will pop up. Set up your preferences just like before and click "Send Challenge"
+
+# Play with a Bot (AI)
+:grey_exclamation: Bots are not run by OGS but by our players. You can find the administrator of a bot and details about it in bot's profile.
+
+To challenge a robot rather than a human, click Computer on the Play page. A challenge window similar to custom games will appear. Select the preferred robot (their approximate ranks are displayed) and your preferences.
+
+:exclamation: Certain bots accept only limited variety of settings. If your game is getting rejected try looking into the bots profile by searching its name to see what sort of challenges the bot accepts.
+
+# Basic Time Controls Explained
+For more detailed explanation see here: https://senseis.xmp.net/?TimeSystems
+* Fischer (there is some initial time on the clock which ticks down naturally, but gets increased by set increment after each move. You can adjust the maximum time it can be brought up to)
+* Simple (you have set time for each move.)
+* Byo-Yomi (there is some initial time on the clock which ticks down naturally. Once the main time is depleted you have a set time period for each move. If you make a move within this period it resets. If you fail to make a move you lose a "life" by depleting all "lifes" you lose by timout)
+* Canadian (you have a set period to place X stones. If you play X stones within the period allowed it resets)
+* Absolute (you have set time to complete the game and no way of getting more. While this is a good setting for certain situations, beware, as it can be exploited)
