@@ -146,7 +146,8 @@ When two consecutive passes occur, the game enters the stone removal phase. The 
 
 Each time the game state is altered by either player, the internal clock for acceptance of the result is reset. When all stones are marked correctly click the "Accept removed stones" button. Once both players have accepted the result, the game concludes. If one of the players does not accept, nor offer differently marked position the current state is accepted after a period of time (depending on the time settings).
 
-**Game scores are final**
+:exclamation: Game scores are final
+
 Once both players have accepted the outcome of a game, there is no way to alter the game state (not even the administrators have this capability), so double check that everything looks right before you accept!
 
 The Auto-score button will reset the state to the original preliminary scoring. It can be used in case a mistake is made during the process of correcting the score.
