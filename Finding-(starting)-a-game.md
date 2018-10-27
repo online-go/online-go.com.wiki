@@ -25,7 +25,7 @@ By clicking the "Create"  button a window with preferences will pop up.
 
 * Game name (this will be visible in your game records for easy identification of different games)
 * Private (when enabled only your opponent and our moderators will be able to observe the game. Even after the game is over it will remain inaccessible for others, unless you specifically invite them by the access settings from the dock panel)
-* Ranked (when disabled the game will not count towards player's rating - just for fun) Note: Ranked games can't be private.
+* Ranked (when disabled the game will not count towards player's rating - just for fun.) Note: Ranked games can't be private.
 * Board Size (select one of the "common" board sizes or define your own by selecting custom)
 * Rules (select what rule sets you want to play under. Most common is Japanese. For differences check here: https://senseis.xmp.net/?RulesOfGo)
 * Game Speed (switch between Blitz, Live, or Correspondence speed.)
@@ -35,10 +35,11 @@ By clicking the "Create"  button a window with preferences will pop up.
 * Komi (komi is the compensation for white having the second move. You can set custom amount - _only in unranked games_)
 * Your Color (random will pick on random, Automatic assigns white to the stronger player or chose black or white directly)
 * Disable Analysis (when checked you and your opponent will be unable to test variations with Analysis mode until the game is over. This also disables conditional moves in correspondence games)
+* Restrict Rank (when checked you can choose the range of ranks that may accept your game.  "Minimum Ranking" refers to the weakest allowed rank and "Maximum Ranking", the strongest.)  Note: If you don't restrict rank, a limit of +-9 still applies for ranked games.
 
 Click "Create Challenge" when all is set and wait for your game.
 
-To accept a custom challenge from another player just look through the list below the automatch box (sorted by live first, correspondence second) and click "accept"
+To accept a custom challenge from another player just look through the list below the automatch box (sorted by live first, correspondence second) and click "accept" to see the full details.  Check the details and the click "accept" or "close".
 
 # Challenging a Player (a Friend) Directly
 To issue a direct challenge you have to find the player first. Clicking the upper left OGS logo on any page brings up a menu. There is a search bar right below. Type until the player you are looking for is displayed. Click on his/her name and select challenge. This works anywhere on the site where you can see a player's name (in chat for example).
