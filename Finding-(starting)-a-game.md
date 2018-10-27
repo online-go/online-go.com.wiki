@@ -39,7 +39,7 @@ By clicking the "Create"  button a window with preferences will pop up.
 
 Click "Create Challenge" when all is set and wait for your game.
 
-To accept a custom challenge from another player just look through the list below the automatch box (sorted by live first, correspondence second) and click "accept" to see the full details.  Check the details and the click "accept" or "close".
+To accept a custom challenge from another player just look through the list below the automatch box (sorted by live first, correspondence second) and click "accept" to see the full details.  Check the details and then click "accept" or "close".
 
 # Challenging a Player (a Friend) Directly
 To issue a direct challenge you have to find the player first. Clicking the upper left OGS logo on any page brings up a menu. There is a search bar right below. Type until the player you are looking for is displayed. Click on his/her name and select challenge. This works anywhere on the site where you can see a player's name (in chat for example).
