@@ -1,6 +1,6 @@
 Now is the time to actually play a game. We have two ways of getting a random match. **Automatch (Quick Match Finder)** will try to automatically find a game with similar preferences to yours. **Custom Match** allows you to specify exactly what settings you want and then show the challenge publically for anyone to handpick.
 
-:exclamation: Once any game has started you have a short window to cancel the game should you notice something is not to your liking (by clicking "cancel"). However once both players made a move the "cancel" button changes to resign and stopping the match now will count as a loss towards your rating.
+:exclamation: Once any game has started you have a short window to cancel the game should you notice something is not to your liking (by clicking "cancel"). However once both players have made a move the "cancel" button changes to "resign" and stopping the match now will count as a loss towards your rating.
 
 # Automatch (Quick Match Finder)
 Automatch is arguably the simplest way of finding a game. Just select your board size and click a button with your preferred game speed and then wait or chat, while the computer is looking for a match to suit you. If a match is found you will hear three dings to let you know (unless you disabled the alert in the settings).
@@ -8,7 +8,7 @@ Automatch is arguably the simplest way of finding a game. Just select your board
 The three available game speeds are:
 * Blitz (very fast game with about 10s per move)
 * Normal (leisure paced game, but still done in one sitting - about 30s per move)
-* Correspondence (Game played over several days, where player are not present most of the time. About 1 day per move) _- You can press correspondence button several times to create several challenges_
+* Correspondence (Game played over several days, where players are not present most of the time. About 1 day per move) _- You can press the correspondence button several times to create several challenges_
 
 ### Adjusting the Automatch
 If you are unhappy with the default settings, you can adjust the automatch by clicking the cog button in the upper right of the Automatch window
