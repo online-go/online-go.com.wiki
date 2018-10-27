@@ -1,7 +1,7 @@
 Now is the time to actually play a game. We have two ways of getting a random match. **Automatch (Quick Match Finder)** will try to automatically find a game with similar preferences to yours. **Custom Match** allows you to specify exactly what settings you want and then show the challenge publically for anyone to handpick.
 
 # Automatch (Quick Match Finder)
-Automatch is arguably the simplest way of finding a game. Just select your board size and click a button with your preferred game speed and then wait or chat, while the computer is looking for a match to suit you.
+Automatch is arguably the simplest way of finding a game. Just select your board size and click a button with your preferred game speed and then wait or chat, while the computer is looking for a match to suit you. If a match is found you will hear three dings to let you know (unless you disabled the alert in the settings).
 
 The three available game speeds are:
 * Blitz (very fast game with about 10s per move)
@@ -36,6 +36,8 @@ By clicking the "Create"  button a window with preferences will pop up.
 
 Click "Create Challenge" when all is set and wait for your game.
 
+To accept a custom challenge from another player just look through the list below the automatch box and click "accept"
+
 # Challenging a Player (a Friend) Directly
 To issue a direct challenge you have to find the player first. Clicking the upper left OGS logo on any page brings up a menu. There is a search bar right below. Type until the player you are looking for is displayed. Click on his/her name and select challenge. This works anywhere on the site where you can see a player's name (in chat for example).
 
@@ -55,3 +57,5 @@ For more detailed explanation see here: https://senseis.xmp.net/?TimeSystems
 * Byo-Yomi (there is some initial time on the clock which ticks down naturally. Once the main time is depleted you have a set time period for each move. If you make a move within this period it resets. If you fail to make a move you lose a "life" by depleting all "lives" you lose by timeout)
 * Canadian (you have a set period to place X stones. If you play X stones within the period allowed it resets)
 * Absolute (you have set time to complete the game and no way of getting more. While this is a good setting for certain situations, beware, as it can be exploited)
+
+:exclamation: Once a game has started you have a short window to cancel the game should you notice something is not to your liking (by clicking "cancel"). However once both players made a move the "cancel" button changes to resign and stopping the match now will count as a loss towards your rating.
