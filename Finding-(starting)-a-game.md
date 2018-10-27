@@ -47,11 +47,11 @@ To issue a direct challenge you have to find the player first. Clicking the uppe
 A familiar challenge box will pop up. Set up your preferences just like before and click "Send Challenge"
 
 # Play with a Bot (AI)
-:grey_exclamation: Bots are not run by OGS but by our players. You can find the administrator of a bot and details about it in bot's profile.
+:grey_exclamation: Bots are not run by OGS but by our players. You can find the administrator of a bot and details about it in the bot's profile.
 
 To challenge a robot rather than a human, click Computer on the Play page. A challenge window similar to custom games will appear. Select the preferred robot (their approximate ranks are displayed) and your preferences.
 
-:exclamation: Certain bots accept only limited variety of settings. If your game is getting rejected try looking into the bots profile by searching its name to see what sort of challenges the bot accepts.
+:exclamation: Certain bots only accept a limited variety of settings. If your game is getting rejected try looking into the bots profile by searching its name to see what sort of challenges the bot accepts.
 
 # Basic Time Controls Explained
 For more detailed explanation see here: https://senseis.xmp.net/?TimeSystems
