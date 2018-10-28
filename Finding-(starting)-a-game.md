@@ -20,8 +20,10 @@ The settings are unique for each game speed.
 * Rules (prefer or require selected rules - like Japanese or Chinese)
 
 # Custom Game
-This option allows you to create a game precisely as you want and display it publically for anyone with an eligible rank to accept.
-By clicking the "Create"  button a window with preferences will pop up.
+This option allows you to create a game precisely as you want and display it publically for anyone with an eligible rank to accept. 
+
+To accept a custom challenge from another player just look through the list below the automatch box (sorted by live first, correspondence second) and click "accept" to see the full details.  Check the details and then click "accept" or "close".
+If a challenge that would fully suit you is not avilabel , create your own by clicking the "Create" button. A window with preferences will pop up.
 
 * Game name (this will be visible in your game records for easy identification of different games)
 * Private (when enabled only your opponent and our moderators will be able to observe the game. Even after the game is over it will remain inaccessible for others, unless you specifically invite them by the access settings from the dock panel)
@@ -38,8 +40,6 @@ By clicking the "Create"  button a window with preferences will pop up.
 * Restrict Rank (when checked you can choose the range of ranks that may accept your game.  "Minimum Ranking" refers to the weakest allowed rank and "Maximum Ranking", the strongest.)  Note: If you don't restrict rank, a limit of +-9 still applies for ranked games.
 
 Click "Create Challenge" when all is set and wait for your game.
-
-To accept a custom challenge from another player just look through the list below the automatch box (sorted by live first, correspondence second) and click "accept" to see the full details.  Check the details and then click "accept" or "close".
 
 # Challenging a Player (a Friend) Directly
 To issue a direct challenge you have to find the player first. Clicking the upper left OGS logo on any page brings up a menu. There is a search bar right below. Type until the player you are looking for is displayed. Click on his/her name and select challenge. This works anywhere on the site where you can see a player's name (in chat for example).
