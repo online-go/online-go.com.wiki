@@ -38,7 +38,7 @@ If the game is just getting started but for some reason you are unhappy with you
 
 You can cancel the game if the **Cancel Game** button is shown. The **Resign** button replaces the **Cancel Game** button after both players have made a move.
 
-:grey_exclamation: A canceled game will be shown as lost game in your game history, but it will not change your rating.
+:grey_exclamation: A canceled game will be shown as a lost game in your game history, but it will not change your rating.
 
 Requesting and granting an undo
 -------------------------------
