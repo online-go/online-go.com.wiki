@@ -61,12 +61,12 @@ When one of your tournaments start, you get a notification. The games start auto
 Automatic Sitewide Tournaments
 ------------------------------
 
-OGS host 9 tournaments which are held on a regular schedule. 5 correspondence, 2 live and 2 blitz tournaments. You can find the schedule on the [tournaments page](https://online-go.com/tournaments)
+OGS hosts 9 tournaments which are held on a regular schedule. 5 correspondence, 2 live and 2 blitz tournaments. You can find the schedule on the [tournaments page](https://online-go.com/tournaments)
 
 OGS Title Tournaments
 ---------------------
 
-OGS host 13 Title Tournaments with their own set of trophies and an additional trophy for the current title holder.
+OGS hosts 13 Title Tournaments with their own set of trophies and an additional trophy for the current title holder.
 
 Title Trophies | 1st | 2nd | 3rd
 ---------------|-----|-----|-----
@@ -92,6 +92,6 @@ Tianyuan 9x9 | ![](https://cdn.online-go.com/5.0/img/trophies/tianyuan_9.png)
 Alan Turing 9x9| ![](https://cdn.online-go.com/5.0/img/trophies/alan_turing_9.png)
 Kuksu 9x9 | ![](https://cdn.online-go.com/5.0/img/trophies/kuksu_9.png)
 
-The current Title holder are listed on the page of the [OGS Title Tournaments](https://online-go.com/group/515) Group. 
+The current Title holders are listed on the page of the [OGS Title Tournaments](https://online-go.com/group/515) Group. 
 
 Each title tournament is announced a week in advance. If you want to participate in any of the title tournaments, you can wait until they are announced or you can go to the [OGS Title Tournaments](https://online-go.com/group/515) Group and join them there.
