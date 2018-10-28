@@ -24,7 +24,7 @@ On the **Schedule** section you can see when the next [Automatic Sitewide Tourna
 
 The **Archive** section contains all tournaments which have already ended.
 
-The **Live** section shows all *live* and *blitz* tournaments which are open for registration or running at the moment. The same is for the **Correspondence** section.
+The **Live** section shows all *live* and *blitz* tournaments which are open for registration or running at the moment. Similarly for the **Correspondence** section.
 
 The tournaments list
 -------------------
