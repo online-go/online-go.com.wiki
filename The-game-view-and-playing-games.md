@@ -231,9 +231,9 @@ Game forking is when you start playing a game from a particular board position. 
 Call moderator
 --------------
 
-If there is a problem with the game you cannot solve by your own, you can send a message to call a moderator to help. 
+If there is a problem with the game that you cannot solve on your own, you can send a message to call a moderator for help. 
 
-Please try first to solve the problem yourself and talk with your opponent first before calling a moderator. The moderator team is run by volunteers and there is not someone present 24/7. Please do not spam the button several times. It will in fact make the reaction time slower for us. If no-one is showing up immediately and you are getting frustrated, just resign the game and play with someone nicer in the meantime. We will get to you eventually, annul the game, and punish the culprit. 
+Please try first to solve the problem yourself and talk with your opponent first before calling a moderator. The moderator team is run by volunteers and there is not someone present 24/7. Please do not spam the button several times. It will in fact make the reaction time slower for us. If no-one is showing up immediately and you are getting frustrated, just resign the game and play with someone nicer in the meantime. We will get to you eventually, annul the game, and punish the culprit where applicable. 
 
 Link the game
 -------------
@@ -243,6 +243,6 @@ If you wish to share a link to this game with another person, you can either cop
 Download SGF
 ------------
 
-SGF files (which many Go progams can use to load a game) can be downloaded from any game by clicking hist button. Note that if you have created a game where analysis mode has been disabled, you cannot download an SGF of it until the game has concluded.
+SGF files (which many Go programs can use to load a game) can be downloaded from any game by clicking this button. Note that if you have created a game where analysis mode has been disabled, you cannot download an SGF of it until the game has concluded.
 
 The SGF will contain all of the moves made throughout the game along with the chat log.
