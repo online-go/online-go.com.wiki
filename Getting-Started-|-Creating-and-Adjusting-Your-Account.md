@@ -2,7 +2,7 @@
 
 _Everyone can observe public games and general chat. But if you want to join in on the fun, you need to have an account_
 
-To create a new account go to https://online-go.com/register or navigate to same page from any online-go.com screen by clicking Sign In in the upper right corner of the screen and then the register button.
+To create a new account go to https://online-go.com/register or navigate to that page from any online-go.com screen by clicking Sign In in the upper right corner of the screen and then the register button.
 
 `TODO: SCREENSHOT HERE`
 
@@ -10,7 +10,7 @@ Start the registration by choosing a username and a password. Providing e-mail i
 
 # Adjust Everything to Your Preference
 
-There are three main areas where you can tweak your account. **Preferences ** (for how the system will behave for you) **Profile ** (for how your account will look for others) and **Theme Settings** (for how the page will look for you). 
+There are three main areas where you can tweak your account. **Preferences** (for how the system will behave for you) **Profile** (for how your account will look for others) and **Theme Settings** (for how the page will look for you). 
 
 ## Preferences
 You can manage most of your account behaviour in the preferences. Clicking the upper left OGS logo opens a menu. Choose "Settings"
