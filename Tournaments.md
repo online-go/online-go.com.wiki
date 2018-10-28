@@ -29,7 +29,7 @@ The **Live** section shows all *live* and *blitz* tournaments which are open for
 The tournaments list
 -------------------
 
-The tournaments list view an icon for the play speed, the icon of the group it belongs to and the name of the tournament. 
+The tournaments list shows an icon for the play speed, the icon of the group it belongs to and the name of the tournament. 
 In the **When** column you can see the scheduled start time of the tournament.
 The **Time Control** column shows you the used time control in a compact writing.
 **Size** lists the size of the board the tournament is played on and the **Players** column shows how many players already registered for the tournament.
