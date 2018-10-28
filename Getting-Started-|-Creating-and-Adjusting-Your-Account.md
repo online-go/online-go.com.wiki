@@ -74,10 +74,10 @@ Click the upper right avatar picture on any page. It brings up your notification
 If you need to brush up on the rules of the game (and I encourage you to do so before you start playing) we have a short guide for you. Clicking the upper left OGS logo brings out a menu. Choose Learn to play Go. An interactive guide will walk you through the rest.
 
 # Your rating
-To be able to provide equally matched an exciting games we calculate the players rank with a system based on Glicko II formula (https://en.wikipedia.org/wiki/Glicko_rating_system). When you start your rank (next to your name) is displayed as "?" because the system has no information on your actual strength. This will quickly change if you play several ranked matches (usually about 5 are needed)
+To be able to provide equally matched and exciting games we calculate the players rank with a system based on Glicko II formula (https://en.wikipedia.org/wiki/Glicko_rating_system). When you start your rank (next to your name) is displayed as "?" because the system has no information on your actual strength. This will quickly change if you play several ranked matches (usually about 5 are needed).
 
-Although we calculate the rating in Glicko points for easier orientation the rank next to your name is recalculated to traditional kyu/dan. Kyu (a student rank) starts on 25k and as you get better you will eventually climb to 1k (which is the highest kyu rank). If you surpass this you will become a Dan (a master rank) and starting from 1d will grow up to a maximum of 9d.
+Although we calculate the rating in Glicko points for easier orientation the rank next to your name is converted to traditional kyu/dan. Kyu (a student rank) starts on 25k and as you get better you will eventually climb to 1k (which is the highest kyu rank). If you surpass this you will become a Dan (a master rank) and starting from 1d will grow up to a maximum of 9d.
 
 # Terms of Service
 For a full version of our ToS visit: https://online-go.com/docs/terms-of-service
-Short version is: Do not be intentionally disruptive of our nice little server. We like it here and do not condone of any cheating, racism, vulgarities, threats, spam, and anything potentially harmful or illegal. Also we cannot guarantee that any records of your games or files will be here forever. Thank you and have fun playing. 
+Short version is: Do not be intentionally disruptive of our nice little server. We like it here and do not condone any cheating, racism, vulgarities, threats, spam, and anything potentially harmful or illegal. Also we cannot guarantee that any records of your games or files will be here forever. Thank you and have fun playing. 
