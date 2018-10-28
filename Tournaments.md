@@ -44,13 +44,13 @@ Tournament overview page
 
 On the top left of the tournament overview page is the **name of the tournament**, the **Start time** and the time settings (**clock**) for the games (this time more verbose). 
 
-Directly below that you can find a description of the tournament. Some tournament use special rules. They are usually written down there, too.
+Directly below that you can find a description of the tournament. Some tournaments use special rules. They are usually written down there, too.
 
 On the right side you can find an overview of the tournament settings. 
 
-On the bottom you find the tournament **chat** and a list of all participants. If you want to join the tournament, you find the join button in the middle. If you are not allowed to join the tournament, you can read there the reason instead. 
+On the bottom you find the tournament **chat** and a list of all participants. If you want to join the tournament, you will find the join button in the middle. If you are not allowed to join the tournament, you can read there the reason instead. 
 
-After a tournament started you can follow its progress here.
+After a tournament has started you can follow its progress here.
 
 ### Participating in a tournament
 
