@@ -34,9 +34,9 @@ Resigning or Canceling a game
 -----------------------------
 
 If you are confident you have lost, it''s not necessary (or even courteous) to play out the game until the end. You may resign from a game by clicking the **Resign** icon, which is the last icon located on the right side of the screen.
-If the game is just getting started but for some reason you are unhappy with your opponent, you can also **Cancel Game** a game within the first few moves, this is done in the same way a resign is done, but the result of the game will not be counted against you or your opponent, the game is effectively annulled.
+If the game is just getting started but for some reason you are unhappy with your opponent, you can also **Cancel Game** a game within the first few moves.  This is done in the same way as resign is done, but the result of the game will not be counted against you or your opponent, the game is effectively annulled.
 
-You can cancel the game if the **Cancel Game** button is shown. It replaces the **Resign** button for the first few moves of the game.
+You can cancel the game if the **Cancel Game** button is shown. The **Resign** button replaces the **Cancel Game** button after both players have made a move.
 
 :grey_exclamation: A canceled game will be shown as lost game in your game history, but it will not change your rating.
 
