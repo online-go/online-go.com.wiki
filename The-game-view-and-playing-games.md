@@ -125,7 +125,7 @@ Planing conditional moves
 
 :grey_exclamation: *This option is only available when it is **not** your turn*
 
-When you are playing a correspondence game it is often the case that you can anticipate where your opponent might make their next move. You can use the conditional move planner to provide responses to specific moves. If your opponent makes a move you've anticipated, the system will automatically make your next move for you so that your opponent can then make their next move immediately instead of having to wait for you to respond. You can spcify as many moves in advance as you'd like, and account for as many possible variations as you can think of.
+When you are playing a correspondence game it is often the case that you can anticipate where your opponent might make their next move. You can use the conditional move planner to provide responses to specific moves. If your opponent makes a move you've anticipated, the system will automatically make your next move for you so that your opponent can then make their next move immediately instead of having to wait for you to respond. You can specify as many moves in advance as you like and account for as many possible variations as you can think of.
 
 ![conditional move planner](https://files.readme.io/9bs7jzoPQX62j5os3IRY_conditional_moves.png)
 
