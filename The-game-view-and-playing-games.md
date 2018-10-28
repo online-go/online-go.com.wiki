@@ -71,14 +71,14 @@ When the game is paused, both players will see a **Resume** button which they ca
 
 To talk to your opponent simply enter the message in the area where it says "**Say hi!**" and hit enter.
 
-Your message will appear in the chat area above.  It can be seen by your opponent and any spectators who may be watching the game.  Note: In-game chat is permanently stored with the game.
+Your message will appear in the chat area above.  It can be seen by your opponent and any spectators who may be watching the game.
+
+:exclamation: Note: In-game chat is permanently stored with the game.  This means that you can leave and return to the game without losing comments but please give as much thought to your comments as you do to your moves(perhaps more).
 
 <a name="malkovich-chat"></a>If you click on the **Chat** button it will change color to green and read **Malkovich**. While in malkovich mode, your messages will be hidden from your opponent until the game ends. After the game ends you can read all malkovich messages your opponent has written and your opponent can read yours. Spectators can see your malkovich messages even in an ongoing game.
 >>SCREENSHOT OF THE CHAT IN MALKOVICH MODE HERE<<
 
 If you are a spectator, your messages will be visible to other spectators but hidden from the players until the end of the game (at which point the players will be able to see your messages too). 
-
-Chat messages are saved with the game, so even if you leave and come back you will be able to see all messages anyone has written. 
 
 **Tip**: If you write goban coordinates in chat (for example C5 or d6), they are automatically linked to the corresponding position on the goban. If you hold your cursor over the coordinate in chat a triangle appears on that spot on the goban.
 
