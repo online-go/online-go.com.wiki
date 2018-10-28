@@ -61,7 +61,7 @@ When one of your tournaments start, you get a notification. The games start auto
 Automatic Sitewide Tournaments
 ------------------------------
 
-OGS host 9 tournaments which are hold on a regular schedule. 5 correspondence, 2 live and 2 blitz tournaments. You can find the schedule on the [tournaments page](https://online-go.com/tournaments)
+OGS host 9 tournaments which are held on a regular schedule. 5 correspondence, 2 live and 2 blitz tournaments. You can find the schedule on the [tournaments page](https://online-go.com/tournaments)
 
 OGS Title Tournaments
 ---------------------
