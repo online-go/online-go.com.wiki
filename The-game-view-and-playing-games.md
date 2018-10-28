@@ -183,7 +183,7 @@ If you go in zen mode, **everything** but the goban and play controls are hidden
 Toggle coordinates
 ------------------
 
-Here you can change the position of the coordinate labels on the goban. By clicking here you can circle too
+Here you can change the position of the coordinate labels on the goban. By clicking here you can cycle through
 1) Label on all 4 sides
 2) No labels
 3) Labels on the top and left side
@@ -197,7 +197,7 @@ Game info
 This opens a window with details of the game settings
 >> SCREENSHOT OF GAME INFO WINDOW <<
 
-[Analyze game](#expore-variations)
+[Analyze game](#explore-variations)
 ----------------------------------
 
 Opens the *move tree*
