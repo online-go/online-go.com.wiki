@@ -80,7 +80,7 @@ If you are a spectator, your messages will be visible to other spectators but hi
 
 Chat messages are saved with the game, so even if you leave and come back you will be able to see all messages anyone has written. 
 
-**Tipp**: If you write goban coordinates in chat (for example C5 or d6), they are automatically linked to the corresponding position on the goban. If you hold your cursor over the coordinate in chat a triangle appears on that spot on the goban.
+**Tip**: If you write goban coordinates in chat (for example C5 or d6), they are automatically linked to the corresponding position on the goban. If you hold your cursor over the coordinate in chat a triangle appears on that spot on the goban.
 
 Analyze a game
 ==============
@@ -91,7 +91,7 @@ Reviewing past moves
 To see past moves in a game you can use the turn navigation arrows found at the bottom of the board. 
 
 From left to right the icons perform the following actions <br>
-<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/fast-backward.svg" height="16"> Go to the begin of the game <br>
+<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/fast-backward.svg" height="16"> Go to the beginning of the game <br>
 <img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/backward.svg" height="16"> Go 10 moves backward <br>
 <img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/step-backward.svg" height="16"> Go to the move before <br>
 <img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/play.svg" height="16"> Auto-play the game from here on and <img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/pause.svg" height="16"> stop the replay. You can change the time between moves on your [settings page](https://online-go.com/settings). <br>
