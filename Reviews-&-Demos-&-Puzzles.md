@@ -1,0 +1,87 @@
+# Review an Existing Game
+To start a review of any game (your own, or even someone elses) press the "review" button from the right hand side slide out menu.
+
+This action will immediately be visible in the game chat and your review can be viewed by anyone who visits the game.
+
+## Review tools
+After creating a review, any other users viewing that review can see everything you do in real-time. This allows you to explore variations together and discuss moves easily.
+
+When on the review screen you have several tools at your disposal (labeled 1-10 on the picture above)
+
+1. **Alternating moves** - This is the basic tool that will place stones with color depending on whose move it is. Any move outside of the main played branch will create a variation visible on the tree below the tools.
+2-3. **One color moves** - Place stones of only one color. _Note that because of the .sgf format structure it is possible to play even illegal moves with this tool._
+4. **Draw tools** - You can draw anything on the board. with the selected color. _These drawings are not linked to any particular move and will be visible as an overlay, until you delete them._
+5. **Delete drawings** - Deletes all visible drawings. 
+6. **Delete branch** - Deletes all moves past the selected one on the active branch (main branch cannot be deleted).
+7. **Lettering** - Marks stones or intersections progressively from A-Z. Click on the mark again to undo it.
+8. **Numbering** - Marks stones or intersections progressively from 1-99. Click on the mark again to undo it.
+9. **Marking** - Selection of other marks to mark stones or intersections.
+10. **pass** - Simulate a pass.
+11. **Game tree** - All the branches are visible here. Click on any number to change the game to that state.
+12. **Move Comments** - Anything written here will be visible to anyone who visits that particular move. 
+13. **Variations and chat** - With these tools observers can chat and ask questions or share their own variations.
+
+**If you wish to pass control to another player so he/she can comment on moves and create branches for everyone just click on his/her name anywhere in chat and select "pass control"**
+
+# Create a Demo Board
+A demo board is very similar to review, with the difference that there is no main branch of a played game already created, but you are placing the moves from the start. This is usefull to record games you played on a real board or to relay and comment on tournaments and other games not played at OGS.
+
+To create a demo board click the upper left OGS logo and press "Demo Board"
+
+A window similar to "challenge" will pop up, where you can specify the settings and name the players and chose their rank. After you confirm the settings a new page will open with the very same review tools you already know.
+
+# Puzzles
+_Puzzles are short "self-contained" problems where you solve a given situation usually without the regard for the rest of the board (like life & death of a particular group, tesuji, best endgame...)_
+
+You can get to the puzzles page by the shortcut in the navbar, or by navigating from the main menu. By default all the avilable puzzle collections are sorted by popularity, but you can choose any other sorting by clicking the arrows below the different categories or search for a particular puzzle by the upper right search bar. Clicking the puzzlename or preview picture will take you to the highlighted puzzle.
+
+You can also create your own puzzle collection by clicking "New puzzle"
+
+## Solving Puzzles
+After selecting the puzzle collection you are presented with a particular board position - usually with a short description. 
+
+You can click anywhere on the board to place a stone in an attempt to solve the problem. After doing so several situations may occur.
+- The move is so unexpected that the author did not even program that move. In that case red cross and "wrong" will appear on the screen and you can undo the last move, or reset the whole puzzle
+- The move was expected by the author and the computer will generate a response (that does not yet mean the move was correct) you then have to play again to solve the puzzle or discover that your move was wrong.
+- The move solved the problem. Green checkmark will appear and you will be presented with the option to proceed to next puzzle in the collection (if there is any) or undo the last move or reset the puzzle, to try different variations.
+
+# Puzzle tools
+Several tools are avilable to help you enjoy the puzzles.
+1. **Problems** - Here you can see the name of the current puzzles and by clicking navigate to other puzzles in the collection (if there are any)
+
+2. **Difficulty** - What level the puzzle is designed for according to the author's estimate.
+
+3. **Rating** - See the current rating and also rate the coleection to help good collections be more visible for others.
+
+4. **Transformation** - Transform the puzzle by different axes, or switch stone color.
+
+5. **Crop** - Crop the puzzles automatically, so only the important part of the whole board is visible.
+
+6. _**Randomization** - Allow the puzzle to be randomized. Good if you are going through the same collection several times to keep it "fresh"._
+
+7. **Hint** - shows the next move leading to a solution.
+8. **Edit** - _Only visible if you are the author of current puzzle. _ Allows you to edit the puzzle should you discover some mistakes.
+
+## Creating Puzzles
+After clicking "New puzzle" on the puzzles page, you are taken to puzzle creation. 
+
+There are two parts to creating a puzzle. First the **Setup **- that is the initial position where the puzzle starts and then **Moves** - where you program possible moves and their responses. You can switch between these two modes by clicking the two buttons.
+
+### Setup
+1. Add the new puzzle to any of your collections or select "- Create collection" to start a new one.
+
+2. **Puzzle name** - Chose a simple but clear name to make the puzzle easily recognizable.
+
+3. **Properties** - Chose the appropriate category, board size, and difficulty of the puzzle.
+
+4. What color the placed stones will be.
+
+5. **Player color** - What color is to be expected when the puzzle starts (who's turn it is now).
+
+6. **Black/white move mode** - Determines whether the player can place a stone anywhere on the board, or is limited only to the pre-programmed variations.
+
+7. **White/black move mode** - Determines wheter the opponent is played by the computer (pre-programmed moves) or whether the player himsel is expected to place even the opponent's stones.
+
+### Moves
+Create possible variations, just like you would in a review. Remember to mark the last move of a variation as "Correct" or "Wrong".
+Once you are happy with all the variations you click "Save" to publish your puzzle. (You can return later and edit again).
