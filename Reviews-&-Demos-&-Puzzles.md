@@ -45,7 +45,7 @@ You can click anywhere on the board to place a stone in an attempt to solve the 
 - The move was expected by the author and the computer will generate a response (that does not yet mean the move was correct) you then have to play again to solve the puzzle or discover that your move was wrong.
 - The move solved the problem. Green checkmark will appear and you will be presented with the option to proceed to next puzzle in the collection (if there is any) or undo the last move or reset the puzzle, to try different variations.
 
-# Puzzle tools
+## Puzzle tools
 Several tools are available to help you enjoy the puzzles.
 1. **Problems** - Here you can see the name of the current puzzles and by clicking navigate to other puzzles in the collection (if there are any)
 
