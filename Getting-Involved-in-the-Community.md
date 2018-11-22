@@ -7,6 +7,8 @@ _We are happy to say that we have a lot of not only good but also very friendly 
 * [Chat related problems](#chat-related-problems)
 * [Contacting a Moderator](#contacting-a-moderator)
 
+* [Being Part of a Group](#being-part-of-a-group)
+
 # Chat Room
 Chat is probably the fastest way to interact with many new players at once. Using the navbar you can navigate to Chat. The chat page is divided into three columns. In the first column You can see all the avilable rooms to chat in. There is a room for every language, but the English channel is usually the most active. 
 There is also a separate room for any group you are subscribed to, and a "help" channel for asking for help.
@@ -24,6 +26,7 @@ Game chat is a chat that is linked to a specific game and visible only to player
 
 # Personal Messages
 To converse privately with only one particular player you have the option of private messages (PM). To start a private conversation just click on a players name (In the chat, in your friendlist, or by searching his/her name by clicking the upper right menu icon) and select message. A small window will pop-up for you to type in. 
+
 :exclamation: Note that these messages are also stored only for a couple of days and up to several lines. So make sure to store any important info elsewhere.
 
 # Forums
@@ -31,6 +34,7 @@ Forums is the best place to discus a particular topic for a longer time, talk ab
 
 # Chat Related Problems
 Our website is visited by many users of different habits and from different cultures. Sometimes that can mean that you will not get along with everybody. Please try to be open-minded and tolerant. If you are not getting along with another user often times the best solution is to block them. By clicking on any username and selecting block you can prevent any user from sending you messages and our website will not display any of his/her chats to you. You can also block them from accepting your games. 
+
 :exclamation: While you can cancel the block at any time, at the moment there is no list of players you have blocked, so if you might want to unblock the player in the future be sure to remember or bookmark the player's name.
 
 # Contacting a Moderator
@@ -41,3 +45,25 @@ There are two ways to issue a "ticket" for moderators.
 * If there is a problem not connected to a particular game you can click on any username and then click report. Be sure to provide a clear description of the problem. 
 
 :exclamation: Please note that OGS is a free service and moderators are all volunteers. We cannot afford to provide a 24/7 support. If no moderator responds soon and you are getting frustrated just leave the game or block the player. We will get to your ticket eventually and sort it out. 
+
+# Being a part of a Group
+Groups are a way for players to organize themselves into, well, groups of people (usually with some special common interest or goal). They can run their own tournaments, send members announcements, and have their own Ladders. Anyone can create a group but you can't create more than 2.
+
+You can navigate to the list of groups by visiting the Groups link on the top navbar or from the menu.
+From here you'll see a list of groups on the server sorted by popularity or search for a particular group using the search bar in the upper right.
+
+From here you can navigate to the group of your choice by selecting the group itself.
+On each group page is a list of members (including admins), group news, Ladders, and Tournaments run by that group.
+
+## Group Privacy
+
+Groups can have several different privacy settings the can control who can join the group and who can see the details of the group. They are broken down into two sections
+
+**Join Privacy**
+Private: Members must be invited
+Public: Anyone can join
+**Visibility Privacy**
+Visible: Anyone, including non-group members can see all details
+Hidden: Only group members can see group details
+
+This allows for total control over who can participate in group activities.
