@@ -73,7 +73,7 @@ To talk to your opponent simply enter the message in the area where it says "**S
 
 Your message will appear in the chat area above.  It can be seen by your opponent and any spectators who may be watching the game.
 
-:exclamation: Note: In-game chat is permanently stored with the game.  This means that you can leave and return to the game without losing comments but please give as much thought to your comments as you do to your moves(perhaps more).
+:exclamation: Note: In-game chat is permanently stored with the game.  This means that you can leave and return to the game without losing comments but please give as much thought to your comments as you do to your moves (perhaps more).
 
 <a name="malkovich-chat"></a>If you click on the **Chat** button it will change color to green and read **Malkovich**. While in malkovich mode, your messages will be hidden from your opponent until the game ends. After the game ends you can read all malkovich messages your opponent has written and your opponent can read yours. Spectators can see your malkovich messages even in an ongoing game.
 >>SCREENSHOT OF THE CHAT IN MALKOVICH MODE HERE<<
