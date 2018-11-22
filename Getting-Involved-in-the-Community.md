@@ -12,10 +12,10 @@ _We are happy to say that we have a lot of not only good but also very friendly 
 * [Being Part of a Group](#being-part-of-a-group)
 
 # Chat Room
-Chat is probably the fastest way to interact with many new players at once. Using the navbar you can navigate to Chat. The chat page is divided into three columns. In the first column You can see all the avilable rooms to chat in. There is a room for every language, but the English channel is usually the most active. 
+Chat is probably the fastest way to interact with many new players at once. Using the navbar you can navigate to Chat. The chat page is divided into three columns. In the first column You can see all the available rooms to chat in. There is a room for every language, but the English channel is usually the most active. 
 There is also a separate room for any group you are subscribed to, and a "help" channel for asking for help.
 
-To share something in the currently selected room, just type into the form at the bottom of the second column and hit enter. Be careful, what you once say cannot be taken back or deleted. The chat only loads a handfull of past lines and you cannot load more history. It is intended only for casual chat or asking for games. If you want to dicsuss some topic in more lengthy matter or need troubleshooting using the forums might be better suited. 
+To share something in the currently selected room, just type into the form at the bottom of the second column and hit enter. Be careful, what you once say cannot be taken back or deleted. The chat only loads a handful of past lines and you cannot load more history. It is intended only for casual chat or asking for games. If you want to discuss some topic in more lengthy matter or need troubleshooting using the forums might be better suited. 
 
 * If you type a full username into your message the message will be highlighted red for that user. To make it easier just hit "tab" after typing several first ladders and the page will auto-fill the rest.
 
@@ -24,10 +24,10 @@ To share something in the currently selected room, just type into the form at th
 The right column lists the users currently connected to the active room. 
  
 # Game Chat
-Game chat is a chat that is linked to a specific game and visible only to players playing or watching that particular game. To learn more see the article under plaing games. [(here)](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games#chatting-with-your-opponent-and-spectators)
+Game chat is a chat that is linked to a specific game and visible only to players playing or watching that particular game. To learn more see the article under playing games. [(here)](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games#chatting-with-your-opponent-and-spectators)
 
 # Personal Messages
-To converse privately with only one particular player you have the option of private messages (PM). To start a private conversation just click on a players name (In the chat, in your friendlist, or by searching his/her name by clicking the upper right menu icon) and select message. A small window will pop-up for you to type in. 
+To converse privately with only one particular player you have the option of private messages (PM). To start a private conversation just click on a player's name (In the chat, in your friendlist, or by searching his/her name by clicking the upper right menu icon) and select message. A small window will pop-up for you to type in. 
 
 :exclamation: Note that these messages are also stored only for a couple of days and up to several lines. So make sure to store any important info elsewhere.
 
@@ -40,10 +40,10 @@ Our website is visited by many users of different habits and from different cult
 :exclamation: While you can cancel the block at any time, at the moment there is no list of players you have blocked, so if you might want to unblock the player in the future be sure to remember or bookmark the player's name.
 
 # Contacting a Moderator
-If there is any problem worth of our attention or you have any question for us, we are always happy to hear you out. You can of course PM anyone from our team directly, but often it is more effecient to issue a "ticket" any of us can see and respond to.
+If there is any problem worth of our attention or you have any question for us, we are always happy to hear you out. You can of course PM anyone from our team directly, but often it is more efficient to issue a "ticket" any of us can see and respond to.
 There are two ways to issue a "ticket" for moderators.
 
-* If there is a problem in any particular game, you can report the game from the righ hand side slide out menu. Click report and briefly describe the problem. 
+* If there is a problem in any particular game, you can report the game from the right hand side slide out menu. Click report and briefly describe the problem. 
 * If there is a problem not connected to a particular game you can click on any username and then click report. Be sure to provide a clear description of the problem. 
 
 :exclamation: Please note that OGS is a free service and moderators are all volunteers. We cannot afford to provide a 24/7 support. If no moderator responds soon and you are getting frustrated just leave the game or block the player. We will get to your ticket eventually and sort it out. 
