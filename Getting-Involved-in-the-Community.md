@@ -1,5 +1,6 @@
 _We are happy to say that we have a lot of not only good but also very friendly and helpfull players who are happy to help with any questions or issues. There is several ways to communicate with other players at OGS:_
 
+**Chatting**
 * [Chat Room](#chat-room) 
 * [Game Chat](#game-chat) 
 * [Personal Messages](#personal-messages) 
@@ -7,6 +8,7 @@ _We are happy to say that we have a lot of not only good but also very friendly 
 * [Chat related problems](#chat-related-problems)
 * [Contacting a Moderator](#contacting-a-moderator)
 
+**Groups**
 * [Being Part of a Group](#being-part-of-a-group)
 
 # Chat Room
