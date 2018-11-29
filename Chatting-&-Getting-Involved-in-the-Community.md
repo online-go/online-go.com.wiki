@@ -46,7 +46,7 @@ There are two ways to issue a "ticket" for moderators.
 * If there is a problem in any particular game, you can report the game from the right hand side slide out menu. Click report and briefly describe the problem. 
 * If there is a problem not connected to a particular game you can click on any username and then click report. Be sure to provide a clear description of the problem. 
 
-:exclamation: Please note that OGS is a free service and moderators are all volunteers. We cannot afford to provide a 24/7 support. If no moderator responds soon and you are getting frustrated just leave the game or block the player. We will get to your ticket eventually and sort it out. 
+:exclamation: Please note that OGS is a free service and moderators are all volunteers. We cannot afford to provide 24/7 support. If no moderator responds soon and you are getting frustrated just leave the game or block the player. We will get to your ticket eventually and sort it out. 
 
 # Being a part of a Group
 Groups are a way for players to organize themselves into, well, groups of people (usually with some special common interest or goal). They can run their own tournaments, send members announcements, and have their own Ladders. Anyone can create a group but you can't create more than 2.
