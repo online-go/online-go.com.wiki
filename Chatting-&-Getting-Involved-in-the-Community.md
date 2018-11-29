@@ -27,7 +27,7 @@ The right column lists the users currently connected to the active room.
 Game chat is a chat that is linked to a specific game and visible only to players playing or watching that particular game. To learn more see the article under playing games. [(here)](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games#chatting-with-your-opponent-and-spectators)
 
 # Personal Messages
-To converse privately with only one particular player you have the option of private messages (PM). To start a private conversation just click on a player's name (In the chat, in your friendlist, or by searching his/her name by clicking the upper right menu icon) and select message. A small window will pop-up for you to type in. 
+To converse privately with only one particular player you have the option of private messages (PM). To start a private conversation just click on a player's name (In the chat, in your friendlist, or by searching his/her name by clicking the upper left menu icon) and select message. A small window will pop-up for you to type in. 
 
 :exclamation: Note that these messages are also stored only for a couple of days and up to several lines. So make sure to store any important info elsewhere.
 
