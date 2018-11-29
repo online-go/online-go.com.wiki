@@ -59,11 +59,12 @@ On each group page is a list of members (including admins), group news, Ladders,
 
 ## Group Privacy
 
-Groups can have several different privacy settings the can control who can join the group and who can see the details of the group. They are broken down into two sections
+Groups can have several different privacy settings that control who can join the group and who can see the details of the group. They are broken down into two sections
 
 **Join Privacy**
-Private: Members must be invited
 Public: Anyone can join
+Private: Members must be invited
+
 **Visibility Privacy**
 Visible: Anyone, including non-group members can see all details
 Hidden: Only group members can see group details
