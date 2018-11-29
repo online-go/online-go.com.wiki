@@ -17,7 +17,7 @@ There is also a separate room for any group you are subscribed to, and a "help" 
 
 To share something in the currently selected room, just type into the form at the bottom of the second column and hit enter. Be careful. Once said, what you say cannot be taken back or deleted. The chat only loads a handful of past lines and you cannot load more history. It is intended only for casual chat or asking for games. If you want to discuss a topic in more detail or need troubleshooting, using the forums might be better suited. 
 
-* If you type a full username into your message the message will be highlighted red for that user. To make it easier just hit "tab" after typing several first ladders and the page will auto-fill the rest.
+* If you type a full username into your message the message will be highlighted red for that user. To make it easier just hit "tab" after typing several of the first letters and the page will auto-fill the rest.
 
 * There are three colors users can have. Black is a regular user. Gold is a site supporter, and purple is reserved for site moderators and administrators.
 
