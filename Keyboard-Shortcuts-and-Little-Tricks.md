@@ -3,7 +3,7 @@ This is a list of those little tricks that can help you navigate OGS a little mo
 ## On Game Screen
 **LEFT AND RIGHT ARROW KEY** Switch to analyze mode (if enabled) and/or scroll through moves
 
-**SPACE ** Starts automatically re-playing moves from the current position onward (speed can be changed in settings)
+**SPACE** Starts automatically re-playing moves from the current position onward (speed can be changed in settings)
 
 **ESC** Returns to the current game position, closing analyze mode or estimate score. 
 
@@ -18,6 +18,6 @@ Hitting **TAB** after a couple of letters tries to autocomplete a username
 
 By typing **#(GAME NUMBER)** you can create a neat link to a game
 
-By typing **player (PLAYER NUMBER) you can create a neat link to a player's profile.
+By typing **player (PLAYER NUMBER)** you can create a neat link to a player's profile.
 
 By starting a message with **/me** you can make the rest of the line in italics
