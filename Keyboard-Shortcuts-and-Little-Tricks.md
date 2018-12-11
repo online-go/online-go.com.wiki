@@ -1,4 +1,4 @@
-This is a list of those little tricks that can help you navigate OGS a little more effectively.
+*This is a list of those little tricks that can help you navigate OGS a little more effectively.*
 
 ## On Game Screen
 **LEFT AND RIGHT ARROW KEY** Switch to analyze mode (if enabled) and/or scroll through moves
@@ -12,7 +12,7 @@ This is a list of those little tricks that can help you navigate OGS a little mo
 **F1-F12** Switch to analyze mode (if not already there) and selects a different tool. (Some of these buttons can however be overriden by your browser settings.)
 
 ## In Chat
-Typing anyone's name makes the message highlighted for him/her
+Typing a user's name makes the message highlighted for him/her
 
 Hitting **TAB** after a couple of letters tries to autocomplete a username
 
