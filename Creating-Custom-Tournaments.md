@@ -1,6 +1,6 @@
 This page is currently under active construction by Kosh.  
-Expected completion (gulp) no later than Jan 6th, 2019.
-
+Expected completion (gulp) no later than Jan 6th, 2019.  
+Nb.  Add pictures and links.
 ## Creating Custom Tournaments
 ---
 In regular games, OGS has a wide range of options for everything from rules sets to clock types and board sizes.  OGS also supports a large number of languages and groups which allows our diverse community to come together in a variety of different ways. 
