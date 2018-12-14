@@ -9,7 +9,7 @@ Some or all of these factors can be brought together to create all sorts of inte
 
 Before attempting to create a tournament it is a good idea to be familiar with the general information on tournaments and the available options for custom games.  Then try to form a general idea of who you're aiming to attract to the tournament and roughly what kind of tournament it will be.  
 Now you are ready to get stuck into the details:
-* [Selecting a Group to sponsor the tournament & tournament name](https://github.com/online-go/online-go.com/wiki/_new#selecting-a-group-to-sponsor-the-tournament--tournament-name)
+* Selecting a Group to sponsor the tournament & tournament name
 * When will it start 
 * What clock settings will the games be played with
 * Other tournament settings --Expand this later
