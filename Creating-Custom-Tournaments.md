@@ -7,8 +7,7 @@ In regular games, OGS has a wide range of options for everything from rule sets 
 
 Some or all of these factors can be brought together to create all sorts of interesting **Custom Tournaments**.
 
-Before attempting to create a tournament it is a good idea to be familiar with the general information on tournaments and the available options for custom games.  Then try to form a general idea of who you're aiming to attract to the tournament and roughly what kind of tournament it will be.  
-Now you are ready to get stuck into the details:
+Before attempting to create a tournament it is a good idea to be familiar with the general information on tournaments and the available options for custom games.  Then try to form a general idea of who you're aiming to attract to the tournament and roughly what kind of tournament it will be.  Now you are ready to get stuck into the details:
 * Selecting a Group to Sponsor the Tournament & Tournament Name
 * Start Date & Time 
 * What clock settings will the games be played with?
