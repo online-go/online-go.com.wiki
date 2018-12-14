@@ -9,12 +9,15 @@ Some or all of these factors can be brought together to create all sorts of inte
 
 Before attempting to create a tournament it is a good idea to be familiar with the general information on tournaments and the available options for custom games.  Then try to form a general idea of who you're aiming to attract to the tournament and roughly what kind of tournament it will be.  
 Now you are ready to get stuck into the details:
-* Selecting a Group to sponsor the tournament & tournament name
-* When will it start 
-* What clock settings will the games be played with
+* Selecting a Group to Sponsor the Tournament & Tournament Name
+* Start Date & Time 
+* What clock settings will the games be played with?
+* Description
+* Who can join?
+* Tournament Type and Related Details
 * Other tournament settings --Expand this later
 
-### Selecting a Group to sponsor the tournament & tournament name
+### Selecting a Group to Sponsor the Tournament & Tournament Name
 
 To create a tournament, you need to be a member of a group.  That group and it's logo will then appear in connection with your tournament.
 
@@ -25,4 +28,36 @@ The first thing people will see is the group, the name and a few basic details s
 
 Once you have chosen which group to use, go to that group's page, join if you aren't already a member and then click on the blue 'Create Tournament' button. (The group called 'OGS' makes a good default choice when a more targeted group is not appropriate).
 
-This will bring up a new tournament page ready to receive your detailed instructions in any order.  Add the name now or later.  All details can be changed right up until the tournament actually begins.
+This will bring up a new tournament page ready to receive all your detailed instructions in any order.  Add the tournament name now or later.  All details can be changed right up until the tournament actually begins.
+
+### Start Date & Time
+
+Immediately below the tournament name is the 'Start Time' Simply click on the date to change it using a little pop-up calendar and the time may be changed in 'text-edit' fashion.  When choosing the start date, try to allow enough time for people to join.  This is guess work of course but tournaments with a large minimum number of participants or tournaments with a narrow target audience may need more time to fill.
+
+### What clock settings will the games be played with?
+
+'Game Speed' allows you to select from correspondence, live and blitz.  Most custom tournaments are correspondence simply because these don't require everyone to be online at the same time.  If you are going to arrange a live or blitz tournament then you probably need to have a prearranged group of participants to make it work.
+
+Below 'Game Speed' are the usual options for time control.  Try not to select an option that is open to abuse.  Fischer is the most common for correspondence games.
+
+There is also a box that you can tick if you want the tournament to 'Pause on Weekends'.  If you tick it, this fact will be mentioned in an automatically generated summary of the clock settings.  Note however that if you don't tick the box, there is no automatic message to warn players that the tournament continues over the weekend.
+
+### Description
+
+This can be the place for a general summary of the tournament.  You can also use it to emphasise any details that users may not otherwise notice.  For example, 'Does NOT pause on weekends' if that's the case.
+
+You should also place any extra rules here as clearly as possible.  One colour Go and Tibetan Go are examples of this.  You may also leave it blank or use it for a simple greeting.
+
+### Who can join?
+
+On the right-hand-side, the first choice you need to make is about who can join, 'Exclusivity'.  The three options are:
+* Open - Anyone who meets the rank criteria below may join.
+* Members only - Only members of the group used to create the tournament may join.
+* Invite only - You must receive an invitation from the TD (Tournament Director) to join.  The process takes place after the tournament has been created.  There will be an invite option just above the list of participants.  The TD even has to send themselves an invitation if they wish to participate!
+
+It is also possible to 'kick' people from the tournament before it begins.  To do so, click on their name in the participants list and you will see 'kick' added to the usual options for challenge, message, friend etc.  Where possible it is better to exclude players in the original setup rather than kick them after they have joined.  For example; If your tournament is for beginners it is better to correctly set up the tournament rank restrictions rather than kicking every experienced player that joins.
+
+### Tournament Type and Related Details
+
+Below 'Exclusivity' is the important option for what type of tournament it will be.  Choose anything that you are familiar with.  The simplest are 'Round Robin' where everyone will have a game with everyone else all at the same time and 'Single Elimination' where participants play only one game at a time with the victors going into the next round.
+
