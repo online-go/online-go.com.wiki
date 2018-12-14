@@ -35,7 +35,7 @@ Immediately below the tournament name is the 'Start Time' Simply click on the da
 
 ### What clock settings will the games be played with?
 
-'Game Speed' allows you to select from correspondence, live and blitz.  Most custom tournaments are correspondence simply because these don't require everyone to be online at the same time.  If you are going to arrange a live or blitz tournament then you probably need to have a prearranged group of participants to make it work.
+'Game Speed' allows you to select from correspondence, live and blitz.  Most custom tournaments are correspondence simply because these don't require everyone to be online at the same time.  If you are going to arrange a live or blitz tournament then you probably need to have a prearranged group of participants to make it work.  Nb. OGS has a series of hourly automatic site-wide live tournaments that open for registration on the hour and start 30 minutes later.
 
 Below 'Game Speed' are the usual options for time control.  Try not to select an option that is open to abuse.  Fischer is the most common for correspondence games.
 
