@@ -13,7 +13,7 @@ Before attempting to create a tournament it is a good idea to be familiar with t
 * What clock settings will the games be played with?
 * Description
 * Who can join?
-* Tournament Type and Related Details
+* Tournament Type and Extra Parameters
 * Other tournament settings --Expand this later
 
 ### Selecting a Group to Sponsor the Tournament & Tournament Name
@@ -27,7 +27,7 @@ The first thing people will see is the group, the name and a few basic details s
 
 Once you have chosen which group to use, go to that group's page, join if you aren't already a member and then click on the blue 'Create Tournament' button. (The group called 'OGS' makes a good default choice when a more targeted group is not appropriate).
 
-This will bring up a new tournament page ready to receive all your detailed instructions in any order.  Add the tournament name now or later.  All details can be changed right up until the tournament actually begins.
+This will bring up a new tournament page ready to receive all your detailed instructions.  Add the tournament name now or later.  Details can be changed right up until the tournament actually begins.  From here on you may fill in the details in any order, so feel free to start with the things that you are sure about (like maybe board size) and then come back to any options that might require more thought.
 
 ### Start Date & Time
 
@@ -56,7 +56,7 @@ On the right-hand-side, the first choice you need to make is about who can join,
 
 It is also possible to 'kick' people from the tournament before it begins.  To do so, click on their name in the participants list and you will see 'kick' added to the usual options for challenge, message, friend etc.  Where possible it is better to exclude players in the original setup rather than kick them after they have joined.  For example; If your tournament is for beginners it is better to correctly set up the tournament rank restrictions rather than kicking every experienced player that joins.
 
-### Tournament Type and Related Details
+### Tournament Type and Extra Parameters
 
 Below 'Exclusivity' is the important option for what type of tournament it will be.  Choose anything that you are familiar with.  The simplest are 'Round Robin' where everyone will have a game with everyone else all at the same time and 'Single Elimination' where participants play only one game at a time with the victors going into the next round.
 
