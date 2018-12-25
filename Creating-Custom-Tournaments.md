@@ -60,3 +60,8 @@ It is also possible to 'kick' people from the tournament before it begins.  To d
 
 Below 'Exclusivity' is the important option for what type of tournament it will be.  Choose anything that you are familiar with.  The simplest are 'Round Robin' where everyone will have a game with everyone else all at the same time and 'Single Elimination' where participants play only one game at a time with the victors going into the next round.
 
+If you choose 'Round Robin', there are no extra parameters specific to that tournament type.  
+If you choose anything else you will have to select the 'Initial Pairing Method' and the 'Subsequent Pairing Method'.  These determine how entrants are paired for their games.  If your tournament is primarily about arranging exciting matches then pairing by 'strength' may be the best option. If your tournament is intended to be more competitive then pairing randomly may be the fairest option.  
+Additionally, if you have chosen 'McMahon' or 'Simultaneous McMahon' then you will need to set the 'Number of Rounds' and the 'McMahon Bars'.  In any McMahon tournament the lower ranked players get easier games (lower ranked opponents).  To prevent this from being an unfair advantage, lower ranked players start the tournament with some negative points.  All this is determined by the McMahon bar settings.  Lastly, if 'Simultaneous McMahon' is selected then you also need to set the 'Minimum Group Size'.
+
+
