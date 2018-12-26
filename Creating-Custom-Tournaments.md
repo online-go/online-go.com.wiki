@@ -50,7 +50,7 @@ On the right-hand-side, the first choice you need to make is about who can join,
 * Members only - Only members of the group used to create the tournament may join.
 * Invite only - Participants must receive an invitation from the TD (Tournament Director) to join.  The process takes place after the tournament has been created.  There will be an invite option just above the list of participants.  The TD even has to send themselves an invitation if they wish to participate!
 
-It is also possible to 'kick' people out of the tournament before it begins.  To do so, click on their name in the participants list and you will see 'kick' added to the usual options for challenge, message, friend etc.  Where possible it is better to exclude players in the original setup rather than kick them after they have joined.  For example; If your tournament is for beginners it is better to correctly set up the tournament rank restrictions rather than kicking every experienced player that joins.
+It is also possible to 'kick' people out of the tournament before it begins.  To do so, click on their name in the participants list and you will see 'kick' added to the usual options for challenge, message, friend etc.  Where possible it is better to exclude players in the original setup rather than kick them after they have joined.  For example, if your tournament is for beginners it is better to correctly set up the tournament rank restrictions rather than kicking every experienced player that joins.
 
 ### Tournament Type and Extra Parameters
 
