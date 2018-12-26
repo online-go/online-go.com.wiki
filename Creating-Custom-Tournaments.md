@@ -52,7 +52,7 @@ You should also place any extra rules here as clearly as possible.  One colour G
 On the right-hand-side, the first choice you need to make is about who can join, 'Exclusivity'.  The three options are:
 * Open - Anyone who meets the rank criteria below may join. (see [Rank Restrictions & Provisional Players](#rank-restriction-and-provisional-players))
 * Members only - Only members of the group used to create the tournament may join.
-* Invite only - You must receive an invitation from the TD (Tournament Director) to join.  The process takes place after the tournament has been created.  There will be an invite option just above the list of participants.  The TD even has to send themselves an invitation if they wish to participate!
+* Invite only - Participants must receive an invitation from the TD (Tournament Director) to join.  The process takes place after the tournament has been created.  There will be an invite option just above the list of participants.  The TD even has to send themselves an invitation if they wish to participate!
 
 It is also possible to 'kick' people from the tournament before it begins.  To do so, click on their name in the participants list and you will see 'kick' added to the usual options for challenge, message, friend etc.  Where possible it is better to exclude players in the original setup rather than kick them after they have joined.  For example; If your tournament is for beginners it is better to correctly set up the tournament rank restrictions rather than kicking every experienced player that joins.
 
@@ -61,7 +61,7 @@ It is also possible to 'kick' people from the tournament before it begins.  To d
 Below 'Exclusivity' is the important option for what type of tournament it will be.  Choose anything that you are familiar with.  The simplest are 'Round Robin' where everyone will have a game with everyone else all at the same time and 'Single Elimination' where participants play only one game at a time with the victors going into the next round.
 
 If you choose 'Round Robin', there are no extra parameters specific to that tournament type.  
-If you choose anything else you will have to select the 'Initial Pairing Method' and the 'Subsequent Pairing Method'.  These determine how entrants are paired for their games.  If your tournament is primarily about arranging exciting matches then pairing by 'strength' may be the best option. If your tournament is intended to be more competitive then pairing randomly may be the fairest option.  
+If you choose anything else you will have to select the 'Initial Pairing Method' and the 'Subsequent Pairing Method'.  These determine how entrants are paired for their games.  If your tournament is primarily about arranging exciting matches then pairing by 'strength' may be the best option. If your tournament is intended to be more competitive then pairing 'randomly' may be the fairest option.  
 Additionally, if you have chosen 'McMahon' or 'Simultaneous McMahon' then you will need to set the 'Number of Rounds' and the 'McMahon Bars'.  In any McMahon tournament the lower ranked players get easier games (lower ranked opponents).  To prevent this from being an unfair advantage, lower ranked players start the tournament with some negative points.  All this is determined by the McMahon bar settings.  Lastly, if 'Simultaneous McMahon' is selected then you also need to set the 'Minimum Group Size'.
 
 ### Number of Participants 'Players'
