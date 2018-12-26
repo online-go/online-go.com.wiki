@@ -1,7 +1,3 @@
-This page is currently under active construction by Kosh. (a complete novice at wiki construction) 
-Expected completion (gulp) no later than Jan 6th, 2019.  
-Note to self:  Add and links.
----
 ### Introduction
 In regular games, [OGS](https://online-go.com) has a wide range of options for everything from rule sets to clock types and board sizes.  OGS also supports a large number of languages and groups which allows our diverse community to come together in a variety of different ways. 
 
@@ -67,8 +63,8 @@ Additionally, if you have chosen 'McMahon' or 'Simultaneous McMahon' then you wi
 ### Number of Participants 'Players'
 
 This next decision goes hand-in-hand with Tournament Type.  What will the minimum & maximum number of participants be? A tournament will not start if the minimum number has not been reached so choose the smallest number that will still allow the tournament to function as intended.  The maximum number(M) has a big effect on the tournament depending on what type it is:
-* Round Robin: The maximum number (M) will determine how many simultaneous games each player might get (M-1).  Ten is a common maximum for round robins, giving each player nine simultaneous games as most.
-* Swiss & Elimination: The number of participants determines how many rounds the tournament will go for.  In the case of 'Single Elimination', tournament directors often choose M to be an power of 2 (eg 8, 16 or 32) making the number of rounds 3, 4 or 5 respectively.
+* Round Robin: The maximum number (M) will determine how many simultaneous games each player might get (M-1).  Ten is a common maximum for round robins.  This gives each player at most, nine simultaneous games.
+* Swiss & Elimination: The number of participants determines how many rounds the tournament will go for.  In the case of 'Single Elimination', tournament directors often choose M to be a power of 2 (eg 8, 16 or 32) making the number of rounds 3, 4 or 5 respectively.
 * McMahon: For a large number of participants it's best to choose a McMahon or Simultaneous McMahon type of tournament.  This is the case for the various OGS title tournaments.
 
 ### Rules, Board Size, Handicap
