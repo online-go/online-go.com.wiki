@@ -41,7 +41,7 @@ There is also a box that you can tick if you want the tournament to 'Pause on We
 
 This can be the place for a general summary of the tournament.  You can also use it to emphasise any details that users may not otherwise notice.  For example, 'Does NOT pause on weekends' if that's the case.
 
-You should also place any extra rules here as clearly as possible.  One colour Go and Tibetan Go are examples of this.  You may also leave it blank or use it for a simple greeting.
+You should also place any extra rules here as clearly as possible.  'One Colour Go' and 'Tibetan Go' are examples of this.  You may also leave it blank or use it for a simple greeting.
 
 ### Who can join?
 
