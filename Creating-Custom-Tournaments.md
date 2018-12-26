@@ -16,7 +16,7 @@ Before attempting to create a tournament it is a good idea to be familiar with t
 * Tournament Type and Extra Parameters
 * Number of Participants 'Players'
 * Rules, Board Size, Handicap
-* [Conditional Moves & Analysis](https://github.com/online-go/online-go.com/wiki/Creating-Custom-Tournaments/_edit#conditional-moves--analysis)
+* [Conditional Moves & Analysis](https://github.com/online-go/online-go.com/wiki/Creating-Custom-Tournaments#conditional-moves--analysis)
 * Rank Restriction and Provisional Players
 
 ### Selecting a Group to Sponsor the Tournament & Tournament Name
