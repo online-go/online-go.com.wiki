@@ -80,8 +80,8 @@ Rank Restriction is self explanatory and works the same way as for a custom game
 
 Lastly there is a check box to decide whether or not to allow provisional players to join the tournament.  This very much depends on the type of tournament.  If your tournament is open to all ranks and uses typical time settings then there is probably no reason to exclude provisional players.  Most provisional players are relatively new and unfamiliar with the site.  If your tournament has unusual time settings (eg. very fast correspondence) or tight rank restrictions (eg. 25kyu-15kyu) then it is probably wise to exclude provisional players whose actual rank may be far outside that intended for the tournament.
 
-! Remember to SAVE your tournament
+:exclamation: Remember to SAVE your tournament
 
-### A Final Note
+### A Final Note:
 
 The [OGS Forums](https://forums.online-go.com/) is a great place to raise any questions you might still have or to just share your confusion with others.  Have fun creating and participating in OGS tournaments.  It is a great feature of the site.
