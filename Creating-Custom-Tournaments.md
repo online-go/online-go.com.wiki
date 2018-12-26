@@ -4,7 +4,7 @@ In regular games, [OGS](https://online-go.com) has a wide range of options for e
 Some or all of these factors can be brought together to create all sorts of interesting **Custom Tournaments**.
 
 Before attempting to create a tournament it is a good idea to be familiar with the general information on [tournaments](https://github.com/online-go/online-go.com/wiki/Tournaments) and the available options for [custom games](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#custom-game).  Then try to form a general idea of who you're aiming to attract to the tournament and roughly what kind of tournament it will be.  Now you are ready to get stuck into the details:
-* [Selecting a Group to Sponsor the Tournament & Tournament Name](#selecting-a-group-to-sponsor-the-tournament--tournament-name)
+* [Selecting a Group to Sponsor the Tournament, Tournament Name](#selecting-a-group-to-sponsor-the-tournament--tournament-name)
 * [Start Date & Time](#start-date--time)
 * [What clock settings will the games be played with?](#what-clock-settings-will-the-games-be-played-with)
 * [Description](#Description)
