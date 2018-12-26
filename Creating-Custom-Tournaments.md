@@ -1,10 +1,10 @@
 ### Introduction
-In regular games, [OGS](https://online-go.com) has a wide range of options for everything from rule sets to clock types and board sizes.  OGS also supports a large number of languages and groups, which allows our diverse community to come together in a variety of different ways. 
+In regular games, [OGS](https://online-go.com) has a wide range of options for everything from rules to clock types and board sizes.  OGS also supports a large number of languages and groups, which allows our diverse community to come together in a variety of different ways. 
 
-Some or all of these factors can be brought together to create all sorts of interesting **Custom Tournaments**.
+These factors can be brought together to create all sorts of interesting **Custom Tournaments**.
 
-Before attempting to create a tournament it is a good idea to be familiar with the general information on [tournaments](https://github.com/online-go/online-go.com/wiki/Tournaments) and the available options for [custom games](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#custom-game).  Then try to form a general idea of who you're aiming to attract to the tournament and roughly what kind of tournament it will be.  Now you are ready to get stuck into the details:
-* [Selecting a Group to Sponsor the Tournament, Tournament Name](#selecting-a-group-to-sponsor-the-tournament--tournament-name)
+Before attempting to create a tournament, it is a good idea to be familiar with the general information on [tournaments](https://github.com/online-go/online-go.com/wiki/Tournaments) and the available options for [custom games](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#custom-game).  Try to form a general idea of who you're aiming to attract to the tournament and roughly what kind of tournament it will be.  Now you are ready to get stuck into the details:
+* [Selecting a Group to Sponsor the Tournament, Tournament Name](#selecting-a-group-to-sponsor-the-tournament-tournament-name)
 * [Start Date & Time](#start-date--time)
 * [What clock settings will the games be played with?](#what-clock-settings-will-the-games-be-played-with)
 * [Description](#Description)
@@ -15,7 +15,7 @@ Before attempting to create a tournament it is a good idea to be familiar with t
 * [Conditional Moves & Analysis](#conditional-moves--analysis)
 * [Rank Restriction and Provisional Players](#rank-restriction-and-provisional-players)
 
-### Selecting a Group to Sponsor the Tournament & Tournament Name
+### Selecting a Group to Sponsor the Tournament, Tournament Name
 
 To create a tournament, you need to be a member of a [group](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#being-a-part-of-a-group).  That group and it's logo will then appear in connection with your tournament.  Once created & saved, your tournament will appear on the [tournaments](https://online-go.com/tournaments) page.
 
