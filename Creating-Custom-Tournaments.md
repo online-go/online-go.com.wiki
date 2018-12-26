@@ -68,7 +68,7 @@ This next decision goes hand-in-hand with Tournament Type.  What will the minimu
 * McMahon: For a large number of participants it's best to choose a McMahon or Simultaneous McMahon type of tournament.  This is the case for the various OGS title tournaments.
 
 ### Rules, Board Size, Handicap
-These choices are the same as for a custom game except that for 'Handicap', you can only choose 'None' or 'Automatic'.
+These choices are the same as for a [custom game](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#custom-game) except that board size is restricted to 9x9, 13x13 or 19x19 and for 'Handicap', you can only choose 'None' or 'Automatic'.
 
 ### Conditional Moves & Analysis
 
