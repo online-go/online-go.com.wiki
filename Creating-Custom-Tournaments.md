@@ -1,5 +1,5 @@
 ### Introduction
-In regular games, [OGS](https://online-go.com) has a wide range of options for everything from rule sets to clock types and board sizes.  OGS also supports a large number of languages and groups which allows our diverse community to come together in a variety of different ways. 
+In regular games, [OGS](https://online-go.com) has a wide range of options for everything from rule sets to clock types and board sizes.  OGS also supports a large number of languages and groups, which allows our diverse community to come together in a variety of different ways. 
 
 Some or all of these factors can be brought together to create all sorts of interesting **Custom Tournaments**.
 
