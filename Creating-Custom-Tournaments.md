@@ -27,7 +27,7 @@ This will bring up a new tournament page ready to receive all your detailed inst
 
 ### Start Date & Time
 
-Immediately below the tournament name is the 'Start Time' Simply click on the date to change it using a little pop-up calendar and the time may be changed in 'text-edit' fashion.  When choosing the start date, try to allow enough time for people to join.  This is guess work of course but tournaments with a large minimum number of participants or tournaments with a narrow target audience may need more time to fill.  Nb. There is a check box labelled 'Start when full' on the right-hand-side of the tournament creation page.  Ticking this box will cause the tournament to start as soon as the maximum number of players allowed, have joined.
+Immediately below the tournament name is the 'Start Time'. Simply click on the date to change it using a little pop-up calendar and the time may be changed in 'text-edit' fashion.  When choosing the start date, try to allow enough time for people to join.  This is guess work of course but tournaments with a large minimum number of participants or tournaments with a narrow target audience may need more time to fill.  Nb. There is a check box labelled 'Start when full' on the right-hand-side of the tournament creation page.  Ticking this box will cause the tournament to start as soon as the maximum number of players allowed, have joined.
 
 ### What clock settings will the games be played with?
 
