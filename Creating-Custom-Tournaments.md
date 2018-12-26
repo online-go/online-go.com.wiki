@@ -19,7 +19,7 @@ Before attempting to create a tournament, it is a good idea to be familiar with 
 
 To create a tournament, you need to be a member of a [group](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#being-a-part-of-a-group).  That group and it's logo will then appear in connection with your tournament.  Once created & saved, your tournament will appear on the [tournaments](https://online-go.com/tournaments) page.
 
-The first thing people will see is the group, the name and a few basic details so it is a good idea to choose a group and name that helps people to find the right tournament for them.  For example, if your tournament will be fast correspondence, then it's a good idea to use that group.  Many users will recognise the logo.  Similarly if you wish to run a tournament for French speaking players then use the French group.  When it comes to naming your tournament the same idea applies.  If your tournament is intended for beginners then including that in the title will help attract participants.
+The first thing people will see is the group, the name and a few basic details, so it is a good idea to choose a group and name that helps people find the right tournament for them.  For example, if your tournament will be fast correspondence, then it's a good idea to use that group.  Many users will recognise the logo.  Similarly, if you wish to run a tournament for French speaking players then use the French group.  When it comes to naming your tournament the same idea applies.  If your tournament is intended for beginners then including that in the title will help attract participants.
 
 Once you have chosen which group to use, go to that group's page, join if you aren't already a member and then click on the blue 'Create Tournament' button. (The [group called 'OGS'](https://online-go.com/group/3) makes a good default choice when a more focused group is not suitable).
 
@@ -27,15 +27,17 @@ This will bring up a new tournament page ready to receive all your detailed inst
 
 ### Start Date & Time
 
-Immediately below the tournament name is the 'Start Time'. Simply click on the date to change it using a little pop-up calendar and the time may be changed in 'text-edit' fashion.  When choosing the start date, try to allow enough time for people to join.  This is guess work of course but tournaments with a large minimum number of participants or tournaments with a narrow target audience may need more time to fill.  Nb. There is a check box labelled 'Start when full' on the right-hand-side of the tournament creation page.  Ticking this box will cause the tournament to start as soon as the maximum number of players allowed, have joined.
+Immediately below the tournament name is the 'Start Time'. Set the date by clicking on it and using a little pop-up calendar. The time may be changed in 'text-edit' fashion or with it's own little pop-up.  When choosing the start date, try to allow enough time for people to join.  This is guess work of course.  Tournaments with a large minimum number of participants or tournaments with a narrow target audience may need more time to fill.  
+Note: There is a check box labelled 'Start when full' on the right-hand-side of the tournament creation page.  Ticking this box will cause the tournament to start as soon as the maximum number of players allowed, have joined.
 
 ### What clock settings will the games be played with?
 
-'Game Speed' allows you to select from correspondence, live and blitz.  Most custom tournaments are correspondence simply because these don't require everyone to be online at the same time.  If you are going to arrange a live or blitz tournament then you probably need to have a prearranged group of participants to make it work.  Nb. OGS has a series of hourly automatic site-wide live tournaments that open for registration on the hour and start 30 minutes later.
+'Game Speed' allows you to select from correspondence, live and blitz.  Most custom tournaments are correspondence simply because these don't require everyone to be online at the same time.  If you are going to arrange a live or blitz tournament then you probably need to have a prearranged group of participants to make it work.  
+Note: OGS has a series of hourly automatic site-wide live tournaments that open for registration on the hour and start 30 minutes later.
 
 Below 'Game Speed' are the usual options for time control.  Try not to select an option that is open to abuse.  Fischer is the most common for correspondence games.
 
-There is also a box that you can tick if you want the tournament to 'Pause on Weekends'.  If you tick it, this fact will be mentioned in an automatically generated summary of the clock settings.  Note however that if you don't tick the box, there is no automatic message to warn players that the tournament continues over the weekend.
+There is also a box that you can tick if you want the tournament to 'Pause on Weekends'.  If you tick it, this fact will be mentioned in an automatically generated summary of the clock settings.  Note however, that if you don't tick the box, there is no automatic message to warn players that the tournament continues over the weekend.
 
 ### Description
 
@@ -50,11 +52,11 @@ On the right-hand-side, the first choice you need to make is about who can join,
 * Members only - Only members of the group used to create the tournament may join.
 * Invite only - Participants must receive an invitation from the TD (Tournament Director) to join.  The process takes place after the tournament has been created.  There will be an invite option just above the list of participants.  The TD even has to send themselves an invitation if they wish to participate!
 
-It is also possible to 'kick' people out of the tournament before it begins.  To do so, click on their name in the participants list and you will see 'kick' added to the usual options for challenge, message, friend etc.  Where possible it is better to exclude players in the original setup rather than kick them after they have joined.  For example, if your tournament is for beginners it is better to correctly set up the tournament rank restrictions rather than kicking every experienced player that joins.
+It is also possible to 'kick' people out of the tournament before it begins.  To do so, click on their name in the participants list and you will see 'kick' added to the usual options for challenge, message, friend etc.  Where possible it is better to exclude players in the original setup rather than kick them after they have joined.  For example, if your tournament is for beginners, it is better to correctly set up the tournament rank restrictions rather than kicking every experienced player that joins.  If the tournament is intended for a group of friends, make it 'Invite only' rather than kicking everyone who isn't your friend!
 
 ### Tournament Type and Extra Parameters
 
-Below 'Exclusivity' is the important option for what type of tournament it will be.  Choose anything that you are familiar with.  The simplest are 'Round Robin' where everyone will have a game with everyone else all at the same time and 'Single Elimination' where participants play only one game at a time with the victors going into the next round.
+Below 'Exclusivity' is the important option for what type of tournament it will be.  Choose anything that you are familiar with.  The simplest are 'Round Robin' and 'Single Elimination'.  In a 'Round Robin', every participant will have a game against everyone else all at the same time.  With 'Single Elimination', participants play only one game at a time with the victors continuing into the next round.
 
 If you choose 'Round Robin', there are no extra parameters specific to that tournament type.  
 If you choose anything else you will have to select the 'Initial Pairing Method' and the 'Subsequent Pairing Method'.  These determine how entrants are paired for their games.  If your tournament is primarily about arranging exciting matches then pairing by 'strength' may be the best option. If your tournament is intended to be more competitive, then pairing 'randomly' may be the fairest option.  
@@ -65,22 +67,23 @@ Additionally, if you have chosen 'McMahon' or 'Simultaneous McMahon' then you wi
 This next decision goes hand-in-hand with Tournament Type.  What will the minimum & maximum number of participants be? A tournament will not start if the minimum number has not been reached so choose the smallest number that will still allow the tournament to function as intended.  The maximum number(M) has a big effect on the tournament depending on what type it is:
 * Round Robin: The maximum number (M) will determine how many simultaneous games each player might get (M-1).  Ten is a common maximum for round robins.  This gives each player at most, nine simultaneous games.
 * Swiss & Elimination: The number of participants determines how many rounds the tournament will go for.  In the case of 'Single Elimination', tournament directors often choose M to be a power of 2 (eg 8, 16 or 32) making the number of rounds 3, 4 or 5 respectively.
-* McMahon: For a large number of participants it's best to choose a McMahon or Simultaneous McMahon type of tournament.  This is the case for the various OGS title tournaments.
+* McMahon: For a large number of participants, it's best to choose McMahon or Simultaneous McMahon.  This is the case for the various [OGS Title Tournaments](https://online-go.com/group/515).
 
 ### Rules, Board Size, Handicap
 These choices are the same as for a [custom game](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#custom-game) except that board size is restricted to 9x9, 13x13 or 19x19 and for 'Handicap', you can only choose 'None' or 'Automatic'.
 
 ### Conditional Moves & Analysis
 
-These go together.  If you leave the box checked, then players will be able to enter conditional moves (simplifying and speeding up play) and use Analysis.  I recommend disabling this for live tournaments and enabling it for correspondence tournaments.  If you choose to do otherwise, it is probably worth making a note of it in the tournament description.
+These go together.  If you leave the box checked, then players will be able to enter conditional moves (simplifying and speeding up play) and use Analysis.  I recommend disabling this for live tournaments and enabling it for correspondence tournaments.  If you choose to do otherwise, it is probably worth making a note of it in the [tournament description](#description).
 
 ### Rank Restriction and Provisional Players
 
 Rank Restriction is self-explanatory and works the same way as for a custom game.  Note however that it is easier to attract participants if you keep the tournament as open as possible within the tournament concept that you have chosen.
 
-Lastly there is a check box to decide whether or not to allow provisional players to join the tournament.  This very much depends on the type of tournament.  If your tournament is open to all ranks and uses typical time settings then there is probably no reason to exclude provisional players.  Most provisional players are relatively new and unfamiliar with the site.  If your tournament has unusual time settings (eg. very fast correspondence) or tight rank restrictions (eg. 25kyu-15kyu) then it is probably wise to exclude provisional players whose actual rank may be far outside that intended for the tournament.
+Lastly, there is a check box to decide whether or not to allow provisional players to join the tournament.  This very much depends on the type of tournament.  If your tournament is open to all ranks and uses typical time settings then there is probably no reason to exclude provisional players.  Most provisional players are relatively new and unfamiliar with the site.  If your tournament has unusual time settings (eg. very fast correspondence) or tight rank restrictions (eg. 25kyu-15kyu) then it is probably wise to exclude provisional players whose actual rank may be far outside that intended for the tournament.
 
-:exclamation: Remember to SAVE your tournament
+:exclamation: Remember to SAVE your tournament  
+After you have saved your tournament, three new options appear under the tournament name: 'Edit Tournament', 'Start Tournament Now' and 'Delete Tournament'.
 
 ### A Final Note:
 
