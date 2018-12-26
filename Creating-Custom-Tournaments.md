@@ -15,7 +15,9 @@ Before attempting to create a tournament it is a good idea to be familiar with t
 * Who can join?
 * Tournament Type and Extra Parameters
 * Number of Participants 'Players'
-* Other tournament settings --Expand this later
+* Rules, Board Size, Handicap
+* Conditional Moves & Analysis
+* Rank Restriction and Provisional Players
 
 ### Selecting a Group to Sponsor the Tournament & Tournament Name
 
@@ -48,7 +50,7 @@ You should also place any extra rules here as clearly as possible.  One colour G
 ### Who can join?
 
 On the right-hand-side, the first choice you need to make is about who can join, 'Exclusivity'.  The three options are:
-* Open - Anyone who meets the rank criteria below may join.
+* Open - Anyone who meets the rank criteria below may join. (see Rank Restrictions & Provisional Players)
 * Members only - Only members of the group used to create the tournament may join.
 * Invite only - You must receive an invitation from the TD (Tournament Director) to join.  The process takes place after the tournament has been created.  There will be an invite option just above the list of participants.  The TD even has to send themselves an invitation if they wish to participate!
 
@@ -68,3 +70,20 @@ This next decision goes hand-in-hand with Tournament Type.  What will the minimu
 * Round Robin: The maximum number (M) will determine how many simultaneous games each player might get (M-1).  Ten is a common maximum for round robins, giving each player nine simultaneous games as most.
 * Swiss & Elimination: The number of participants determines how many rounds the tournament will go for.  In the case of 'Single Elimination', tournament directors often choose M to be an power of 2 (eg 8, 16 or 32) making the number of rounds 3, 4 or 5 respectively.
 * McMahon: For a large number of participants it's best to choose a McMahon or Simultaneous McMahon type of tournament.  This is the case for the various OGS title tournaments.
+
+### Rules, Board Size, Handicap
+These choices are the same as for a custom game except that for 'Handicap', you can only choose 'None' or 'Automatic'.
+
+### Conditional Moves & Analysis
+
+These go together.  If you leave the box checked, then players will be able to enter conditional moves (simplifying and speeding up play) and use Analysis.  I recommend disabling this for live tournaments and enabling it for correspondence tournaments.  If you choose to do otherwise, it is probably worth making a note of it in the tournament description.
+
+### Rank Restriction and Provisional Players
+
+Rank Restriction is self explanatory and works the same way as for a custom game.  Note however that it is easier to attract participants if you keep the tournament as open as possible within the tournament concept that you have chosen.
+
+Lastly there is a check box to decide whether or not to allow provisional players to join the tournament.  This very much depends on the type of tournament.  I like to be as inclusive as possible.  If your tournament is open to all ranks and uses typical time settings then there is probably no reason to exclude provisional players.  Most provisional players are relatively new and unfamiliar with the site.  If your tournament has unusual time settings (eg. very fast correspondence) or tight rank restrictions (eg. 25kyu-15kyu) then it is probably wise to exclude provisional players whose actual rank may be far outside that intended for the tournament.
+
+### A Final Note
+
+The OGS Forums is a great place to raise any questions you might still have or to just share your confusion with others.  Have fun creating and participating in OGS tournaments.  It is a great feature of the site.
