@@ -50,7 +50,7 @@ You should also place any extra rules here as clearly as possible.  One colour G
 ### Who can join?
 
 On the right-hand-side, the first choice you need to make is about who can join, 'Exclusivity'.  The three options are:
-* Open - Anyone who meets the rank criteria below may join. (see Rank Restrictions & Provisional Players)
+* Open - Anyone who meets the rank criteria below may join. (see [Rank Restrictions & Provisional Players](#rank-restriction-and-provisional-players))
 * Members only - Only members of the group used to create the tournament may join.
 * Invite only - You must receive an invitation from the TD (Tournament Director) to join.  The process takes place after the tournament has been created.  There will be an invite option just above the list of participants.  The TD even has to send themselves an invitation if they wish to participate!
 
