@@ -1,23 +1,23 @@
 This page is currently under active construction by Kosh. (a complete novice at wiki construction) 
 Expected completion (gulp) no later than Jan 6th, 2019.  
-Notes to self:  Add pictures and links.
+Note to self:  Add and links.
 ---
 ### Introduction
-In regular games, OGS has a wide range of options for everything from rule sets to clock types and board sizes.  OGS also supports a large number of languages and groups which allows our diverse community to come together in a variety of different ways. 
+In regular games, [OGS](https://online-go.com) has a wide range of options for everything from rule sets to clock types and board sizes.  OGS also supports a large number of languages and groups which allows our diverse community to come together in a variety of different ways. 
 
 Some or all of these factors can be brought together to create all sorts of interesting **Custom Tournaments**.
 
-Before attempting to create a tournament it is a good idea to be familiar with the general information on tournaments and the available options for custom games.  Then try to form a general idea of who you're aiming to attract to the tournament and roughly what kind of tournament it will be.  Now you are ready to get stuck into the details:
-* Selecting a Group to Sponsor the Tournament & Tournament Name
-* Start Date & Time 
-* What clock settings will the games be played with?
-* Description
-* Who can join?
-* Tournament Type and Extra Parameters
-* Number of Participants 'Players'
-* Rules, Board Size, Handicap
+Before attempting to create a tournament it is a good idea to be familiar with the general information on [tournaments](https://github.com/online-go/online-go.com/wiki/Tournaments) and the available options for [custom games](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#custom-game).  Then try to form a general idea of who you're aiming to attract to the tournament and roughly what kind of tournament it will be.  Now you are ready to get stuck into the details:
+* [Selecting a Group to Sponsor the Tournament & Tournament Name](#selecting-a-group-to-sponsor-the-tournament--tournament-name)
+* [Start Date & Time](#start-date--time)
+* [What clock settings will the games be played with?](#what-clock-settings-will-the-games-be-played-with)
+* [Description](#Description)
+* [Who can join?](#who-can-join)
+* [Tournament Type and Extra Parameters](#tournament-type-and-extra-parameters)
+* [Number of Participants 'Players'](#number-of-participants-players)
+* [Rules, Board Size, Handicap](#rules-board-size-handicap)
 * [Conditional Moves & Analysis](#conditional-moves--analysis)
-* Rank Restriction and Provisional Players
+* [Rank Restriction and Provisional Players](#rank-restriction-and-provisional-players)
 
 ### Selecting a Group to Sponsor the Tournament & Tournament Name
 
