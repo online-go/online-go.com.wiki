@@ -1,4 +1,6 @@
 *This is a list of those little tricks that can help you navigate OGS a little more effectively.*
+## Anywhere on OGS
+**Numpad 0** Open a searchbar
 
 ## On Game Screen
 **LEFT AND RIGHT ARROW KEY** Switch to analyze mode (if enabled) and/or scroll through moves
