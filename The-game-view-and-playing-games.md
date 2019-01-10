@@ -154,35 +154,22 @@ If you and your opponent cannot agree on the status of some stones, or if you mi
 If the game cannot be resolved for whatever reason (e.g., if it is unclear whether a group is in seki), then pause the game by mutual consent and click the Call moderator  button on the side panel.
 
 
-Additional Game Actions
-=======================
-
-On the right of the game view is a column of buttons. If you move the cursor over the doc expands to
-
-![Right Doc](https://ogs-forums.s3.dualstack.us-east-1.amazonaws.com/original/2X/1/147e3b882314de29ae49fa360a2743c466991c7d.png)
-
+# Additional Game Actions
+On the right of the game view is a column of buttons. If you move the cursor over the doc expands.
 From top to bottom you can do the actions by clicking the corresponding buttons:
 
-Tournament/Ladder 
------------------
-
-This button is only available if the game is part of a tournament or ladder. Clicking this button brings you to the tournament/ladder page the game belongs to.
+### Tournament/Ladder 
+_This button is only available if the game is part of a tournament or ladder._ Clicking this button brings you to the tournament/ladder page the game belongs to.
 >> TODO link to tournament/ladder help <<
 
-Sound Volume
-------------
-
+### Sound Volume
 Here you can adjust the volume of the sounds (stone tick and countdown voice). This only changes the sound volume for your current browser tab/window. To make the change permanent you have to click on the     <img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/save.svg" height="16"> icon
 
-Zen mode
---------
-
+### Zen mode
 If you go in zen mode, **everything** but the goban and play controls are hidden. 
 >> SCREENSHOT OF ZEN MODE HERE ? <<
 
-Toggle coordinates
-------------------
-
+### Toggle coordinates
 Here you can change the position of the coordinate labels on the goban. By clicking here you can cycle through
 1) Label on all 4 sides
 2) No labels
@@ -191,58 +178,38 @@ Here you can change the position of the coordinate labels on the goban. By click
 5) Labels on the bottom and right side
 6) Labels on the bottom and left side
 
-Game info
----------
-
+### Game info
 This opens a window with details of the game settings
 >> SCREENSHOT OF GAME INFO WINDOW <<
 
-[Analyze game](#explore-variations)
-----------------------------------
-
+### [Analyze game](#explore-variations)
 Opens the *move tree*
 
-[Plan conditional moves](#plan-conditional-moves)
--------------------------------------------------
-
+### [Plan conditional moves](#plan-conditional-moves)
 Opens the *conditional move tree*
 
-[Pause game](#pausing-and-resuming-a-game)
-------------------------------------------
+### [Pause game](#pausing-and-resuming-a-game)
 
-Review this game
-----------------
-    
+### Review this game 
 If you create a review, a copy of this game will be created and linked to this game. A review allows you to store comments and variations along the game tree. 
->> TODO LINK TO REVIEW GAME HELP <<
+[More about review here.](https://github.com/online-go/online-go.com/wiki/Reviews-&-Demos-&-Puzzles)
 
-Estimate score
---------------
+### Estimate score
+Clicking this button gives an estimate (and estimate only) of the current score. The estimate uses partly random playouts so you can click the button again for a possibly slightly different estimate. The estimator always counts under Chinese rules which usually yields the same result to other rulesets, but can differ under special circumstances.
 
->> TODO write section
-
-Fork game
----------
-
->> TODO link to create a game / fork game page <<
-
+### Fork game
 Game forking is when you start playing a game from a particular board position. So for instance, if you want to start playing a game starting at a particular move from another game, you can click this button to challenge another player or the computer. When the game begins, you will start at the same position you were looking at when you clicked **Fork game**
+:grey_exclamation: Forked games are never ranked
 
-Call moderator
---------------
-
+### Call moderator
 If there is a problem with the game that you cannot solve on your own, you can send a message to call a moderator for help. 
 
 Please try first to solve the problem yourself and talk with your opponent first before calling a moderator. The moderator team is run by volunteers and there is not someone present 24/7. Please do not spam the button several times. It will in fact make the reaction time slower for us. If no-one is showing up immediately and you are getting frustrated, just resign the game and play with someone nicer in the meantime. We will get to you eventually, annul the game, and punish the culprit where applicable. 
 
-Link the game
--------------
-
+### Link the game
 If you wish to share a link to this game with another person, you can either copy and paste the URL from your browser to your fried, or you can click here to open up a dialog box that contains the link to copy and paste to your fried. 
 
-Download SGF
-------------
-
+### Download SGF
 SGF files (which many Go programs can use to load a game) can be downloaded from any game by clicking this button. Note that if you have created a game where analysis mode has been disabled, you cannot download an SGF of it until the game has concluded.
 
 The SGF will contain all of the moves made throughout the game along with the chat log.
