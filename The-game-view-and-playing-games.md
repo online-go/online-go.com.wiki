@@ -93,12 +93,12 @@ To see past moves in a game you can use the turn navigation arrows found at the 
 
 From left to right the icons perform the following actions <br>
 <img src="https://github.com/FortAwesome/Font-Awesome/blob/master/svgs/solid/fast-backward.svg" height="16"> Go to the beginning of the game <br>
-<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/backward.svg" height="16"> Go 10 moves backward <br>
-<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/step-backward.svg" height="16"> Go to the move before <br>
-<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/play.svg" height="16"> Auto-play the game from here on and <img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/pause.svg" height="16"> stop the replay. You can change the time between moves on your [settings page](https://online-go.com/settings). <br>
-<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/step-forward.svg" height="16"> Go 1 move forward <br>
-<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/forward.svg" height="16"> Go 10 moves forward <br>
-<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/fast-forward.svg" height="16"> Go to the last move made.
+<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/svgs/solid/backward.svg" height="16"> Go 10 moves backward <br>
+<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/svgs/solid/step-backward.svg" height="16"> Go to the move before <br>
+<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/svgs/solid/play.svg" height="16"> Auto-play the game from here on and <img src="https://github.com/FortAwesome/Font-Awesome/blob/master/svgs/solid/pause.svg" height="16"> stop the replay. You can change the time between moves on your [settings page](https://online-go.com/settings). <br>
+<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/svgs/solid/step-forward.svg" height="16"> Go 1 move forward <br>
+<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/svgs/solid/forward.svg" height="16"> Go 10 moves forward <br>
+<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/svgs/solid/fast-forward.svg" height="16"> Go to the last move made.
 
 You can use the arrow keys on your keyboard. The left and right key will navigate you 1 move back and forth. 
 
@@ -165,7 +165,7 @@ _This button is only available if the game is part of a tournament or ladder._ C
 [More about tournaments here.](https://github.com/online-go/online-go.com/wiki/Tournaments)
 
 ### Sound Volume
-Here you can adjust the volume of the sounds (stone tick and countdown voice). This only changes the sound volume for your current browser tab/window. To make the change permanent you have to click on the     <img src="https://github.com/FortAwesome/Font-Awesome/tree/master/a/svg/solid/save.svg" height="16"> icon
+Here you can adjust the volume of the sounds (stone tick and countdown voice). This only changes the sound volume for your current browser tab/window. To make the change permanent you have to click on the <img src="https://github.com/FortAwesome/Font-Awesome/blob/master/svgs/solid/save.svg" height="16"> icon
 
 ### Zen mode
 If you go in zen mode, **everything** but the goban and play controls are hidden. 
