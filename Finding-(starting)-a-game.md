@@ -23,7 +23,7 @@ The settings are unique for each game speed.
 This option allows you to create a game precisely as you want and display it publically for anyone with an eligible rank to accept. 
 
 To accept a custom challenge from another player just look through the list below the automatch box (sorted by live first, correspondence second) and click "accept" to see the full details.  Check the details and then click "accept" or "close".
-If a challenge that would fully suit you is not avilabel , create your own by clicking the "Create" button. A window with preferences will pop up.
+If a challenge that would fully suit you is not avilable, **create your own** by clicking the "Create" button. A window with preferences will pop up.
 
 * Game name (this will be visible in your game records for easy identification of different games)
 * Private (when enabled only your opponent and our moderators will be able to observe the game. Even after the game is over it will remain inaccessible for others, unless you specifically invite them by the access settings from the dock panel)
