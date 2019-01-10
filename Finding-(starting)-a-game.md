@@ -6,9 +6,9 @@ Now is the time to actually play a game. We have two ways of getting a random ma
 Automatch is arguably the simplest way of finding a game. Just select your board size and click a button with your preferred game speed and then wait or chat, while the computer is looking for a match to suit you. If a match is found you will hear three dings to let you know (unless you disabled the alert in the settings).
 
 The three available game speeds are:
-* Blitz (very fast game with about 10s per move)
-* Normal (leisure paced game, but still done in one sitting - about 30s per move)
-* Correspondence (Game played over several days, where players are not present most of the time. About 1 day per move) _- You can press the correspondence button several times to create several challenges_
+* **Blitz** (very fast game with about 10s per move)
+* **Normal** (leisure paced game, but still done in one sitting - about 30s per move)
+* **Correspondence** (Game played over several days, where players are not present most of the time. About 1 day per move) _- You can press the correspondence button several times to create several challenges_
 
 ![Automatch](http://adamruzicka.cz/OGS/automatch.gif)
 
