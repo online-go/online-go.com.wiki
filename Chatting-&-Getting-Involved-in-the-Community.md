@@ -15,13 +15,15 @@ _We are happy to say that we have a lot of not only good but also very friendly 
 Chat is probably the fastest way to interact with many new players at once. Using the navbar you can navigate to Chat. The chat page is divided into three columns. In the first column You can see all the available rooms to chat in. There is a room for every language, but the English channel is usually the most active. 
 There is also a separate room for any group you are subscribed to, and a "help" channel for asking for help.
 
+![General chat](http://adamruzicka.cz/OGS/general chat.jpg)
+
 To share something in the currently selected room, just type into the form at the bottom of the second column and hit enter. Be careful. Once sent, what you said cannot be taken back or deleted. The chat only loads a handful of past lines and you cannot load more history. It is intended only for casual chat or asking for games. If you want to discuss a topic in more detail or need troubleshooting, using the [forums](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#forums) might be better suited. 
 
 * If you type a full username into your message the message will be highlighted red for that user. To make it easier just hit "tab" after typing several of the first letters and the page will auto-fill the rest.
 
 * There are three colors users can have:<br> 
 ![#f03c14]( https://via.placeholder.com/15/000000/000000?Text=+) Black is a regular user.<br> 
-![#f03c15]( https://via.placeholder.com/15/FFFF00/FFFF00?Text=+) Gold is a site supporter<br>
+![#f03c15]( https://via.placeholder.com/15/FFFF00/FFFF00?Text=+) Gold is a site supporter.<br>
 ![#f03c16]( https://via.placeholder.com/15/D3D3D3/D3D3D3?Text=+) Grey is for bots. (Sometimes they share predefined messages, sometimes their administrator can speak through them)<br>
 ![#f03c17]( https://via.placeholder.com/15/A020F0/A020F0?Text=+) purple is reserved for site moderators and administrators.
 
@@ -32,6 +34,8 @@ Game chat is a chat that is linked to a specific game and visible only to player
 
 # Personal Messages
 To converse privately with only one particular player you have the option of private messages (PM). To start a private conversation just click on a player's name (In the chat, in your friendlist, or by searching his/her name by clicking the upper left menu icon) and select message. A small window will pop-up for you to type in. 
+
+![PM](http://adamruzicka.cz/OGS/pm.gif)
 
 :exclamation: Note that these messages are stored only for a couple of days and up to several lines. So make sure to save any important info elsewhere.
 
@@ -49,6 +53,8 @@ There are two ways to issue a "ticket" for moderators.
 
 * If there is a problem in any particular game, you can report the game from the right hand side slide out menu. Click report and briefly but accurately describe the problem. 
 * If there is a problem not connected to a particular game you can click on any username and then click report. Be sure to provide a clear description of the problem. 
+
+![PM](http://adamruzicka.cz/OGS/report.gif)
 
 :exclamation: Please note that OGS is a free service and moderators are all volunteers. We cannot afford to provide 24/7 support. If no moderator responds soon and you are getting frustrated just leave the game or block the player. We will get to your ticket eventually and sort it out. 
 
