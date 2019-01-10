@@ -1,4 +1,4 @@
-_We are happy to say that we have a lot of not only good but also very friendly and helpful players who are happy to help with any questions or issues. There are several ways to communicate with other players at OGS:_
+_We are happy to say that we have a lot of not only good but also very friendly and helpful players who are glad to help with any questions or issues. There are several ways to communicate with other players at OGS:_
 
 **Chatting**
 * [Chat Room](#chat-room) 
