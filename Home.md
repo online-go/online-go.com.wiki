@@ -25,8 +25,8 @@ Below you should find answers to pretty much any qestion about using OGS service
 
 ### [Reviews & Demos & Puzzles](https://github.com/online-go/online-go.com/wiki/Reviews-&-Demos-&-Puzzles)
 * [Reviewing a Game](https://github.com/online-go/online-go.com/wiki/Reviews-&-Demos-&-Puzzles#review-an-existing-game)
-* [A Demo Board] (Making Moves for Both Players)](https://github.com/online-go/online-go.com/wiki/Reviews-&-Demos-&-Puzzles#create-a-demo-board)
-* [Solving and/or Creating Puzzles] (https://github.com/online-go/online-go.com/wiki/Reviews-&-Demos-&-Puzzles#creating-puzzles)
+* [A Demo Board](Making Moves for Both Players)](https://github.com/online-go/online-go.com/wiki/Reviews-&-Demos-&-Puzzles#create-a-demo-board)
+* [Solving and/or Creating Puzzles](https://github.com/online-go/online-go.com/wiki/Reviews-&-Demos-&-Puzzles#creating-puzzles)
 
 ### Tournaments
 * [About Tournaments](https://github.com/online-go/online-go.com/wiki/Tournaments)
@@ -37,5 +37,5 @@ Below you should find answers to pretty much any qestion about using OGS service
 * [Setting up Custom AI](https://github.com/online-go/online-go.com/wiki/Tips-&-Tricks#setting-up-a-bot-for-ogs)
 
 
-_This repository would not be possible without the huge help of our players. Big thanks to all of them, special thanks namely to: Conrad_Melville, Flovo, Kosh, Metaphysician splurgist :)._
+_This repository would not be possible without the huge help of our players. Big thanks to all of them, special thanks namely to: Conrad_Melville, Flovo, Kosh, Metaphysician splurgist :). Feel free to send them a thank you_
 
