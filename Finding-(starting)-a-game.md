@@ -18,10 +18,10 @@ If you are unhappy with the default settings, you can adjust the automatch by cl
 ![Automatch settings](http://adamruzicka.cz/OGS/adjustautomatch.jpg)
 
 The settings are unique for each game speed. 
-* Opponent rank range (limit the rank of opponents that will be able to play with you) "-" being how many ranks weaker your opponent can be and "+" being how many ranks stronger.
-* Handicap (you can select to prefer or require playing with or without a handicap)
-* Time Control (prefer or require certain time control)
-* Rules (prefer or require selected rules - like Japanese or Chinese)
+* **Opponent rank range** (limit the rank of opponents that will be able to play with you) "-" being how many ranks weaker your opponent can be and "+" being how many ranks stronger.
+* **Handicap** (you can select to prefer or require playing with or without a handicap)
+* **Time Control** (prefer or require certain time control)
+* **Rules** (prefer or require selected rules - like Japanese or Chinese)
 
 # Custom Game
 This option allows you to create a game precisely as you want and display it publically for anyone with an eligible rank to accept. 
@@ -31,19 +31,19 @@ If a challenge that would fully suit you is not avilable, **create your own** by
 
 ![Custom settings](http://adamruzicka.cz/OGS/custom.jpg)
 
-* Game name (this will be visible in your game records for easy identification of different games)
-* Private (when enabled only your opponent and our moderators will be able to observe the game. Even after the game is over it will remain inaccessible for others, unless you specifically invite them by the access settings from the dock panel)
-* Ranked (when disabled the game will not count towards player's rating - just for fun.) Note: Ranked games can't be private.
-* Board Size (select one of the "common" board sizes or define your own by selecting custom)
-* Rules (select what rule sets you want to play under. Most common is Japanese. For differences check here: https://senseis.xmp.net/?RulesOfGo)
-* Game Speed (switch between Blitz, Live, or Correspondence speed.)
-* Time Control (for differences between game clocks check [here](#basic-time-controls-explained))
-* Pause on weekends _only available for correspondence games_ (the clock will be paused during weekends)
-* Handicap (enable automatic or adjust the number of handicap stones)
-* Komi (komi is the compensation for white having the second move. You can set custom amount - _only in unranked games_)
-* Your Color (random will pick on random, Automatic assigns white to the stronger player or chose black or white directly)
-* Disable Analysis (when checked you and your opponent will be unable to test variations with Analysis mode until the game is over. This also disables conditional moves in correspondence games)
-* Restrict Rank (when checked you can choose the range of ranks that may accept your game.  "Minimum Ranking" refers to the weakest allowed rank and "Maximum Ranking", the strongest.)  Note: If you don't restrict rank, a limit of +-9 still applies for ranked games.
+* **Game name** (this will be visible in your game records for easy identification of different games)
+* **Private** (when enabled only your opponent and our moderators will be able to observe the game. Even after the game is over it will remain inaccessible for others, unless you specifically invite them by the access settings from the dock panel)
+* **Ranked** (when disabled the game will not count towards player's rating - just for fun.) Note: Ranked games can't be private.
+* **Board Size** (select one of the "common" board sizes or define your own by selecting custom)
+* **Rules** (select what rule sets you want to play under. Most common is Japanese. For differences check here: https://senseis.xmp.net/?RulesOfGo)
+* **Game Speed** (switch between Blitz, Live, or Correspondence speed.)
+* **Time Control** (for differences between game clocks check [here](#basic-time-controls-explained))
+* **Pause on weekends** _only available for correspondence games_ (the clock will be paused during weekends)
+* **Handicap** (enable automatic or adjust the number of handicap stones)
+* **Komi** (komi is the compensation for white having the second move. You can set custom amount - _only in unranked games_)
+* **Your Color** (random will pick on random, Automatic assigns white to the stronger player or chose black or white directly)
+* **Disable Analysis** (when checked you and your opponent will be unable to test variations with Analysis mode until the game is over. This also disables conditional moves in correspondence games)
+* **Restrict Rank** (when checked you can choose the range of ranks that may accept your game.  "Minimum Ranking" refers to the weakest allowed rank and "Maximum Ranking", the strongest.)  Note: If you don't restrict rank, a limit of +-9 still applies for ranked games.
 
 Click "Create Challenge" when all is set and wait for your game.
 
