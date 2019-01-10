@@ -15,7 +15,7 @@ _We are happy to say that we have a lot of not only good but also very friendly 
 Chat is probably the fastest way to interact with many new players at once. Using the navbar you can navigate to Chat. The chat page is divided into three columns. In the first column You can see all the available rooms to chat in. There is a room for every language, but the English channel is usually the most active. 
 There is also a separate room for any group you are subscribed to, and a "help" channel for asking for help.
 
-To share something in the currently selected room, just type into the form at the bottom of the second column and hit enter. Be careful. Once sent, what you said cannot be taken back or deleted. The chat only loads a handful of past lines and you cannot load more history. It is intended only for casual chat or asking for games. If you want to discuss a topic in more detail or need troubleshooting, using the [forums](https://forums.online-go.com/) might be better suited. 
+To share something in the currently selected room, just type into the form at the bottom of the second column and hit enter. Be careful. Once sent, what you said cannot be taken back or deleted. The chat only loads a handful of past lines and you cannot load more history. It is intended only for casual chat or asking for games. If you want to discuss a topic in more detail or need troubleshooting, using the [forums](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#forums) might be better suited. 
 
 * If you type a full username into your message the message will be highlighted red for that user. To make it easier just hit "tab" after typing several of the first letters and the page will auto-fill the rest.
 
@@ -35,7 +35,7 @@ To converse privately with only one particular player you have the option of pri
 :exclamation: Note that these messages are stored only for a couple of days and up to several lines. So make sure to save any important info elsewhere.
 
 # Forums
-Forums is the best place to discuss a particular topic for a longer time, talk about bugs or potential new features. Go to forums.online-go.com or navigate there via the navbar or menu. You do not have to create a new account, as long as you are logged in on the game site just click log-in in the upper right corner and your account will automatically be linked. 
+Forums is the best place to discuss a particular topic for a longer time, talk about bugs or potential new features. Go to [https://forums.online-go.com]forums.online-go.com or navigate there via the navbar or menu. You do not have to create a new account, as long as you are logged in on the game site just click log-in in the upper right corner and your account will automatically be linked. 
 
 # Chat Related Problems
 Our website is visited by many users of different habits and from different cultures. Sometimes that can mean that you will not get along with everybody. Please try to be open-minded and tolerant. If you are not getting along with another user often times the best solution is to block them. By clicking on any username and selecting block you can prevent any user from sending you messages and our website will not display any of his/her chats to you. You can also block them from accepting your games. 
