@@ -1,6 +1,6 @@
 *This is a list of those little tricks that can help you navigate OGS a little more effectively.*
 ## Anywhere on OGS
-**Numpad 0** Open a searchbar
+**Numpad 0** Open a searchbar (except for in chat where it just types 0)
 
 ## On Game Screen
 **LEFT AND RIGHT ARROW KEY** Switch to analyze mode (if enabled) and/or scroll through moves
@@ -9,7 +9,7 @@
 
 **ESC** Returns to the current game position, closing analyze mode or estimate score. 
 
-**SHIFT + LEFT MOUSE BUTTON on any stone or intersection** jumps to a move in which that space was played
+**SHIFT + LEFT MOUSE BUTTON on any stone or intersection** jumps to a move number in which that coordinate was played
 
 **F1-F12** Switch to analyze mode (if not already there) and selects a different tool. (Some of these buttons can however be overriden by your browser settings.)
 
