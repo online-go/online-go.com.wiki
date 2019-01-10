@@ -4,7 +4,7 @@ _Everyone can observe public games and general chat. But if you want to join in 
 
 To create a new account go to https://online-go.com/register or navigate to that page from any online-go.com screen by clicking Sign In in the upper right corner of the screen and then the register button.
 
-`TODO: SCREENSHOT HERE`
+![register an account](http://adamruzicka.cz/OGS/register.gif)
 
 Start the registration by choosing a username and a password. Providing e-mail is optional. However (to combat spam) accounts without a verified e-mail address are not allowed to use chat. Do not think too hard about any of these steps, you can adjust all the information later should you want to. Complete the registration by clicking "Sign up". Your new account will be created within seconds. 
 
