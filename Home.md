@@ -38,4 +38,6 @@ Below you should find answers to pretty much any qestion about using OGS service
 
 ### [Frequently Asked Questions (FAQ)](https://forums.online-go.com/t/frequently-asked-questions-faq/)
 
+
+
 _This repository would not be possible without the huge help of our players. Big thanks to all of them, special thanks namely to: [Conrad_Melville](https://online-go.com/player/391401/), [Flovo](https://online-go.com/player/449941/), [Kosh](https://online-go.com/player/497519/), [Metaphysician splurgist](https://online-go.com/player/479173/) :). Feel free to send them a thank you._
