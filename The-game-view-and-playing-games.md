@@ -92,7 +92,7 @@ Reviewing past moves
 To see past moves in a game you can use the turn navigation arrows found at the bottom of the board. 
 
 From left to right the icons perform the following actions <br>
-<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/fast-backward.svg" height="16"> Go to the beginning of the game <br>
+<img src="https://github.com/FortAwesome/Font-Awesome/blob/master/svgs/solid/fast-backward.svg" height="16"> Go to the beginning of the game <br>
 <img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/backward.svg" height="16"> Go 10 moves backward <br>
 <img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/step-backward.svg" height="16"> Go to the move before <br>
 <img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/play.svg" height="16"> Auto-play the game from here on and <img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/pause.svg" height="16"> stop the replay. You can change the time between moves on your [settings page](https://online-go.com/settings). <br>
@@ -181,7 +181,6 @@ Here you can change the position of the coordinate labels on the goban. By click
 
 ### Game info
 This opens a window with details of the game settings
->> SCREENSHOT OF GAME INFO WINDOW <<
 
 ### [Analyze game](#explore-variations)
 Opens the *move tree*
