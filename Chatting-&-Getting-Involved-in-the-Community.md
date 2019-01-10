@@ -20,7 +20,7 @@ To share something in the currently selected room, just type into the form at th
 * If you type a full username into your message the message will be highlighted red for that user. To make it easier just hit "tab" after typing several of the first letters and the page will auto-fill the rest.
 
 * There are three colors users can have. Black is a regular user. 
-![#f03c15](https://placehold.it/15/FFFFFF/000000?text=+)Gold is a site supporter
+![#f03c15]( https://via.placeholder.com/150/FFFF00/000000?Text=)Gold is a site supporter
 purple is reserved for site moderators and administrators.
 
 The right column lists the users currently connected to the active room. 
