@@ -1,3 +1,41 @@
 Welcome to the online-go.com wiki!
+Below you should find answers to pretty much any qestion about using OGS services. If you find any information missing or incorrect we would be very grateful if you let us know by starting a thread at the [forums](https://forums.online-go.com/)
 
-At the moment the page is under construction and some of the information is missing/can be misleading. 
+### [First steps:](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account)
+* [Registering an Account](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#creating-a-new-account-signing-up)
+* [Your Account Preferences](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#adjust-everything-to-your-preference)
+* [Your Profile](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#profile)
+* [Lerning the Rules of Go](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#learning-the-rules-of-go)
+* [Understanding Your Rank](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#your-rating)
+* [Our Terms of Service](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#terms-of-service)
+
+### [Finding a Game:](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game)
+* [By Automatch](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#automatch-quick-match-finder)
+* [Custom Challenges](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#custom-game)
+* [Challenging a Player Directly](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#challenging-a-player-a-friend-directly)
+* [Challenging a Bot (Computer/AI)](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#play-with-a-bot-ai)
+* [Basic Differences Between Time Settings](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#basic-time-controls-explained)
+
+### [Actually Playing a Game](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games)
+* [Basic Controls](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games#playing-games)
+* [Chatting in Game](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games#chatting-with-your-opponent-and-spectators)
+* [Analyzing a Game](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games#analyze-a-game)
+* [Scoring a Game](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games#scoring-the-stone-removal-phase)
+* [Additional Game Controls](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games#additional-game-actions)
+
+### [Reviews & Demos & Puzzles](https://github.com/online-go/online-go.com/wiki/Reviews-&-Demos-&-Puzzles)
+* [Reviewing a Game](https://github.com/online-go/online-go.com/wiki/Reviews-&-Demos-&-Puzzles#review-an-existing-game)
+* [A Demo Board] (Making Moves for Both Players)](https://github.com/online-go/online-go.com/wiki/Reviews-&-Demos-&-Puzzles#create-a-demo-board)
+* [Solving and/or Creating Puzzles] (https://github.com/online-go/online-go.com/wiki/Reviews-&-Demos-&-Puzzles#creating-puzzles)
+
+### Tournaments
+* [About Tournaments](https://github.com/online-go/online-go.com/wiki/Tournaments)
+* [Creating Custom Tournaments](https://github.com/online-go/online-go.com/wiki/Creating-Custom-Tournaments)
+
+### [Tips and Tricks](https://github.com/online-go/online-go.com/wiki/Tips-&-Tricks)
+* [Keyboard Shortcuts](https://github.com/online-go/online-go.com/wiki/Tips-&-Tricks#keyboard-shortcuts)
+* [Setting up Custom AI](https://github.com/online-go/online-go.com/wiki/Tips-&-Tricks#setting-up-a-bot-for-ogs)
+
+
+_This repository would not be possible without the huge help of our players. Big thanks to all of them, special thanks namely to: Conrad_Melville, Flovo, Kosh, Metaphysician splurgist :)._
+
