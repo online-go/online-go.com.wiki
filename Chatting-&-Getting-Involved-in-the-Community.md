@@ -32,7 +32,7 @@ Game chat is a chat that is linked to a specific game and visible only to player
 # Personal Messages
 To converse privately with only one particular player you have the option of private messages (PM). To start a private conversation just click on a player's name (In the chat, in your friendlist, or by searching his/her name by clicking the upper left menu icon) and select message. A small window will pop-up for you to type in. 
 
-:exclamation: Note that these messages are also stored only for a couple of days and up to several lines. So make sure to store any important info elsewhere.
+:exclamation: Note that these messages are stored only for a couple of days and up to several lines. So make sure to save any important info elsewhere.
 
 # Forums
 Forums is the best place to discuss a particular topic for a longer time, talk about bugs or potential new features. Go to forums.online-go.com or navigate there via the navbar or menu. You do not have to create a new account, as long as you are logged in on the game site just click log-in in the upper right corner and your account will automatically be linked. 
