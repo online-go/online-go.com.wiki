@@ -10,8 +10,12 @@ The three available game speeds are:
 * Normal (leisure paced game, but still done in one sitting - about 30s per move)
 * Correspondence (Game played over several days, where players are not present most of the time. About 1 day per move) _- You can press the correspondence button several times to create several challenges_
 
+![Automatch](http://adamruzicka.cz/OGS/automatch.gif)
+
 ### Adjusting the Automatch
 If you are unhappy with the default settings, you can adjust the automatch by clicking the cog button in the upper right of the Automatch window
+
+![Automatch settings](http://adamruzicka.cz/OGS/adjustautomatch.jpg)
 
 The settings are unique for each game speed. 
 * Opponent rank range (limit the rank of opponents that will be able to play with you) "-" being how many ranks weaker your opponent can be and "+" being how many ranks stronger.
@@ -24,6 +28,8 @@ This option allows you to create a game precisely as you want and display it pub
 
 To accept a custom challenge from another player just look through the list below the automatch box (sorted by live first, correspondence second) and click "accept" to see the full details.  Check the details and then click "accept" or "close".
 If a challenge that would fully suit you is not avilable, **create your own** by clicking the "Create" button. A window with preferences will pop up.
+
+![Custom settings](http://adamruzicka.cz/OGS/custom.jpg)
 
 * Game name (this will be visible in your game records for easy identification of different games)
 * Private (when enabled only your opponent and our moderators will be able to observe the game. Even after the game is over it will remain inaccessible for others, unless you specifically invite them by the access settings from the dock panel)
@@ -46,10 +52,14 @@ To issue a direct challenge you have to find the player first. Clicking the uppe
 
 A familiar challenge box will pop up. Set up your preferences just like before and click "Send Challenge"
 
+![Direct challenge](http://adamruzicka.cz/OGS/direct.gif)
+
 # Play with a Bot (AI)
 :grey_exclamation: Bots are not run by OGS but by our players. You can find the administrator of a bot and details about it in the bot's profile.
 
 To challenge a robot rather than a human, click Computer on the Play page. A challenge window similar to custom games will appear. Select the preferred robot (their approximate ranks are displayed) and your preferences.
+
+![Bot](http://adamruzicka.cz/OGS/challengeabot.jpg)
 
 :exclamation: Certain bots only accept a limited variety of settings. If your game is getting rejected try looking into the bots profile by searching its name to see what sort of challenges the bot accepts.
 
