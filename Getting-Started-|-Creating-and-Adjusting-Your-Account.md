@@ -17,27 +17,27 @@ You can manage most of your account behaviour in the preferences. Clicking the u
 
 In the left column  you can adjust:
 ### General Settings
-* Language of the interface (By default your browser language is chosen)
-* Profanity filter (Censors swearwords. To disable - simply switch to a language you do not expect to be using)
-* Game thumbnail list threshold (limit the number of thumbnails that can be loaded - to minimize data / performance consumption)
-* Desktop notifications
-* Show offline friends on list (when disabled - only friends that are online will be listed)
-* Hide special Unicode symbols... (symbols like emojis will not be visible)
-* Never show the "needs translation"... (when enabled - you will not be notified about translations needed for your language)
-* Show tournament indicator (when disabled - you will not be notified about open site wide tournaments)
+* **Language** of the interface (By default your browser language is chosen)
+* **Profanity filter** (Censors swearwords. To disable - simply switch to a language you do not expect to be using)
+* **Game thumbnail list threshold** (limit the number of thumbnails that can be loaded - to minimize data / performance consumption)
+* **Desktop notifications**
+* **Show offline friends on list** (when disabled - only friends that are online will be listed)
+* **Hide special Unicode symbols**... (symbols like emojis will not be visible)
+* **Never show the "needs translation"**... (when enabled - you will not be notified about translations needed for your language)
+* **Show tournament indicator** (when disabled - you will not be notified about open site wide tournaments)
 
 ### Game Preferences
-* Sound (the volume of stone clicks and voice countdown)
-* Automatch Alert (the volume of the alert that your automatch game request has been accepted)
-* Game-control-dock pop-out delay (how long it takes for the game screen menu to pop in - to prevent accidental mouse overs.)
-* Voice countdown (when disabled - there will be no audible notification that your game clock is running out)
-* Board labelling (style of coordinates next to the game board)
-* Live game submit mode (how moves will be submitted in a live match - change to double click or submit button if you need to prevent missclicks)
-* Correspondence submit mode (how moves will be submitted in a correspondence match)
-* Auto-advance... (after a move is made in a correspondence game another game will be loaded immediately if you have a move to make)
-* Autoplay delay (choose an interval between moves when automatically replaying a finished game by the play button below the board)
-* Always disable analysis (applies only for you, not your opponent)
-* Dynamic title (relevant only for streamers - they will understand)
+* **Sound** (the volume of stone clicks and voice countdown)
+* **Automatch Alert** (the volume of the alert that your automatch game request has been accepted)
+* **Game-control-dock pop-out delay** (how long it takes for the game screen menu to pop in - to prevent accidental mouse overs.)
+* **Voice countdown** (when disabled - there will be no audible notification that your game clock is running out)
+* **Board labelling** (style of coordinates next to the game board)
+* **Live game submit mode** (how moves will be submitted in a live match - change to double click or submit button if you need to prevent missclicks)
+* **Correspondence submit mode** (how moves will be submitted in correspondence matches)
+* **Auto-advance**... (after a move is made in a correspondence game another game will be loaded immediately if you have a move to make)
+* **Autoplay delay** (choose an interval between moves when automatically replaying a finished game by the play button below the board)
+* **Always disable analysis** (applies only for you, not your opponent)
+* **Dynamic title** (relevant only for streamers - they will understand)
 
 ### Email Notifications
 Choose what you wish to be notified about by e-mail (had you provided one of course).
@@ -68,16 +68,16 @@ Here you can re-open your finished games and see your past opponents.
 Here are listed reviews and demo boards you have started.
 
 ## Theme settings
-Click the upper right avatar picture on any page. It brings up your notification panel and theme settings. Here you can switch between light and tark overall theme and also change the look of the board to your preference (including custom color of the stones which allows for playing one-color Go should you want to).
+Click the upper right avatar picture on any page. It brings up your notification panel and theme settings. Here you can switch between light and dark overall theme and also change the look of the board to your preference (including custom color of the stones which allows for playing one-color Go should you want to).
 
 # Learning the Rules of Go
 If you need to brush up on the rules of the game (and I encourage you to do so before you start playing) we have a short guide for you. Clicking the upper left OGS logo brings out a menu. Choose Learn to play Go. An interactive guide will walk you through the rest. Or click [here](https://online-go.com/learn-to-play-go).
 
 # Your rating
-To be able to provide equally matched and exciting games we calculate the players rank with a system based on Glicko II formula (https://en.wikipedia.org/wiki/Glicko_rating_system). When you start your rank (next to your name) is displayed as "?" because the system has no information on your actual strength. This will quickly change if you play several ranked matches (usually about 5 are needed).
+To be able to provide equally matched and exciting games we calculate the players rank with a system based on Glicko II formula (https://en.wikipedia.org/wiki/Glicko_rating_system). When you start, your rank (next to your name) is displayed as "?" because the system has no information on your actual strength. This will quickly change if you play several ranked matches (usually about 5 are needed).
 
 Although we calculate the rating in Glicko points for easier orientation the rank next to your name is converted to traditional kyu/dan. Kyu (a student rank) starts on 25k and as you get better you will eventually climb to 1k (which is the highest kyu rank). If you surpass this you will become a Dan (a master rank) and starting from 1d will grow up to a maximum of 9d.
 
 # Terms of Service
 For a full version of our ToS visit: https://online-go.com/docs/terms-of-service
-Short version is: Do not be intentionally disruptive of our nice little server. We like it here and do not condone any cheating, racism, vulgarities, threats, spam, and anything potentially harmful or illegal. Also we cannot guarantee that any records of your games or files will be here forever. Thank you and have fun playing. 
+Short version is: Do not be intentionally disruptive of our nice little server. We like it here and do not condone any cheating, racism, vulgarities, threats, spam, and anything potentially harmful or illegal. We cannot guarantee that any records of your games or files will be here forever. Thank you and have fun playing. 
