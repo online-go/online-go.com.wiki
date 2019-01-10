@@ -15,7 +15,7 @@ _We are happy to say that we have a lot of not only good but also very friendly 
 Chat is probably the fastest way to interact with many new players at once. Using the navbar you can navigate to Chat. The chat page is divided into three columns. In the first column You can see all the available rooms to chat in. There is a room for every language, but the English channel is usually the most active. 
 There is also a separate room for any group you are subscribed to, and a "help" channel for asking for help.
 
-![General chat](http://adamruzicka.cz/OGS/general chat.jpg)
+![General chat](http://adamruzicka.cz/OGS/generalchat.jpg)
 
 To share something in the currently selected room, just type into the form at the bottom of the second column and hit enter. Be careful. Once sent, what you said cannot be taken back or deleted. The chat only loads a handful of past lines and you cannot load more history. It is intended only for casual chat or asking for games. If you want to discuss a topic in more detail or need troubleshooting, using the [forums](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#forums) might be better suited. 
 
