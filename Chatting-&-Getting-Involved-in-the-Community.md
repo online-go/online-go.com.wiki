@@ -46,7 +46,7 @@ Our website is visited by many users of different habits and from different cult
 If there is any problem worth of our attention or you have any question for us, we are always happy to hear you out. You can of course PM anyone from our team directly, but often it is more efficient to issue a "ticket" any of us can see and respond to.
 There are two ways to issue a "ticket" for moderators.
 
-* If there is a problem in any particular game, you can report the game from the right hand side slide out menu. Click report and briefly describe the problem. 
+* If there is a problem in any particular game, you can report the game from the right hand side slide out menu. Click report and briefly but accurately describe the problem. 
 * If there is a problem not connected to a particular game you can click on any username and then click report. Be sure to provide a clear description of the problem. 
 
 :exclamation: Please note that OGS is a free service and moderators are all volunteers. We cannot afford to provide 24/7 support. If no moderator responds soon and you are getting frustrated just leave the game or block the player. We will get to your ticket eventually and sort it out. 
