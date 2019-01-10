@@ -1,7 +1,9 @@
 ![Game view](https://ogs-forums.s3.dualstack.us-east-1.amazonaws.com/original/2X/e/e1b8dc5353963547094b76da4011370f060ca89c.jpeg)
->> TODO RENAME BOXES IN SCREENSHOT TO FIT WITH DESCRIPTION BELOW <<
 
 The game view gives you access to anything needed to actually play a game.
+
+![Game view](http://adamruzicka.cz/OGS/gamview.jpg)
+
 - The **goban** is where you make your [moves](#making-moves)
 - The **play controls** shows whose turn it is and holds buttons for different [move options](#playing-games)
 - **players** shows you who plays which color, how much time each player has left to play and how many stones each player has captured. The komi is shown besides the captures as well.
@@ -76,7 +78,8 @@ Your message will appear in the chat area above.  It can be seen by your opponen
 :exclamation: Note: In-game chat is permanently stored with the game.  This means that you can leave and return to the game without losing comments but please give as much thought to your comments as you do to your moves (perhaps more).
 
 <a name="malkovich-chat"></a>If you click on the **Chat** button it will change color to green and read **Malkovich**. While in malkovich mode, your messages will be hidden from your opponent until the game ends. After the game ends you can read all malkovich messages your opponent has written and your opponent can read yours. Spectators can see your malkovich messages even in an ongoing game.
->>SCREENSHOT OF THE CHAT IN MALKOVICH MODE HERE<<
+
+![Malkovich](http://adamruzicka.cz/OGS/malkovich.gif)
 
 If you are a spectator, your messages will be visible to other spectators but hidden from the players until the end of the game (at which point the players will be able to see your messages too). 
 
@@ -99,8 +102,6 @@ From left to right the icons perform the following actions <br>
 <img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/forward.svg" height="16"> Go 10 moves forward <br>
 <img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/fast-forward.svg" height="16"> Go to the last move made.
 
-You can move back to the move a stone was played by pressing shift while clicking on the stone.
-
 You can use the arrow keys on your keyboard. The left and right key will navigate you 1 move back and forth. 
 
 Explore variations
@@ -116,7 +117,7 @@ This display shows you where you are in the game. You can click on any of the mo
 You can move between variations by using the up and down keys on your keyboard.
 
 If you want to share a variation (aka board position) with other members in the [chat](#chat), you can name your variation and click "Share". You can hide the variation from your opponent until the games ends my using [malkovich chat](#malkovich-chat).
-![Variation in chat](https://files.readme.io/Dv6G4DaQ2K6v5S9m3oy3_variation_sharing.png)
+![Variation sharing](http://adamruzicka.cz/OGS/variation.jpg)
 
 Planing conditional moves
 -------------------------
@@ -127,7 +128,7 @@ Planing conditional moves
 
 When you are playing a correspondence game it is often the case that you can anticipate where your opponent might make their next move. You can use the conditional move planner to provide responses to specific moves. If your opponent makes a move you've anticipated, the system will automatically make your next move for you so that your opponent can then make their next move immediately instead of having to wait for you to respond. You can specify as many moves in advance as you like and account for as many possible variations as you can think of.
 
-![conditional move planner](https://files.readme.io/9bs7jzoPQX62j5os3IRY_conditional_moves.png)
+![Conditional planner](http://adamruzicka.cz/OGS/conditional.jpg)
 
 After entering the conditional move planner you can start your planning by simply making moves on the board. You'll see your "conditional move tree" (shown above) grow as you plan out your moves. To make plans for different responses from your opponent, simply click the move in the conditional move planer and continue making moves.
 
@@ -155,7 +156,10 @@ If the game cannot be resolved for whatever reason (e.g., if it is unclear wheth
 
 
 # Additional Game Actions
-On the right of the game view is a column of buttons. If you move the cursor over the doc expands.
+On the right of the game view is a column of buttons. If you move the cursor over the dock expands.
+
+![Dock](http://adamruzicka.cz/OGS/dock.gif)
+
 From top to bottom you can do the actions by clicking the corresponding buttons:
 
 ### Tournament/Ladder 
