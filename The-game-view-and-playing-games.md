@@ -160,14 +160,13 @@ From top to bottom you can do the actions by clicking the corresponding buttons:
 
 ### Tournament/Ladder 
 _This button is only available if the game is part of a tournament or ladder._ Clicking this button brings you to the tournament/ladder page the game belongs to.
->> TODO link to tournament/ladder help <<
+[More about tournaments here.](https://github.com/online-go/online-go.com/wiki/Tournaments)
 
 ### Sound Volume
-Here you can adjust the volume of the sounds (stone tick and countdown voice). This only changes the sound volume for your current browser tab/window. To make the change permanent you have to click on the     <img src="https://github.com/FortAwesome/Font-Awesome/blob/master/advanced-options/raw-svg/solid/save.svg" height="16"> icon
+Here you can adjust the volume of the sounds (stone tick and countdown voice). This only changes the sound volume for your current browser tab/window. To make the change permanent you have to click on the     <img src="https://github.com/FortAwesome/Font-Awesome/tree/master/a/svg/solid/save.svg" height="16"> icon
 
 ### Zen mode
 If you go in zen mode, **everything** but the goban and play controls are hidden. 
->> SCREENSHOT OF ZEN MODE HERE ? <<
 
 ### Toggle coordinates
 Here you can change the position of the coordinate labels on the goban. By clicking here you can cycle through
