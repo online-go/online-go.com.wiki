@@ -22,7 +22,9 @@ To share something in the currently selected room, just type into the form at th
 * There are three colors users can have. 
 ![#f03c14]( https://via.placeholder.com/15/000000/000000?Text=+) Black is a regular user. 
 ![#f03c15]( https://via.placeholder.com/15/FFFF00/FFFF00?Text=+) Gold is a site supporter
-![#f03c16]( https://via.placeholder.com/15/D3D3D3/D3D3D3?Text=+)&nbspGrey is for bots. (Sometimes they share predefined messages, sometimes their administrator can speak through them)
+![#f03c16]( https://via.placeholder.com/15/D3D3D3/D3D3D3?Text=+)
+
+Grey is for bots. (Sometimes they share predefined messages, sometimes their administrator can speak through them)
 ![#f03c17]( https://via.placeholder.com/15/A020F0/A020F0?Text=+) purple is reserved for site moderators and administrators.
 
 The right column lists the users currently connected to the active room. 
