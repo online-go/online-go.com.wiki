@@ -1,6 +1,8 @@
 Welcome to the online-go.com wiki!
 Below you should find answers to pretty much any qestion about using OGS services. If you find any information missing or incorrect we would be very grateful if you let us know by starting a thread at the [forums](https://forums.online-go.com/).
 
+***
+
 ### [First steps:](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account)
 * [Registering an Account](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#creating-a-new-account-signing-up)
 * [Your Account Preferences](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#adjust-everything-to-your-preference)
