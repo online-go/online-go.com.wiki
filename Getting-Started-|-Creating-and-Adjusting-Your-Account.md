@@ -13,7 +13,7 @@ Start the registration by choosing a username and a password. Providing e-mail i
 There are three main areas where you can tweak your account. **Preferences** (for how the system will behave for you) **Profile** (for how your account will look for others) and **Theme Settings** (for how the page will look for you). 
 
 ## Preferences
-You can manage most of your account behaviour in the preferences. Clicking the upper left OGS logo opens a menu. Scroll down and choose "Settings"
+You can manage most of your account behaviour in the preferences. Clicking the upper left OGS logo opens a menu. Scroll down and choose "Settings" (or go to https://online-go.com/user/settings)
 
 In the left column  you can adjust:
 ### General Settings
