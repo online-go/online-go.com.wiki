@@ -2,7 +2,6 @@ Tournaments
 ===========
 
 Tournaments are a nice place where you can play with others in a competitive environment. The first, second and third place winner get a trophy added to their Trophies section on their Profile page. If you want to know how one performs in the tournaments you can take a look there.
->> TODO: Link Profile help page <<
 
 Trophies | 1st | 2nd | 3rd
 ----|-----|----|----
@@ -14,11 +13,11 @@ Tournament Overview
 -------------------
 
 You can access the tournament overview page via the top bar
-![Position of link to tournament overview in top bar](https://files.readme.io/TKsAzYS2Scy1RtM2l9pH_Screen%20Shot%202014-11-15%20at%203.53.33%20PM.png)
+![Navbar](http://adamruzicka.cz/OGS/tournaments.jpg)
 
 The Tournament overview page consists of 4 subpages: Schedule, Live, Correspondence and Archive.
 
-![Tournament list page](https://files.readme.io/vHmgT8y9RZWG6eAFCKV6_Screen%20Shot%202014-11-15%20at%204.05.55%20PM.png)
+![Tournaments](http://adamruzicka.cz/OGS/tournament.jpg)
 
 On the **Schedule** section you can see when the next [Automatic Sitewide Tournament](#automatic-sitewide-tournament) starts.
 
@@ -40,7 +39,7 @@ If you see an open tournament that you wish to join select it to be taken to the
 Tournament overview page
 ------------------------
 
-![Tournament overview page](https://files.readme.io/P6gomxHQwKIxGd86WCAj_Screen%20Shot%202014-11-15%20at%204.10.46%20PM.png)
+![Overview](http://adamruzicka.cz/OGS/overview.jpg)
 
 On the top left of the tournament overview page is the **name of the tournament**, the **Start time** and the time settings (**clock**) for the games (this time more verbose). 
 
