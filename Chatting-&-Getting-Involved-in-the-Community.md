@@ -12,7 +12,9 @@ _We are happy to say that we have a lot of not only good but also very friendly 
 * [Being Part of a Group](#being-part-of-a-group)
 
 # Chat Room
-Chat is probably the fastest way to interact with many new players at once. Using the navbar you can navigate to Chat. The chat page is divided into three columns. In the first column You can see all the available rooms to chat in. There is a room for every language, but the English channel is usually the most active. 
+Chat is probably the fastest way to interact with many new players at once. Using the navbar you can navigate to Chat. 
+![Navbar position](http://adamruzicka.cz/OGS/chat.jpg)
+The chat page is divided into three columns. In the first column You can see all the available rooms to chat in. There is a room for every language, but the English channel is usually the most active. 
 There is also a separate room for any group you are subscribed to, and a "help" channel for asking for help.
 
 ![General chat](http://adamruzicka.cz/OGS/generalchat.jpg)
