@@ -1,5 +1,5 @@
 Welcome to the online-go.com wiki!
-Below you should find answers to pretty much any qestion about using OGS services. If you find any information missing or incorrect we would be very grateful if you let us know by starting a thread at the [forums](https://forums.online-go.com/)
+Below you should find answers to pretty much any qestion about using OGS services. If you find any information missing or incorrect we would be very grateful if you let us know by starting a thread at the [forums](https://forums.online-go.com/).
 
 ### [First steps:](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account)
 * [Registering an Account](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#creating-a-new-account-signing-up)
@@ -37,5 +37,4 @@ Below you should find answers to pretty much any qestion about using OGS service
 * [Setting up Custom AI](https://github.com/online-go/online-go.com/wiki/Tips-&-Tricks#setting-up-a-bot-for-ogs)
 
 
-_This repository would not be possible without the huge help of our players. Big thanks to all of them, special thanks namely to: Conrad_Melville, Flovo, Kosh, Metaphysician splurgist :). Feel free to send them a thank you._
-
+_This repository would not be possible without the huge help of our players. Big thanks to all of them, special thanks namely to: [Conrad_Melville](https://online-go.com/player/391401/), [Flovo](https://online-go.com/player/449941/), [Kosh](https://online-go.com/player/497519/), [Metaphysician splurgist](https://online-go.com/player/479173/) :). Feel free to send them a thank you._
