@@ -3,7 +3,7 @@ Below you should find answers to pretty much any qestion about using OGS service
 
 ***
 
-### [First steps:](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account)
+### [First steps](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account)
 * [Registering an Account](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#creating-a-new-account-signing-up)
 * [Your Account Preferences](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#adjust-everything-to-your-preference)
 * [Your Profile](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#profile)
@@ -11,7 +11,7 @@ Below you should find answers to pretty much any qestion about using OGS service
 * [Understanding Your Rank](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#your-rating)
 * [Our Terms of Service](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#terms-of-service)
 
-### [Finding a Game:](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game)
+### [Finding a Game](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game)
 * [By Automatch](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#automatch-quick-match-finder)
 * [Custom Challenges](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#custom-game)
 * [Challenging a Player Directly](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#challenging-a-player-a-friend-directly)
