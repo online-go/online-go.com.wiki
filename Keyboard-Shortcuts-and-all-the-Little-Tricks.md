@@ -16,7 +16,7 @@
 ## In Chat
 Typing a user's name makes the message highlighted for him/her
 
-Hitting **TAB** after a couple of letters tries to autocomplete a username
+Hitting **TAB** after at least three letters tries to autocomplete a username
 
 By typing **#(GAME NUMBER)** you can create a neat link to a game
 
