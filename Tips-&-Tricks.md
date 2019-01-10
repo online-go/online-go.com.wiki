@@ -1,4 +1,5 @@
 *This is a list of those little tricks that can help you navigate OGS a little more effectively.*
+# Keyboard Shortcuts
 ## Anywhere on OGS
 **Numpad 0** Open a searchbar (except for in chat where it just types 0)
 
@@ -23,3 +24,7 @@ By typing **#(GAME NUMBER)** you can create a neat link to a game
 By typing **player (PLAYER NUMBER)** you can create a neat link to a player's profile.
 
 By starting a message with **/me** you can make the rest of the line in italics
+
+# Setting up a Bot for OGS
+Bots on OGS are run by normal users like yourself. 
+If you are interested in running a bot follow this [tutorial](https://github.com/wonderingabout/gtp2ogs-tutorial)
