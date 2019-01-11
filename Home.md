@@ -42,8 +42,8 @@ Below you should find answers to pretty much any qestion about using OGS service
 * [Creating Custom Tournaments](https://github.com/online-go/online-go.com/wiki/Creating-Custom-Tournaments)
 
 ### [Advanced Tips and Tricks](https://github.com/online-go/online-go.com/wiki/Advanced-Tips-&-Tricks)
-* [Keyboard Shortcuts](https://github.com/online-go/online-go.com/wiki/Tips-&-Tricks#keyboard-shortcuts)
-* [Setting up Custom AI](https://github.com/online-go/online-go.com/wiki/Tips-&-Tricks#setting-up-a-bot-for-ogs)
+* [Keyboard Shortcuts](https://github.com/online-go/online-go.com/wiki/Advanced-Tips-&-Tricks#keyboard-shortcuts)
+* [Setting up Custom AI](https://github.com/online-go/online-go.com/wiki/Advanced-Tips-&-Tricks#setting-up-a-bot-for-ogs)
 
 ### [Frequently Asked Questions (FAQ)](https://forums.online-go.com/t/frequently-asked-questions-faq/)
 
