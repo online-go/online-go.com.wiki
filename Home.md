@@ -30,6 +30,13 @@ Below you should find answers to pretty much any qestion about using OGS service
 * [A Demo Board (Making Moves for Both Players)](https://github.com/online-go/online-go.com/wiki/Reviews-&-Demos-&-Puzzles#create-a-demo-board)
 * [Solving and/or Creating Puzzles](https://github.com/online-go/online-go.com/wiki/Reviews-&-Demos-&-Puzzles#creating-puzzles)
 
+# [Chatting & Getting Involved in the Community](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community)
+* [Chat Room](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#chat-room)
+* [Personal Messages](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#personal-messages)
+* [Forums](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#forums)
+* [Solving Problems / Contacting Moderators](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#chat-related-problems)
+* [Groups and Being a Part of Them](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#being-a-part-of-a-group)
+
 ### Tournaments
 * [About Tournaments](https://github.com/online-go/online-go.com/wiki/Tournaments)
 * [Creating Custom Tournaments](https://github.com/online-go/online-go.com/wiki/Creating-Custom-Tournaments)
