@@ -51,7 +51,7 @@ Our website is visited by many users of different habits and from different cult
 :exclamation: While you can cancel the block at any time, at the moment there is no list of players you have blocked, so if you might want to unblock the player in the future be sure to remember or bookmark the player's name.
 
 # Contacting a Moderator
-If there is any problem worth of our attention or you have any question for us, we are always happy to hear you out. You can of course PM anyone from our team directly, but often it is more efficient to issue a "ticket" any of us can see and respond to.
+If there is any problem worth of our attention or you have any question for us, we are always happy to hear you out. You can of course PM anyone from our team directly ([here](https://online-go.com/docs/team) is a list of all mods), but often it is more efficient to issue a "ticket" any of us can see and respond to.
 There are two ways to issue a "ticket" for moderators.
 
 * If there is a problem in any particular game, you can report the game from the right hand side slide out menu. Click report and briefly but accurately describe the problem. 
