@@ -30,7 +30,7 @@ Below you should find answers to pretty much any qestion about using OGS service
 * [A Demo Board (Making Moves for Both Players)](https://github.com/online-go/online-go.com/wiki/Reviews-&-Demos-&-Puzzles#create-a-demo-board)
 * [Solving and/or Creating Puzzles](https://github.com/online-go/online-go.com/wiki/Reviews-&-Demos-&-Puzzles#creating-puzzles)
 
-# [Chatting & Getting Involved in the Community](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community)
+### [Chatting & Getting Involved in the Community](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community)
 * [Chat Room](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#chat-room)
 * [Personal Messages](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#personal-messages)
 * [Forums](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#forums)
