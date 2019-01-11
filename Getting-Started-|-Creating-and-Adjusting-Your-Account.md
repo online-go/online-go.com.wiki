@@ -57,7 +57,9 @@ You can manage how your account looks in the profile preferences. Clicking the u
 You can adjust your picture, name/nickname, country flag, and short bio about yourself by clicking "Edit" under the default avatar picture. Do not forget to save your changes by clicking "Save" on the same spot after you are done.
 
 ### Ratings
-Next to your profile avatar you can see your **Rating**. By default these are unknown and will only calculate after you have played some ranked games (usually about 5 are needed for a decent estimate). We provide ratings for different board sizes and time-settings, but for the purposes of matchmaking the overall rank is always used. The rating consists of two numbers - the first number is your rating points (the bigger the better) the second number is "give or take" i.e. your possible deviation from the first number (the more confident the system is about your rank the lower this number will be).
+Next to your profile avatar you can see your **Rating**. 
+
+By default your rating is unknown and will only calculate after you have played some ranked games (usually about 5 are needed for a decent estimate). We provide ratings for different board sizes and time-settings, but for the purposes of matchmaking the overall rank is always used. The rating consists of two numbers - the first number is your rating points (the bigger the better) the second number is "give or take" i.e. your possible deviation from the first number (the more confident the system is about your rank the lower this number will be).
 Below these numbers is a graph of your past progress (blank until you play some games). You can "zoom-in" by dragging across a desired time period on the timeline.
 
 ### Game History
@@ -74,9 +76,9 @@ Click the upper right avatar picture on any page. It brings up your notification
 If you need to brush up on the rules of the game (and I encourage you to do so before you start playing) we have a short guide for you. Clicking the upper left OGS logo brings out a menu. Choose Learn to play Go. An interactive guide will walk you through the rest. Or click [here](https://online-go.com/learn-to-play-go).
 
 # Your rating
-To be able to provide equally matched and exciting games we calculate the players rank with a system based on Glicko II formula (https://en.wikipedia.org/wiki/Glicko_rating_system). When you start, your rank (next to your name) is displayed as "?" because the system has no information on your actual strength. This will quickly change if you play several ranked matches (usually about 5 are needed).
+To be able to provide equally matched and exciting games, we calculate the players' rank with a system based on Glicko II formula (https://en.wikipedia.org/wiki/Glicko_rating_system). When you start, your rank (next to your name) is displayed as "?" because the system has no information on your actual strength. This will quickly change if you play several ranked matches (usually about 5 are needed).
 
-Although we calculate the rating in Glicko points for easier orientation the rank next to your name is converted to traditional kyu/dan. Kyu (a student rank) starts on 25k and as you get better you will eventually climb to 1k (which is the highest kyu rank). If you surpass this you will become a Dan (a master rank) and starting from 1d will grow up to a maximum of 9d.
+Although we calculate the rating in "Glicko points", for easier orientation the rank next to your name is converted to traditional kyu/dan. Kyu (a student rank) starts on 25k and as you get better you will eventually climb to 1k (which is the highest kyu rank). If you surpass this you will become a Dan (a master rank) and starting from 1d will grow up to a maximum of 9d.
 
 # Terms of Service
 For a full version of our ToS visit: https://online-go.com/docs/terms-of-service
