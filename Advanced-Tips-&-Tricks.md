@@ -1,16 +1,16 @@
 *This is a list of those little tricks that can help you navigate OGS a little more effectively.*
 # Keyboard Shortcuts
 ## Anywhere on OGS
-**Numpad 0** Open a searchbar (except for in chat where it just types 0)
+**Numpad 0** Open a searchbar (except for in chat where it just types 0).
 
 ## On Game Screen
-**LEFT AND RIGHT ARROW KEY** Switch to analyze mode (if enabled) and/or scroll through moves
+**LEFT AND RIGHT ARROW KEY** Switch to analyze mode (if enabled) and/or scroll through moves (again, can't work if chat window is selected).
 
-**SPACE** Starts automatically re-playing moves from the current position onward (speed can be changed in settings)
+**SPACE** Starts automatically re-playing moves from the current position onward (speed can be changed in settings, disabled when in chat).
 
 **ESC** Returns to the current game position, closing analyze mode or estimate score. 
 
-**SHIFT + LEFT MOUSE BUTTON on any stone or intersection** jumps to a move number in which that coordinate was played
+**SHIFT + LEFT MOUSE BUTTON on any stone or intersection (in analyze mode only!)** jumps to a move number in which that coordinate was played
 
 **F1-F12** Switch to analyze mode (if not already there) and selects a different tool. (Some of these buttons can however be overriden by your browser settings.)
 
