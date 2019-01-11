@@ -138,9 +138,15 @@ Once you are done, click **Accept conditional moves** to save your changes.
 
 # Scoring (the stone removal phase)
 
-When two consecutive passes occur, the game enters the stone removal phase. The OGS system automatically provides a preliminary scoring of the game. It does make mistakes, however. So the players then simultaneously make any needed corrections by clicking on stones or territory/area. This changes the status of the items. For example, stones and territory that you have captured will be marked as yours, or if the system has marked some of your stones as dead, when they are really in seki, you can reverse that marking. Clicking marks contiguous groups, while a shift-click will mark items one at a time.
+When two consecutive passes occur, the game enters the stone removal phase. 
 
-Each time the game state is altered by either player, the internal clock for acceptance of the result is reset. When all stones are marked correctly click the "Accept removed stones" button. Once both players have accepted the result, the game concludes. If one of the players does not accept, nor offer differently marked position the current state is accepted after a period of time (depending on the time settings).
+The OGS system automatically provides a **preliminary scoring** of the game. It is not perfect however.   The purpose of it is so that players don't have to laboriously click the status of every stone.
+
+So the players then simultaneously make any needed corrections by clicking on stones or territory/area. This changes the status of the items. For example, stones and territory that you have captured will be marked as yours, or if the system has marked some of your stones as dead, when they are really in seki, you can reverse that marking. 
+
+Clicking marks contiguous groups, while a shift-click will mark items one at a time.
+
+Each time the game state is altered by either player, the internal clock for acceptance of the result is reset. When all stones are marked correctly each player must click the "**Accept removed stones**" button. Once both players have accepted the result, the game concludes. If one of the players does not accept, nor offer differently marked position the current state is accepted after a period of time (depending on the time settings).
 
 :exclamation: Game scores are final
 
