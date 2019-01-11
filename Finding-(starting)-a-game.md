@@ -59,7 +59,7 @@ A familiar challenge box will pop up. Set up your preferences just like before a
 
 To challenge a robot rather than a human, click Computer on the Play page. A challenge window similar to custom games will appear. Select the preferred robot (their approximate ranks are displayed) and your preferences.
 
-![Bot](http://adamruzicka.cz/OGS/challengeabot.jpg)
+![Bot](http://adamruzicka.cz/OGS/Challengeabot.jpg)
 
 :exclamation: Certain bots only accept a limited variety of settings. If your game is getting rejected try looking into the bots profile by searching its name to see what sort of challenges the bot accepts.
 
