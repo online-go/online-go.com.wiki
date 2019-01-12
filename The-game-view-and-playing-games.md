@@ -146,6 +146,8 @@ So the players then simultaneously make any needed corrections by clicking on st
 
 Clicking marks contiguous groups, while a shift-click will mark items one at a time.
 
+**Player are required to promptly select the correct score.**
+
 Each time the game state is altered by either player, the internal clock for acceptance of the result is reset. When all stones are marked correctly each player must click the "**Accept removed stones**" button. Once both players have accepted the result, the game concludes. If one of the players does not accept, nor offer differently marked position the current state is accepted after a period of time (depending on the time settings).
 
 :exclamation: Game scores are final
