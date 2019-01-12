@@ -19,9 +19,9 @@ Typing a user's name makes the message highlighted for him/her
 
 Hitting **TAB** after at least three letters tries to autocomplete a username
 
-By typing **"#GAME NUMBER"** you can create a neat link to a game
+By typing **"#GAME NUMBER"** you can create a neat link to a game (exampe: [#00000001](https://online-go.com/game/00000001))
 
-By typing **"player PLAYER NUMBER"** you can create a neat link to a player's profile.
+By typing **"player PLAYER NUMBER"** you can create a neat link to a player's profile. (exampe: [player 00000001](https://online-go.com/player/00000001))
 
 By starting a message with **"/me"** you can make the rest of the line in italics
 
