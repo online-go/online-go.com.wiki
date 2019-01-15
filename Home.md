@@ -37,9 +37,9 @@ Below you should find answers to pretty much any qestion about using OGS service
 * [Solving Problems / Contacting Moderators](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#chat-related-problems)
 * [Groups and Being a Part of Them](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#being-a-part-of-a-group)
 
-### Tournaments
+### [Tournaments](https://github.com/online-go/online-go.com/wiki/Tournaments)
 * [About Tournaments](https://github.com/online-go/online-go.com/wiki/Tournaments)
-* [Creating Custom Tournaments](https://github.com/online-go/online-go.com/wiki/Creating-Custom-Tournaments)
+* [Creating Custom Tournaments](https://github.com/online-go/online-go.com/wiki/Tournaments#creating-custom-tournaments)
 
 ### [Advanced Tips and Tricks](https://github.com/online-go/online-go.com/wiki/Advanced-Tips-&-Tricks)
 * [Keyboard Shortcuts](https://github.com/online-go/online-go.com/wiki/Advanced-Tips-&-Tricks#keyboard-shortcuts)
