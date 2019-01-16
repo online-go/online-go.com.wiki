@@ -53,7 +53,7 @@ If your opponent has made a mistake and clicked the undo button, then you will s
 
 Clicking **Accept Undo** will undo the last move made. If you don't want to accept the undo request you can place a stone or pass as normal. 
 
-:grey_exclamation: **there is no obligation to accept an undo request.  **
+:grey_exclamation: **there is no obligation to accept an undo request.**
 
 Pausing and resuming a game
 ---------------------------
