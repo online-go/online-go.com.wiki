@@ -73,7 +73,7 @@ Here are listed reviews and demo boards you have started.
 Click the upper right avatar picture on any page. It brings up your notification panel and theme settings. Here you can switch between light and dark overall theme and also change the look of the board to your preference (including custom color of the stones which allows for playing one-color Go should you want to).
 
 # Learning the Rules of Go
-If you need to brush up on the rules of the game (and I encourage you to do so before you start playing) we have a short guide for you. Clicking the upper left OGS logo brings out a menu. Choose Learn to play Go. An interactive guide will walk you through the rest. Or click [here](https://online-go.com/learn-to-play-go).
+If you need to brush up on the rules of the game (and we encourage you to do so before you start playing) we have a short guide for you. Clicking the upper left OGS logo brings out a menu. Choose Learn to play Go. An interactive guide will walk you through the rest. Or click [here](https://online-go.com/learn-to-play-go).
 
 # Your rating
 To be able to provide equally matched and exciting games, we calculate the players' rank with a system based on Glicko II formula (https://en.wikipedia.org/wiki/Glicko_rating_system). When you start, your rank (next to your name) is displayed as "?" because the system has no information on your actual strength. This will quickly change if you play several ranked matches (usually about 5 are needed).
