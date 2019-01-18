@@ -32,7 +32,7 @@ In the left column  you can adjust:
 * **Game-control-dock pop-out delay** (how long it takes for the game screen menu to pop in - to prevent accidental mouse overs.)
 * **Voice countdown** (when disabled - there will be no audible notification that your game clock is running out)
 * **Board labelling** (style of coordinates next to the game board)
-* **Live game submit mode** (how moves will be submitted in a live match - change to double click or submit button if you need to prevent missclicks)
+* **Live game submit mode** (how moves will be submitted in a live match - change to double click or submit button if you need to prevent misclicks)
 * **Correspondence submit mode** (how moves will be submitted in correspondence matches)
 * **Auto-advance**... (after a move is made in a correspondence game another game will be loaded immediately if you have a move to make)
 * **Autoplay delay** (choose an interval between moves when automatically replaying a finished game by the play button below the board)
