@@ -54,7 +54,7 @@ You can also change a password by typing a new one twice. You will then have to 
 You can manage how your account looks in the profile preferences. Clicking the upper left OGS logo opens a menu. Choose "Profile" or use the shortcut from the upmost navbar.
 
 ### Profile Details
-You can adjust your picture, name/nickname, country flag, and short bio about yourself by clicking "Edit" under the default avatar picture. Do not forget to save your changes by clicking "Save" on the same spot after you are done.
+You can adjust your picture, name/nickname, flag, and short bio about yourself by clicking "Edit" under the default avatar picture. Do not forget to save your changes by clicking "Save" on the same spot after you are done.
 
 ### Ratings
 Next to your profile avatar you can see your **Rating**. 
