@@ -142,7 +142,7 @@ When two consecutive passes occur, the game enters the stone removal phase.
 
 The OGS system automatically provides a **preliminary scoring** of the game. It is not perfect however.   The purpose of it is so that players don't have to laboriously click the status of every stone.
 
-So the players then simultaneously make any needed corrections by clicking on stones or territory/area. This changes the status of the items. For example, stones and territory that you have captured will be marked as yours, or if the system has marked some of your stones as dead, when they are really in seki, you can reverse that marking. 
+So the players then simultaneously make any needed corrections by clicking on stones or territory/area. This changes the status of the items. **For example, stones and territory that you have captured will be marked as yours, or if the system has marked some of your stones as dead, when they are really in seki, you can reverse that marking.** 
 
 Clicking marks contiguous groups, while a shift-click will mark items one at a time.
 
