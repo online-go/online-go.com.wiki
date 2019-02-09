@@ -156,7 +156,7 @@ Each time the game state is altered by either player, the internal clock for acc
 
 Once both players have accepted the outcome of a game, there is no way to alter the game state (not even the administrators have this capability), so...
 
-:exclamation ... double check that everything looks right before you accept!
+:exclamation: ... double check that everything looks right before you accept!
 
 The Auto-score button will reset the state to the original preliminary scoring. It can be used in case a mistake is made during the process of correcting the score.
 
