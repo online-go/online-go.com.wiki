@@ -150,7 +150,11 @@ Clicking marks contiguous groups, while a shift-click will mark items one at a t
 
 Please don't be the person who causes trouble by clicking stones alive or dead wrongly to see if you can trick your opponent into accepting a wrong score.  If you see this happening, click the "call moderator" button in the right side panel.
 
-Each time the game state is altered by either player, the internal clock for acceptance of the result is reset. When all stones are marked correctly each player must click the "**Accept removed stones**" button. Once both players have accepted the result, the game concludes. If one of the players does not accept, nor offer differently marked position the current state is accepted after a period of time (depending on the time settings).
+Each time the game state is altered by either player, the internal clock for acceptance of the result is reset.
+
+When all stones are marked correctly each player must click the "**Accept removed stones**" button. 
+
+Once both players have accepted the result, the game concludes. If one of the players does not accept, nor offer differently marked position the current state is accepted after a period of time (depending on the time settings).
 
 :exclamation: Game scores are final
 
