@@ -136,6 +136,18 @@ Once you are done, click **Accept conditional moves** to save your changes.
 
 :bangbang: If your opponent makes a move the conditional move planer will close immediately without further notice.  
 
+# How To End A Game
+
+All players are required to either:
+
+* Press the "resign" button if you have lost, or
+* Press "pass" and accept the correct score (see next section) if the game is over.
+
+It is not OK to just "leave" a game, by closing the browser tab or letting the game time out.
+
+If you do this, it forces your opponent to also wait.  Repeat: that is not OK.
+
+
 # Scoring (the stone removal phase)
 
 When two consecutive passes occur, the game enters the stone removal phase. 
