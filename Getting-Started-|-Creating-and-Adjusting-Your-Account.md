@@ -36,8 +36,10 @@ In the left column  you can adjust:
 * **Correspondence submit mode** (how moves will be submitted in correspondence matches)
 * **Auto-advance**... (after a move is made in a correspondence game another game will be loaded immediately if you have a move to make)
 * **Autoplay delay** (choose an interval between moves when automatically replaying a finished game by the play button below the board)
+* **Disable AI review** Your finished games will not be analysed by AI (you can also toggle this from the right panel when in game)
 * **Always disable analysis** (applies only for you, not your opponent)
 * **Dynamic title** (relevant only for streamers - they will understand)
+* **Enable function keys...** (when enabled you can use F1-F10 keys to enter analyse mode - in game - and select different tools.) _May override some of your browser shortcuts - like page refresh_
 
 ### Email Notifications
 Choose what you wish to be notified about by e-mail (had you provided one of course).
