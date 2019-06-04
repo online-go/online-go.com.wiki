@@ -22,6 +22,7 @@ When playing a **correspondence** game however the default move mode is to place
 ![Confirmation Button](https://files.readme.io/QqZmVcomS3WQgOIKpwok_submit_move.png)
 
 You can change these behaviors in your [settings](https://online-go.com/settings).
+Both live and correspondence can be independently set to 'single click', 'double click', or 'submit move'. The latter two can be very beneficial if playing on a touch screen. 
 
 Passing
 -------
