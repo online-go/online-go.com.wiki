@@ -22,6 +22,7 @@ Below you should find answers to pretty much any qestion about using OGS service
 * [Basic Controls](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games#playing-games)
 * [Chatting in Game](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games#chatting-with-your-opponent-and-spectators)
 * [Analyzing a Game](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games#analyze-a-game)
+ * [Ending A Game](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games#how-to-end-a-game)
 * [Scoring a Game](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games#scoring-the-stone-removal-phase)
 * [Additional Game Controls](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games#additional-game-actions)
 
