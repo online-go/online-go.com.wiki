@@ -86,6 +86,6 @@ Although we calculate the rating in "Glicko points", for easier orientation the 
 For a full version of our ToS visit: https://online-go.com/docs/terms-of-service
 Short version is: Do not be intentionally disruptive of our nice little server. We like it here and do not condone any cheating, racism, vulgarities, threats, spam, and anything potentially harmful or illegal. We cannot guarantee that any records of your games or files will be here forever. 
 
-If we find you in breach of these TOS, we will try to work on that with you.  However be aware that we may remove chat permissions or ban outright, with or without warning, depending on the seriousness of the issue.
+If we find you in breach of these TOS, we will try to work on that with you.  However be aware that we may remove chat permissions or ban outright, with or without warning, depending on the seriousness of the issue.  If you feel a mistake has been made, you may lodge a respectful and detailed appeal including your username at appeals@online-go.com.
 
 Thank you and have fun playing. 
