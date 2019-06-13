@@ -24,7 +24,7 @@ To share something in the currently selected room, just type into the form at th
 
 * If you type a full username into your message the message will be highlighted red for that user. To make it easier just hit "tab" after typing several of the first letters and the page will auto-fill the rest.
 
-* There are three colors users can have:<br> 
+* There are five colors users can have:<br> 
 ![#f03c14]( https://via.placeholder.com/15/000000/000000?Text=+) Black is a regular user.<br> 
 ![#f03c15]( https://via.placeholder.com/15/FFFF00/FFFF00?Text=+) Gold is a site supporter.<br>
 ![#f03c16]( https://via.placeholder.com/15/D3D3D3/D3D3D3?Text=+) Grey is for bots. (Sometimes they share predefined messages, sometimes their administrator can speak through them)<br>
