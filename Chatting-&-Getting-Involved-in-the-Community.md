@@ -28,7 +28,7 @@ To share something in the currently selected room, just type into the form at th
 ![#f03c14]( https://via.placeholder.com/15/000000/000000?Text=+) Black is a regular user.<br> 
 ![#f03c15]( https://via.placeholder.com/15/FFFF00/FFFF00?Text=+) Gold is a site supporter.<br>
 ![#f03c16]( https://via.placeholder.com/15/D3D3D3/D3D3D3?Text=+) Grey is for bots. (Sometimes they share predefined messages, sometimes their administrator can speak through them)<br>
-![#f03c17]( https://via.placeholder.com/15/004400/004400?Text=+) Green is for recognised professional players.<br>
+![#f03c17]( https://via.placeholder.com/15/005500/005500?Text=+) Green is for recognised professional players.<br>
 ![#f03c18]( https://via.placeholder.com/15/A020F0/A020F0?Text=+) Purple is reserved for site moderators and administrators.
 
 The right column lists the users currently connected to the active room. 
