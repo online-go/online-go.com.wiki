@@ -159,7 +159,7 @@ So the players then simultaneously make any needed corrections by clicking on st
 
 Clicking marks contiguous groups, while a shift-click will mark items one at a time.
 
-**Player are required to promptly select the correct score.**
+:exclamation: **Player are required to promptly select the correct score.**
 
 Please don't be the person who causes trouble by clicking stones alive or dead wrongly to see if you can trick your opponent into accepting a wrong score.  If you see this happening, click the "call moderator" button in the right side panel.
 
