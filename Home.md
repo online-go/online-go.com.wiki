@@ -47,9 +47,9 @@ Below you should find answers to pretty much any qestion about using OGS service
 * [Setting up Custom AI](https://github.com/online-go/online-go.com/wiki/Advanced-Tips-&-Tricks#setting-up-a-bot-for-ogs)
 
 ### [OGS Joseki Dictionary](https://github.com/online-go/online-go.com/wiki/OGS-Joseki-Dictionary)
- * Exploring joseki
- * Learning joseki ("Play mode")
- * Contributing
+ * [Exploring joseki](https://github.com/online-go/online-go.com/wiki/OGS-Joseki-Dictionary#exploring-joseki)
+ * [Learning joseki ("Play mode")](https://github.com/online-go/online-go.com/wiki/OGS-Joseki-Dictionary#play-mode)
+ * [Contributing](https://github.com/online-go/online-go.com/wiki/OGS-Joseki-Dictionary#play-mode)
 
 ### [Frequently Asked Questions (FAQ)](https://forums.online-go.com/t/frequently-asked-questions-faq/)
 
