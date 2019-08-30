@@ -49,6 +49,11 @@ You can pick one or more of these to limit the variations that the dictionary pr
 
 After you've filtered by at least one "tag", you can also filter by source and/or contributor.
 
+### Continuation Information
+
+You can find out what kinds of positions are available from the current position by opening the continuations details pane:
+
+![continuation details](https://live.staticflickr.com/65535/48647129996_0a409bdc61_b.jpg)
 
 ## "Play Mode"
 
