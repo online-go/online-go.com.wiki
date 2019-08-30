@@ -11,7 +11,7 @@ This should mean that if you play one of these joseki moves, and your opponent d
 The intended uses for the catalog are:
 
 * Exploring known and established joseki
-   ** Filtering out ones of less interest, by source, contributor and outcome
+   * Filtering out ones of less interest, by source, contributor and outcome
 * Learning known and established joseki
    * Ability to “play through” good sequences repeatedly, and at random
    * Ability to play through mistake responses, to learn refutations
@@ -27,7 +27,7 @@ The fundamental thing you want to do with a Joseki Dictionary is explore Joseki.
 
 When you arrive at the OGS Joseki Dictionary, you are in "Explore" mode.  The board is shown on the left side of the screen, and various information and tools are available on the right:
 
-
+![empty board](http://pasteboard.co/Iv4KILn.png)
 
 ## "Play Mode"
 
