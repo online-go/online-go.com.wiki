@@ -35,6 +35,15 @@ As you click on a coloured position on the board, the information about that pos
 
 (You can also explore variations that are not in the dictionary by clicking wherever you like, but there will be no information about these exploratory positions that you try.)
 
+The colours and numbers of the variation marks on the board convey extra information:
+
+* Green: An "ideal" Joseki move.
+* Olive: A "good" move.  Not considered Joseki, but may be useful in some circumstances.
+* Yellow: A "trick" move.  Could deliver a good result if the opponent does not know the un-obvious refutation
+* Red: Mistake.  These are generally included to show what to do if the opponent makes this mistake
+
+Generally, the lower number is the more commonly chosen variation.
+
 ### Filtering Joseki
 
 Often you come to a Joseki dictionary looking for a sequence that meets your goal.  Maybe you just want sente.  Maybe you want a joseki that gives you influence into the centre.
