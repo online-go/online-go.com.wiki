@@ -23,6 +23,12 @@ The intended uses for the catalog are:
 
 ## Exploring Joseki
 
+The fundamental thing you want to do with a Joseki Dictionary is explore Joseki.
+
+When you arrive at the OGS Joseki Dictionary, you are in "Explore" mode.  The board is shown on the left side of the screen, and various information and tools are available on the right:
+
+
+
 ## "Play Mode"
 
 ## Joseki Dictionary Updates
