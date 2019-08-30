@@ -68,9 +68,12 @@ You can find out what kinds of positions are available from the current position
 
 You can leave questions or comments about a position in the "Comments" section.
 
+![comments](https://live.staticflickr.com/65535/48647715002_7083704a0b_b.jpg)
+
 When you do so, a note is also posted in the [OGS Forum](https://forums.online-go.com/) and the contributor of that position is notified.
 
-## "Play Mode"
+## Learning Joseki - "Play Mode"
+
 
 ## Joseki Dictionary Updates
 
