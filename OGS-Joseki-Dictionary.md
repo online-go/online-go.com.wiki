@@ -21,3 +21,13 @@ The intended uses for the catalog are:
 
 # Features
 
+## Exploring Joseki
+
+## "Play Mode"
+
+## Joseki Dictionary Updates
+
+## Contributing
+
+
+
