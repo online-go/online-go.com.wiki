@@ -47,6 +47,8 @@ If you click on the "Filter" button in the "Extra Info" area (shown above) you a
 
 You can pick one or more of these to limit the variations that the dictionary presents to you.
 
+After you've filtered by at least one "tag", you can also filter by source and/or contributor.
+
 
 ## "Play Mode"
 
