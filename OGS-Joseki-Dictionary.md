@@ -29,6 +29,25 @@ When you arrive at the OGS Joseki Dictionary, you are in "Explore" mode.  The bo
 
 ![empty board](https://live.staticflickr.com/65535/48646658128_cc35799b7f_b.jpg)
 
+The most basic thing you can do is click on the board, just like playing, to explore the joseki variations.
+
+As you click on a coloured position on the board, the information about that position will update on the right.
+
+(You can also explore variations that are not in the dictionary by clicking wherever you like, but there will be no information about these exploratory positions that you try.)
+
+### Filtering Joseki
+
+Often you come to a Joseki dictionary looking for a sequence that meets your goal.  Maybe you just want sente.  Maybe you want a joseki that gives you influence into the centre.
+
+You can use the "Filter" to help find these.
+
+If you click on the "Filter" button in the "Extra Info" area (shown above) you are offered a list of "tags" to filter by:
+
+![filter selections](https://live.staticflickr.com/65535/48646716593_1c6fa259f2_b.jpg)
+
+You can pick one or more of these to limit the variations that the dictionary presents to you.
+
+
 ## "Play Mode"
 
 ## Joseki Dictionary Updates
