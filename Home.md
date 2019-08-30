@@ -46,6 +46,11 @@ Below you should find answers to pretty much any qestion about using OGS service
 * [Keyboard Shortcuts](https://github.com/online-go/online-go.com/wiki/Advanced-Tips-&-Tricks#keyboard-shortcuts)
 * [Setting up Custom AI](https://github.com/online-go/online-go.com/wiki/Advanced-Tips-&-Tricks#setting-up-a-bot-for-ogs)
 
+### [OGS Joseki Dictionary](https://github.com/online-go/online-go.com/wiki/OGS-Joseki-Dictionary)
+ * Exploring joseki
+ * Learning joseki ("Play mode")
+ * Contributing
+
 ### [Frequently Asked Questions (FAQ)](https://forums.online-go.com/t/frequently-asked-questions-faq/)
 
 ***
