@@ -27,7 +27,7 @@ The fundamental thing you want to do with a Joseki Dictionary is explore Joseki.
 
 When you arrive at the OGS Joseki Dictionary, you are in "Explore" mode.  The board is shown on the left side of the screen, and various information and tools are available on the right:
 
-![empty board](blob:https://pasteboard.co/92514305-1e65-4704-b69e-8dc1951595c7)
+![empty board](https://live.staticflickr.com/65535/48646658128_cc35799b7f_b.jpg)
 
 ## "Play Mode"
 
