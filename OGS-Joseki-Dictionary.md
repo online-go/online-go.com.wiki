@@ -65,6 +65,10 @@ When you do so, a note is also posted in the [OGS Forum](https://forums.online-g
 
 ## Joseki Dictionary Updates
 
+You can find a list of all the changes made to the Joseki Dictionary using the "Updates" button.
+
+The position of each change is listed, and if you click on that link, the board will show the position where that change was made.
+
 ## Contributing
 
 
