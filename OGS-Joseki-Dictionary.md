@@ -96,7 +96,7 @@ The position of each change is listed, and if you click on that link, the board 
 
 ## Contributing
 
-If you have "Edit permissions" you will see the "Edit" button, which means you can [contribute additional positions/joseki](https://github.com/online-go/online-go.com/wiki/Adding-Editing-OGS-Joseki).
+If you have "Edit permissions" you will see the "Edit" button, which means you can [contribute additional positions/joseki](https://github.com/online-go/online-go.com/wiki/Adding-and-Editing-OGS-Joseki).
 
 Currently "Edit permissions" are granted by application - you can ask Eugene or Anoek.   This "permission" step is to help us keep the dictionary well curated.
 
