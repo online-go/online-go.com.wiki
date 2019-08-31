@@ -30,6 +30,16 @@ TL;DR:
 
 ## Options for entering
 
+## Variation label and meaning of
+
+## Sequence "type" and meaning of
+
+IDEAL:
+GOOD:
+TRICK:
+QUESTION:  _actually I think we'll get rid of this, since editors surely don't have questions!?_
+MISTAKE:
+
 ## Tags and use and meaning of
 
 ## Sources and expected level of
