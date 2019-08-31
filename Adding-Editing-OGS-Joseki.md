@@ -24,8 +24,9 @@ However, we should not be too didactic about this.   If a sequence or position i
 TL;DR:
 
 * Enter the new sequence in Explore mode
-* Click Save
+* Click Save to enter Edit mode
 * Enter the relevant details
+* Click Save to save the new sequence
 
 ## Options for entering
 
