@@ -6,7 +6,7 @@ _Draft - thoughts needing firming up!_
 
 One loose goal is for the OGS Joseki to contain _relevant and useful_ joseki.
 
-A fear I have is that this usefulness might be diluted by sequences that were "played once by a pro or AI", rather than being truly established as "joseki" in the sense of "sequences of play that are credibly established to be among the best that you can do"  (quote from the [Charter](https://github.com/online-go/online-go.com/wiki/OGS-Joseki-Dictionary#charter)).
+A fear I have is that this usefulness might be diluted by sequences that were "played once by a pro or AI", or are "interesting for some reason" rather than being truly established as "joseki" in the sense of "sequences of play that are credibly established to be among the best that you can do"  (quote from the [Charter](https://github.com/online-go/online-go.com/wiki/OGS-Joseki-Dictionary#charter)).
 
 The "Joseki Dictionary" loses some value if it has too much in it!   
 
