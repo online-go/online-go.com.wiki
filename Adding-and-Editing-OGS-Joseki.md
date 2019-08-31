@@ -35,6 +35,8 @@ TL;DR:
 * Enter the new sequence in Explore mode
 * Click Save to enter Edit mode
 * Enter the relevant details
+   * Type in a description
+   * Choose position type, tags and variation label
 * Click Save to save the new sequence
 
 ## Options for entering
@@ -51,7 +53,7 @@ TL;DR:
 
 ## Variation label and meaning of
 
-## Sequence "type" and meaning of
+## Position "type" and meaning of
 
 IDEAL:
 
