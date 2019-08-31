@@ -28,7 +28,7 @@ It would be nice if we can help the reader a bit with this!
 
 Maybe mark the points where stones are going to be played that make the ladder or something?
 
-# How to
+# How to Create & Edit
 
 TL;DR:
 
