@@ -20,6 +20,11 @@ However, we should not be too didactic about this.   If a sequence or position i
 
 _(Something about what level of source we expect, and whether every position has to have one)_
 
+## Ladders
+
+I can't tell you how many times I've read on Josekipedia "this position requires the ladder" and been stuck with "what ladder??".    
+
+It would be nice if we can help the reader a bit with this!
 
 # How to
 
