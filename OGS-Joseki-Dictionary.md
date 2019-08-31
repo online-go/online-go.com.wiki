@@ -82,7 +82,11 @@ You then play a move and the computer will respond with a random selection from 
 
 You then respond in turn, and Play Mode tells you if you selected a correct "joseki" move or not.
 
+![Play mode](https://live.staticflickr.com/65535/48650361426_d3920ac581_b.jpg)
 
+If you make a mistake, Play Mode tells you where the correct options were.  You can backstep to try again.
+
+![Mistake](https://live.staticflickr.com/65535/48650379096_b1be3fdd73_b.jpg)
 
 ## Joseki Dictionary Updates
 
@@ -90,13 +94,12 @@ You can find a list of all the changes made to the Joseki Dictionary using the "
 
 The position of each change is listed, and if you click on that link, the board will show the position where that change was made.
 
-![Play mode](https://live.staticflickr.com/65535/48650361426_d3920ac581_b.jpg)
-
-If you make a mistake, Play Mode tells you where the correct options were.  You can backstep to try again.
-
-![Mistake](https://live.staticflickr.com/65535/48650379096_b1be3fdd73_b.jpg)
-
 ## Contributing
+
+If you have "Edit permissions" you will see the "Edit" button, which means you can contribute additional positions/joseki.
+
+Currently "Edit permissions" are granted by application - you can ask Eugene or Anoek.   This "permission" step is to help us keep the dictionary well curated.
+
 
 
 
