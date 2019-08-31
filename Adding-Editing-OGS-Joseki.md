@@ -1,3 +1,35 @@
+
+
 # Policy / Guidelines
 
+_Draft - thoughts needing firming up!_
+
+One loose goal is for the OGS Joseki to contain _relevant and useful_ joseki.
+
+One fear I have is that this is diluted by sequences that were "played once by a pro or AI", rather than being truly established as "joseki" in the sense of "sequences of play that are credibly established to be among the best that you can do"  (quote from the charter).
+
+The "Joseki Dictionary" loses some value if it has too much in it!   It should be a filter through which only "the best" are seen, to save the user from having to do the filtering themseles.
+
+So a guideline would be to err on the side of including positions and sequences only where this credibility is established.
+
+However, we should not be too didactic about this.   If a sequence or position is useful to document for analysis and awareness, then we should do that.   In borderline or outlying cases, suitable descriptive text is important.
+
+## Sources
+
+(Something about what level of source we expect, and whether every position has to have one)
+
+
 # How to
+
+TL;DR:
+
+* Enter the new sequence in Explore mode
+* Click Save
+* Enter the relevant details
+
+## Options for entering
+
+## Tags and use and meaning of
+
+## Sources and expected level of
+
