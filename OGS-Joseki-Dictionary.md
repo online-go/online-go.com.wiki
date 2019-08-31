@@ -74,12 +74,27 @@ When you do so, a note is also posted in the [OGS Forum](https://forums.online-g
 
 ## Learning Joseki - "Play Mode"
 
+The OGS Joseki Dictionary provides the opportunity to test your knowledge of joseki by playing them against the computer.
+
+You can start from any position on the board, and select "Play" mode.
+
+You then play a move and the computer will respond with a random selection from the variations at that point.
+
+You then respond in turn, and Play Mode tells you if you selected a correct "joseki" move or not.
+
+
 
 ## Joseki Dictionary Updates
 
 You can find a list of all the changes made to the Joseki Dictionary using the "Updates" button.
 
 The position of each change is listed, and if you click on that link, the board will show the position where that change was made.
+
+![Play mode](https://live.staticflickr.com/65535/48650361426_d3920ac581_b.jpg)
+
+If you make a mistake, Play Mode tells you where the correct options were.  You can backstep to try again.
+
+![Mistake](https://live.staticflickr.com/65535/48650502852_b7bccb31ae_b.jpg)
 
 ## Contributing
 
