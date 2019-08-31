@@ -34,11 +34,11 @@ TL;DR:
 
 ### Labelling a position on the board
 
-<K16:X>
+`<K16:X>`
 
 ### Linking to another position
 
-<Position:222>
+`<Position:222>`
 
 ## Variation label and meaning of
 
