@@ -57,6 +57,8 @@ There are also some "special joseki" markups...
 
 `<Position:222>`
 
+At the moment this just renders a labelled link, but ultimately it should show a thumbnail of the referenced position.
+
 ## Variation label and meaning of
 
 ## Position "type" and meaning of
