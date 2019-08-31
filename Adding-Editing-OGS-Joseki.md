@@ -35,9 +35,13 @@ TL;DR:
 ## Sequence "type" and meaning of
 
 IDEAL:
+
 GOOD:
+
 TRICK:
+
 QUESTION:  _actually I think we'll get rid of this, since editors surely don't have questions!?_
+
 MISTAKE:
 
 ## Tags and use and meaning of
