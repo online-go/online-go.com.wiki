@@ -16,7 +16,7 @@ However, we should not be too didactic about this.   If a sequence or position i
 
 ## Sources
 
-(Something about what level of source we expect, and whether every position has to have one)
+_(Something about what level of source we expect, and whether every position has to have one)_
 
 
 # How to
