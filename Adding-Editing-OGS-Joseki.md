@@ -30,6 +30,16 @@ TL;DR:
 
 ## Options for entering
 
+## Position Description Markup
+
+### Labelling a position on the board
+
+<K16:X>
+
+### Linking to another position
+
+<Position:222>
+
 ## Variation label and meaning of
 
 ## Sequence "type" and meaning of
