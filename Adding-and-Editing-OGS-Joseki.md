@@ -43,6 +43,12 @@ TL;DR:
 
 ## Position Description Markup
 
+The "Position Description" is rendered using "[Markdown](https://www.markdownguide.org/cheat-sheet/)".
+
+This allows you to do simple formatting such as headers, italics etc.  
+
+There are also some "special joseki" markups...
+
 ### Labelling a position on the board
 
 `<K16:X>`
