@@ -90,6 +90,13 @@ If you make a mistake, Play Mode tells you where the correct options were.  You 
 
 ![Mistake](https://live.staticflickr.com/65535/48650379096_b1be3fdd73_b.jpg)
 
+## Linking to specific positions
+
+You can link to a specific position in the Joseki Dictionary: the "Moves made" text in the Position Details is a link to the current position that you can copy.
+
+
+![position link](https://live.staticflickr.com/65535/48653277287_55eb5dca56_b.jpg)
+
 ## Joseki Dictionary Updates
 
 You can find a list of all the changes made to the Joseki Dictionary using the "Updates" button.
