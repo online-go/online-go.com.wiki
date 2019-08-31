@@ -94,7 +94,7 @@ The position of each change is listed, and if you click on that link, the board 
 
 If you make a mistake, Play Mode tells you where the correct options were.  You can backstep to try again.
 
-![Mistake](https://live.staticflickr.com/65535/48650502852_b7bccb31ae_b.jpg)
+![Mistake](https://live.staticflickr.com/65535/48650379096_b1be3fdd73_b.jpg)
 
 ## Contributing
 
