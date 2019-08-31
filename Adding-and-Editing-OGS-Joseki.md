@@ -24,7 +24,9 @@ _(Something about what level of source we expect, and whether every position has
 
 I can't tell you how many times I've read on Josekipedia "this position requires the ladder" and been stuck with "what ladder??".    
 
-It would be nice if we can help the reader a bit with this!   Maybe mark the points where stones are going to be played that make the ladder or something?
+It would be nice if we can help the reader a bit with this!   
+
+Maybe mark the points where stones are going to be played that make the ladder or something?
 
 # How to
 
