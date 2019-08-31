@@ -8,7 +8,7 @@ One loose goal is for the OGS Joseki to contain _relevant and useful_ joseki.
 
 A fear I have is that this usefulness is diluted by sequences that were "played once by a pro or AI", rather than being truly established as "joseki" in the sense of "sequences of play that are credibly established to be among the best that you can do"  (quote from the [Charter](https://github.com/online-go/online-go.com/wiki/OGS-Joseki-Dictionary#charter)).
 
-The "Joseki Dictionary" loses some value if it has too much in it!   It should be a filter through which only "the best" are seen, to save the user from having to do the filtering themseles.
+The "Joseki Dictionary" loses some value if it has too much in it!   It should be a filter through which only "the best" are seen, to save the user from having to do the filtering themselves.
 
 So a guideline would be to err on the side of including positions and sequences only where this credibility is established.
 
