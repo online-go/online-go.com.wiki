@@ -12,7 +12,7 @@
 
 **SHIFT + LEFT MOUSE BUTTON on any stone or intersection (in analyze mode only!)** jumps to a move number in which that coordinate was played
 
-**F1-F12** Switches to analyze mode (if not already there) and selects a different tool. (Some of these can however be overriden by your browser's hotkey settings.)
+**F1-F12** Switches to analyze mode (if not already there) and selects a different tool. (Need to be enabled in your  settings.)
 
 ## In Chat
 Typing a user's name makes the message highlighted for him/her
