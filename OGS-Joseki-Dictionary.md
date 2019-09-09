@@ -4,9 +4,11 @@ Note that this feature is currently in "beta", available [here](https://beta.onl
 
 # Charter
 
-The goal of the OGS Joseki Dictionary is to provide a 
+The goal of the OGS Joseki Dictionary is to provide 
 
-**well curated catalog of corner sequences of play that are credibly established to be among the best that you can do for the local situation (“joseki”)**, and mistakes and the refutations associated with those.
+>  a well curated catalog of corner sequences of play that are credibly established to be among the best that you can do for the local situation (“joseki”), 
+
+and mistakes and the refutations associated with those.
 
 This should mean that if you play one of these joseki moves, and your opponent does not chose one from the sequence, then all other things being equal you would be better off.
 
