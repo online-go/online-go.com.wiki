@@ -16,6 +16,10 @@ So a guideline would be to err on the side of including positions and sequences 
 
 However, we should not be too didactic about this.   If a sequence or position is useful to document for analysis and awareness, then we should do that.   In borderline or outlying cases, suitable descriptive text is important.
 
+## "Direction" of joseki - mirroring and reflection
+
+Please follow the principle: **all variations must go down and to the right**
+
 ## Sources
 
 _(Something about what level of source we expect, and whether every position has to have one)_
