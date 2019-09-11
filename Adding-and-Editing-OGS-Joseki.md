@@ -22,11 +22,14 @@ Please follow the principle: **all variations must go down and to the right**
 
 ## Sources
 
-_(Something about what level of source we expect, and whether every position has to have one)_
+
+_(Details tbd: Something about what level of source we expect, and whether every position has to have one)_
+
+Please do have a source.
 
 ## Ladders
 
-I can't tell you how many times I've read on Josekipedia "this position requires the ladder" and been stuck with "what ladder??".    
+I can't tell you how many times I've read on Josekipedia "this position requires the ladder" and been stuck on trying to figure out "what ladder??".    
 
 It would be nice if we can help the reader a bit with this!   
 
@@ -45,7 +48,7 @@ TL;DR:
 
 ## Options for entering
 
-## Position Description Markup
+### Position Description Markup
 
 The "Position Description" is rendered using "[Markdown](https://www.markdownguide.org/cheat-sheet/)".
 
@@ -53,19 +56,21 @@ This allows you to do simple formatting such as headers, italics etc.
 
 There are also some "special joseki" markups...
 
-### Labelling a position on the board
+#### Labelling a position on the board
 
 `<K16:X>`
 
-### Linking to another position
+#### Linking to another position
 
 `<Position:222>`
 
 At the moment this just renders a labelled link, but ultimately it should show a thumbnail of the referenced position.
 
-## Variation label and meaning of
+### Variation label and meaning of
 
-## Position "type" and meaning of
+_(A lower number means a more commonly used variation)_
+
+### Position "type" and meaning of
 
 IDEAL:
 
@@ -79,5 +84,8 @@ MISTAKE:
 
 ## Tags and use and meaning of
 
+_(tbd.  Please put the "Joseki: Position Is Settled" tag on the final position of a joseki sequence)_
+
 ## Sources and expected level of
 
+_(tbd. We need details about what to do about traditional and recent pro game sources)_
