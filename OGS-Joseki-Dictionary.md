@@ -90,6 +90,10 @@ If you make a mistake, Play Mode tells you where the correct options were.  You 
 
 ![Mistake](https://live.staticflickr.com/65535/48650379096_b1be3fdd73_b.jpg)
 
+When you get to the end of a joseki sequence, the message says "Joseki", and you have succeeded :)
+
+You can hit the "back" button to try another one.
+
 ## Linking to specific positions
 
 You can link to a specific position in the Joseki Dictionary: the "Moves made" text in the Position Details is a link to the current position that you can copy.
