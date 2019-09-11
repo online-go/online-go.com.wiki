@@ -1,4 +1,4 @@
-OGS Hosts a ["Joseki Dictionary"](https://online-go.com/joseki.
+OGS Hosts a ["Joseki Dictionary"](https://online-go.com/joseki).
 
 # Charter
 
