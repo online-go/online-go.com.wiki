@@ -58,7 +58,7 @@ There are also some "special joseki" markups...
 
 #### Labelling a position on the board
 
-`<K16:X>`
+`<X: K17>`
 
 #### Linking to another position
 
