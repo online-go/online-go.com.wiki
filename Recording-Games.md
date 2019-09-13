@@ -1,8 +1,8 @@
-If you want to record a whole event (like a tournament) start [here](#recording-a-whole-tournament-or-another-event-with-multiple-games)
+* If you want to record a whole event (like a tournament) start [here](#recording-a-whole-tournament-or-another-event-with-multiple-games)
 
-If you want to record a single game you can skip the first chapter and start [here](#Recording-a-single-game)
+* If you want to record a single game you can skip the first chapter and start [here](#Recording-a-single-game)
 
-If you are not sure yet, start [here](#Recording-a-single-game) and you can always create a whole tournament later and link your game into it.
+* If you are not sure yet, start [here](#Recording-a-single-game) and you can always create a whole tournament later and link your game into it.
 
 
 # Recording a whole tournament (or another event with multiple games)
