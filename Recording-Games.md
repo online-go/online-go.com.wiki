@@ -22,7 +22,7 @@ The tournament record page will look like this:
 
 ![Record overview](https://i.ibb.co/sgqCrD0/record-overview.jpg)
 
-**A:** By clicking **edit** you can add description of any details about the tournament, your organization along with links to your webpage or anything usefull (remember to click **save** when you are done). While in edit mode you can also remove any rounds or records.
+**A:** By clicking **edit** you can add description of any details about the tournament, your organization along with links to your webpage or anything useful (remember to click **save** when you are done). While in edit mode you can also remove any rounds or records.
 
 **B:** Here you can add all the players taking part in the tournament. Type a name, select rank from the dropdown menu and click **add player**.
  
@@ -36,7 +36,7 @@ Once you have created at least one round you will be presented with two options 
 **A: Record game** - This option will allow you to manually record the game move by move. In the pop-up type in a name of the game, select both players from the dropdown menus, chose rules and board size and click **Create Demo**. An empty board will load, ready for your input. 
 _For details on how to record games see [Recording a single game](#recording-a-single-game) below_
 
-**B: Link game** - This option will allow you to link a game already existing on OGS. Be it an uploaded sgf, actual online game, or review. Just click the button and paste in the link from your recording.
+**B: Link game** - This option will allow you to link a game already existing on OGS. Be it an uploaded .sgf, actual online game, or review. Just click the button and paste in the link from your recording.
 
 # Recording a single game
 If you are not already on a blank demo board, navigate there by clicking the upper left OGS logo and selecting **Demo Board**. A pop-up box will appear where you can specify player names, rank, board-size and, ruleset. Click **Create demo** to be taken to a blank board awaiting your input.
@@ -52,9 +52,9 @@ The game record page will look like this:
 
 **C:** These are your game recording tools. They are explained in detail [below](#game-recording-tools).
 
-**D:** This is a game tree. As you make moves they will appear here with respective numbers. If you creaty any variation branching from the main tree, it will be visible here.
+**D:** This is a game tree. As you make moves they will appear here with respective numbers. If you create any variation branching from the main tree, it will be visible here.
 
-**E:** This is move comments box, anything you type into this box will "stick" to the current move. Any spectators who then examines that particular move will see the comment attached to it. 
+**E:** This is move comments box, anything you type into this box will "stick" to the current move. Any spectator who then examines that particular move will see the comment attached to it. 
 
 **F:** In this box you (but mainly spectators) can name any variation they are currently on and share it with other viewers. It will appear as a clickable name in the chat.
 
@@ -75,17 +75,17 @@ Clicking any of the icon will select the corresponding tool, which will then cha
 
 **E:** Allows you to delete ALL pen markings.
 
-**F:** Allows you to chose a color of your pen. _You can have pen marks of several colors on one board._
+**F:** Allows you to choose a color of your pen. _You can have pen marks of several colors on one board._
 
-**G:** _This button does not change the mouse-click behaviour,_ but stores a current branch into memorry, allowing you to paste it somewhere else in the game tree.
+**G:** _This button does not change the mouse-click behaviour,_ but stores a current branch into memory, allowing you to paste it somewhere else in the game tree.
 
 **H:** _This button does not change the mouse-click behaviour,_ but pastes the content of the memory into the current position (assuming there are no moves conflicting with the current board state).
 
 **H:** _This button does not change the mouse-click behaviour,_ but deletes the current move and all moves after that one on the current branch.
 
-**I:** Marks an intersection (or a stone) with the nearest (unsused) letter of the alphabet. Clicking onto an already existing letter will remove it. 
+**I:** Marks an intersection (or a stone) with the nearest (unused) letter of the alphabet. Clicking onto an already existing letter will remove it. 
 
-**J:** Marks an intersection (or a stone) with the lowest (unsused) number. Clicking onto an already existing number will remove it. 
+**J:** Marks an intersection (or a stone) with the lowest (unused) number. Clicking onto an already existing number will remove it. 
 
 **K:** Marks an intersection (or a stone) with a triangle. Clicking onto an already existing number will remove it.
 
