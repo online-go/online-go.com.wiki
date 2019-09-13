@@ -22,7 +22,7 @@ The tournament record page will look like this:
 
 ![Record overview](https://i.ibb.co/sgqCrD0/record-overview.jpg)
 
-**A:** Here you can add description of any details about the tournament, your organization along with links to your webpage or anything usefull (remember to click **save** when you are done). While in edit mode you can also remove any rounds or records.
+**A:** By clicking **edit** you can add description of any details about the tournament, your organization along with links to your webpage or anything usefull (remember to click **save** when you are done). While in edit mode you can also remove any rounds or records.
 
 **B:** Here you can add all the players taking part in the tournament. Type a name, select rank from the dropdown menu and click **add player**.
  
