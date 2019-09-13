@@ -1,3 +1,7 @@
+If you want to record a whole event (like a tournament) start [here](#Recording_a_whole_tournament)
+If you want to record a single game you can skip the first chapter and start [here](#Recording_a_single_game)
+If you are not sure yet, start [here](#Recording_a_single_game) and you can always create a whole tournament later and link your game into it.
+
 # Recording a whole tournament (or another event with multiple games)
 :exclamation: _If you are planning to record an official tournament on OGS be sure to contact our [moderators](https://online-go.com/docs/team). We will provide any assistance we can and advertise with a site-wide banner, whenever possible._:exclamation:
 
@@ -10,7 +14,7 @@ Navigate to your group page (easy access is from your profile) and click **Creat
 
 ## Tournament record overview
 The tournament record page will look like this:
-![Record overview](https://i.ibb.co/vwNJXNX/record-overview.jpg)
+![Record overview](https://i.ibb.co/sgqCrD0/record-overview.jpg)
 
 **A:** Here you can add description of any details about the tournament, your organization along with links to your webpage or anything usefull (remember to click **save** when you are done). While in edit mode you can also remove any rounds or records.
 
