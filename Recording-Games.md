@@ -1,6 +1,6 @@
-If you want to record a whole event (like a tournament) start [here](#Recording_a_whole_tournament)
-If you want to record a single game you can skip the first chapter and start [here](#Recording_a_single_game)
-If you are not sure yet, start [here](#Recording_a_single_game) and you can always create a whole tournament later and link your game into it.
+If you want to record a whole event (like a tournament) start [here](recording-a-whole-tournament-or-another-event-with-multiple-games)
+If you want to record a single game you can skip the first chapter and start [here](#Recording-a-single-game)
+If you are not sure yet, start [here](#Recording-a-single-game) and you can always create a whole tournament later and link your game into it.
 
 # Recording a whole tournament (or another event with multiple games)
 :exclamation: _If you are planning to record an official tournament on OGS be sure to contact our [moderators](https://online-go.com/docs/team). We will provide any assistance we can and advertise with a site-wide banner, whenever possible._:exclamation:
@@ -26,7 +26,7 @@ Once you have created at least one round you will be presented with two options 
 ![Two options](https://i.ibb.co/sCWrxd9/link.jpg)
 
 **A: Record game** - This option will allow you to manually record the game move by move. In the pop-up type in a name of the game, select both players from the dropdown menus, chose rules and board size and click **Create Demo**. An empty board will load, ready for your input. 
-_For details on how to record games see [Recording a single game](#recording_a_single_game) below_
+_For details on how to record games see [Recording a single game](#recording-a-single-game) below_
 
 **B: Link game** - This option will allow you to link a game already existing on OGS. Be it an uploaded sgf, actual online game, or review. Just click the button and paste in the link from your recording.
 
@@ -41,7 +41,7 @@ The game record page will look like this:
 
 **B:** These are player names and information on current captures and komi.
 
-**C:** These are your game recording tools. They are explained in detail [below](#game_recording_tools).
+**C:** These are your game recording tools. They are explained in detail [below](#game-recording-tools).
 
 **D:** This is a game tree. As you make moves they will appear here with respective numbers. If you creaty any variation branching from the main tree, it will be visible here.
 
