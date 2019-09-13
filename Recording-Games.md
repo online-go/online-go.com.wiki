@@ -6,7 +6,7 @@ If you are not sure yet, start [here](#Recording-a-single-game) and you can alwa
 
 
 # Recording a whole tournament (or another event with multiple games)
-:exclamation: _If you are planning to record an official tournament on OGS be sure to contact our [moderators](https://online-go.com/docs/team). We will provide any assistance we can and advertise with a site-wide banner, whenever possible._:exclamation:
+:exclamation: _If you are planning to record an official tournament, be sure to contact our [moderators](https://online-go.com/docs/team). We will provide any assistance we can and advertise your tournament with a site-wide banner, whenever possible._:exclamation:
 
 If you are expecting to record several games and would like your viewers to quickly see and access any of them, it is necessary to first have a "group". 
 
