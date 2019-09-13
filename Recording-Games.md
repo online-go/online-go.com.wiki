@@ -1,6 +1,9 @@
-If you want to record a whole event (like a tournament) start [here](recording-a-whole-tournament-or-another-event-with-multiple-games)
+If you want to record a whole event (like a tournament) start [here](#recording-a-whole-tournament-or-another-event-with-multiple-games)
+
 If you want to record a single game you can skip the first chapter and start [here](#Recording-a-single-game)
+
 If you are not sure yet, start [here](#Recording-a-single-game) and you can always create a whole tournament later and link your game into it.
+
 
 # Recording a whole tournament (or another event with multiple games)
 :exclamation: _If you are planning to record an official tournament on OGS be sure to contact our [moderators](https://online-go.com/docs/team). We will provide any assistance we can and advertise with a site-wide banner, whenever possible._:exclamation:
@@ -11,6 +14,7 @@ To create a new group simply use this link [https://online-go.com/group/create](
 
 Navigate to your group page (easy access is from your profile) and click **Create tournament record**. Choose an appropriate tournament name and click **OK** 
 ![Record overview](http://ibb.co/Fw9JW5c)
+
 
 ## Tournament record overview
 The tournament record page will look like this:
@@ -24,6 +28,7 @@ The tournament record page will look like this:
 
 Once you have created at least one round you will be presented with two options next to it.
 ![Two options](https://i.ibb.co/sCWrxd9/link.jpg)
+
 
 **A: Record game** - This option will allow you to manually record the game move by move. In the pop-up type in a name of the game, select both players from the dropdown menus, chose rules and board size and click **Create Demo**. An empty board will load, ready for your input. 
 _For details on how to record games see [Recording a single game](#recording-a-single-game) below_
