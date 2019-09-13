@@ -14,7 +14,7 @@ To create a new group simply use this link [https://online-go.com/group/create](
 
 Navigate to your group page (easy access is from your profile) and click **Create tournament record**. Choose an appropriate tournament name and click **OK** 
 
-![Record overview](http://ibb.co/Fw9JW5c)
+![Record overview](https://ibb.co/Fw9JW5c)
 
 
 ## Tournament record overview
