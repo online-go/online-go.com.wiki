@@ -13,11 +13,13 @@ If you are expecting to record several games and would like your viewers to quic
 To create a new group simply use this link [https://online-go.com/group/create](https://online-go.com/group/create) or navigate to "Groups" page via the top navbar (or upper left menu icon) and click "Groups".
 
 Navigate to your group page (easy access is from your profile) and click **Create tournament record**. Choose an appropriate tournament name and click **OK** 
+
 ![Record overview](http://ibb.co/Fw9JW5c)
 
 
 ## Tournament record overview
 The tournament record page will look like this:
+
 ![Record overview](https://i.ibb.co/sgqCrD0/record-overview.jpg)
 
 **A:** Here you can add description of any details about the tournament, your organization along with links to your webpage or anything usefull (remember to click **save** when you are done). While in edit mode you can also remove any rounds or records.
@@ -27,6 +29,7 @@ The tournament record page will look like this:
 **C:** Here you can add rounds of your tournament records (presumably you will need at least one). You can prepare more in advance, or add them over time. Just type an appropriate name into the text box and click **Add round**
 
 Once you have created at least one round you will be presented with two options next to it.
+
 ![Two options](https://i.ibb.co/sCWrxd9/link.jpg)
 
 
@@ -40,6 +43,7 @@ If you are not already on a blank demo board, navigate there by clicking the upp
 
 ## Game record overview
 The game record page will look like this:
+
 ![Record overview](https://i.ibb.co/1TMyy2R/demo-overview.jpg)
 
 **A:** This is your board. By clicking onto intersections (unless you have already selected a different tool) you will add black and white stones - naturally alternating colors. 
@@ -58,6 +62,7 @@ The game record page will look like this:
 
 ## Game recording tools
 Clicking any of the icon will select the corresponding tool, which will then change the behaviour of a mouse click on the game board.
+
 ![Recording tools](https://i.ibb.co/vBG7Qcc/tools.jpg)
 
 **A:** Places alternating stones - starting with black and changing the color after every click.
