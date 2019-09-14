@@ -72,15 +72,17 @@ _(A lower number means a more commonly used variation)_
 
 ### Position "type" and meaning of
 
-IDEAL:
+Josekipedia's [definition of position types](http://josekipedia.com/info/contributing.php) has stood the test of time, and seems workable for us to use:
 
-GOOD:
+IDEAL:   A correct move. This is a perfect move that cannot be shown as inferior to another choice. Of course, multiple Ideal choices often exist for each position. A series of Ideal moves forms a joseki.
 
-TRICK:
+GOOD: A move that is almost perfect, but can be shown to be slightly inferior to the Ideal choice. This move may be played if outside circumstances (like a big wall) dictate an unconventional approach. Or possibly it's a way to avoid complications while only sacrificing a small advantage. A Good move cannot be part of a joseki.
 
-QUESTION:  _actually I think we'll get rid of this, since editors surely don't have questions!?_
+TRICK: A trick play is a move that challenges an opponent to find a non-obvious refutation. Should they fail to do so, they will often incur a large disadvantage. With the correct response, the position typically ends slightly unfavorably for the side that attempted the trick, although this is not always the case.
 
-MISTAKE:
+QUESTION:  This position is worthy of discussion, there are questions about it.  It may be removed if the discussion concludes it does not fit into one of the other categories.
+
+MISTAKE: A move that is certainly incorrect. Ranges from a little bad to completely horrible.
 
 ## Tags and use and meaning of
 
