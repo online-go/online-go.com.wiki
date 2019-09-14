@@ -1,8 +1,8 @@
-OGS Hosts a ["Joseki Dictionary"](https://online-go.com/joseki).
+OGS Hosts a ["Joseki Explorer"](https://online-go.com/joseki).
 
 # Charter
 
-The goal of the OGS Joseki Dictionary is to provide 
+The goal of the OGS Joseki Explorer is to provide 
 
 >  a well curated catalog of corner sequences of play that are credibly established to be among the best that you can do for the local situation (“joseki”), 
 
@@ -25,9 +25,9 @@ The intended uses for the catalog are:
 
 ## Exploring Joseki
 
-The fundamental thing you want to do with a Joseki Dictionary is explore Joseki.
+The fundamental thing you want to do with a Joseki Explorer is explore Joseki.
 
-When you arrive at the OGS Joseki Dictionary, you are in "Explore" mode.  The board is shown on the left side of the screen, and various information and tools are available on the right:
+When you arrive at the OGS Joseki Explorer, you are in "Explore" mode.  The board is shown on the left side of the screen, and various information and tools are available on the right:
 
 ![empty board](https://live.staticflickr.com/65535/48646658128_cc35799b7f_b.jpg)
 
@@ -76,7 +76,7 @@ When you do so, a note is also posted in the [OGS Forum](https://forums.online-g
 
 ## Learning Joseki - "Play Mode"
 
-The OGS Joseki Dictionary provides the opportunity to test your knowledge of joseki by playing them against the computer.
+The OGS Joseki Explorer provides the opportunity to test your knowledge of joseki by playing them against the computer.
 
 You can start from any position on the board, and select "Play" mode.
 
@@ -96,14 +96,14 @@ You can hit the "back" button to try another one.
 
 ## Linking to specific positions
 
-You can link to a specific position in the Joseki Dictionary: the "Moves made" text in the Position Details is a link to the current position that you can copy.
+You can link to a specific position in the Joseki Explorer: the "Moves made" text in the Position Details is a link to the current position that you can copy.
 
 
 ![position link](https://live.staticflickr.com/65535/48653277287_55eb5dca56_b.jpg)
 
-## Joseki Dictionary Updates
+## Joseki Explorer Updates
 
-You can find a list of all the changes made to the Joseki Dictionary using the "Updates" button.
+You can find a list of all the changes made to the Joseki Explorer using the "Updates" button.
 
 The position of each change is listed, and if you click on that link, the board will show the position where that change was made.
 
