@@ -68,7 +68,11 @@ At the moment this just renders a labelled link, but ultimately it should show a
 
 ### Variation label and meaning of
 
-_(A lower number means a more commonly used variation)_
+The intention of the numeric "variation label" is as an initial guide about what's likely to be the best move.
+
+All other things being equal, '1' would be most likely to be the best move.
+
+This usually means it's the most commonly played at present.
 
 ### Position "type" and meaning of
 
