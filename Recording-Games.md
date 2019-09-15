@@ -87,7 +87,7 @@ Clicking any of the icon will select the corresponding tool, which will then cha
 
 **K:** Marks an intersection (or a stone) with the lowest (unused) number. Clicking onto an already existing number will remove it. 
 
-**L:** Marks an intersection (or a stone) with a triangle. Clicking onto an already existing number will remove it.
+**L:** Marks an intersection (or a stone) with a triangle. Clicking onto an already existing triangle will remove it.
 
 **M:** Marks an intersection (or a stone) with a square. Clicking onto an already existing square will remove it.
 
@@ -95,6 +95,6 @@ Clicking any of the icon will select the corresponding tool, which will then cha
 
 **O:** Marks an intersection (or a stone) with a cross. Clicking onto an already existing cross will remove it.
 
-**P:** Creates a pass (no move but alternate color), for the current player.
+**P:** Creates a pass (no move on board, pass recorded in the tree, and alternate color), for the current player.
 
 :exclamation: The board recording works even offline (on loss of connection) and will preserve your data, but make sure you are online before leaving the page, so it has a chance to synchronize. :exclamation: 
