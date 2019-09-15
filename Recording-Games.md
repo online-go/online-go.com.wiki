@@ -33,7 +33,7 @@ Once you have created at least one round you will be presented with two options 
 ![Two options](https://i.ibb.co/sCWrxd9/link.jpg)
 
 
-**A: Record game** - This option will allow you to manually record the game move by move. In the pop-up type in a name of the game, select both players from the dropdown menus, chose rules and board size and click **Create Demo**. An empty board will load, ready for your input. 
+**A: Record game** - This option will allow you to manually record the game move by move. In the pop-up type in a name of the game, select both players from the dropdown menus, choose rules and board size and click **Create Demo**. An empty board will load, ready for your input. 
 _For details on how to record games see [Recording a single game](#recording-a-single-game) below_
 
 **B: Link game** - This option will allow you to link a game already existing on OGS. Be it an uploaded .sgf, actual online game, or review. Just click the button and paste in the link from your recording.
