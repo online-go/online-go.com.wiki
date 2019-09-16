@@ -1,0 +1,1 @@
+See: [OGS Joseki Explorer](https://github.com/online-go/online-go.com/wiki/OGS-Joseki-Explorer)
