@@ -56,7 +56,9 @@ If you click on the "Filter" button in the "Extra Info" area (shown above) you a
 
 ![filter selections](https://live.staticflickr.com/65535/48646716593_1c6fa259f2_b.jpg)
 
-You can pick one or more of these to limit the variations that the dictionary presents to you.
+You can pick one or more of these to limit the variations that the Joseki Explorer presents to you.
+
+The filter says "show me only sequences that lead to this tag".
 
 After you've filtered by at least one "tag", you can also filter by source and/or contributor.
 
