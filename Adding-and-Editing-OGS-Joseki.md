@@ -106,6 +106,4 @@ The reference to the specific position within the Source should be in the Descri
 
 Ideally all "Joseki: Position is Settled" will have a Source and a reference within the Description to where in the Source.
 
-Exactly what constitutes a "Credible Source" is under discussion.   It has been agreed that just being an amateur Dan does not qualify. 
-
-Currently my feeling (Eugene) is that Dwyrin does qualify.  So the line is there somewhere at present.
+Exactly what constitutes a "Credible Source" is under discussion.   It has been agreed that just being an amateur Dan does not qualify - indeed, concensus is that amateurs are not a Credible Source at all.
