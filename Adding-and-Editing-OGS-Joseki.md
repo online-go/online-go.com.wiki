@@ -94,4 +94,18 @@ _(tbd.  Please put the "Joseki: Position Is Settled" tag on the final position o
 
 ## Sources and expected level of
 
-_(tbd. We need details about what to do about traditional and recent pro game sources)_
+All "Joseki: Position is Settled" positions should have a "Source", which indicates where we can confirm that this is a credible joseki.
+
+The "Traditional" source is a "get out of jail free".   It means "everyone knows that this is a credible joseki, it's demonstrably played all over the place".   Positions marked in this way invite questions in comments about whether that's really true.
+
+A "Source" is expected to be the high level "published location" of the information about the position.   This can be a book, or an internet source of information.   
+
+It is not expected to be a detailed reference to the specific position, because otherwise we'd end up with one "Source" tag per position.    It is supposed to be a way that people can filter to chose only positions from a certain "Source" that they like.
+
+The reference to the specific position within the Source should be in the Description.   So for example the Source for the play at [Tengen](https://online-go.com/joseki/92) is "Dwyrin", because he's the guy who said it's a valid opening, and the Description contains a pointer to where exactly he said that.
+
+Ideally all "Joseki: Position is Settled" will have a Source and a reference within the Description to where in the Source.
+
+Exactly what constitutes a "Credible Source" is under discussion.   It has been agreed that just being an amateur Dan does not qualify. 
+
+Currently my feeling (Eugene) is that Dwyrin does qualify.  So the line is there somewhere at present.
