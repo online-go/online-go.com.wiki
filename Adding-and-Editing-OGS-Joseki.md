@@ -20,13 +20,6 @@ However, we should not be too didactic about this.   If a sequence or position i
 
 Please follow the principle: **all variations must go down and to the right**
 
-## Sources
-
-
-_(Details tbd: Something about what level of source we expect, and whether every position has to have one)_
-
-Please do have a source.
-
 ## Ladders
 
 I can't tell you how many times I've read on Josekipedia "this position requires the ladder" and been stuck on trying to figure out "what ladder??".    
@@ -94,7 +87,7 @@ _(tbd.  Please put the "Joseki: Position Is Settled" tag on the final position o
 
 ## Sources and expected level of
 
-All "Joseki: Position is Settled" positions should have a "Source", which indicates where we can confirm that this is a credible joseki.
+All "Joseki: Done" positions should have a "Source", which indicates where we can confirm that this is a credible joseki.
 
 The "Traditional" source is a "get out of jail free".   It means "everyone knows that this is a credible joseki, it's demonstrably played all over the place".   Positions marked in this way invite questions in comments about whether that's really true.
 
@@ -103,7 +96,5 @@ A "Source" is expected to be the high level "published location" of the informat
 It is not expected to be a detailed reference to the specific position, because otherwise we'd end up with one "Source" tag per position.    It is supposed to be a way that people can filter to chose only positions from a certain "Source" that they like.
 
 The reference to the specific position within the Source should be in the Description.   So for example the Source for the play at [Tengen](https://online-go.com/joseki/92) is "Dwyrin", because he's the guy who said it's a valid opening, and the Description contains a pointer to where exactly he said that.
-
-Ideally all "Joseki: Done" will have a Source and a reference within the Description to where in the Source this position can be found.
 
 Exactly what constitutes a "Credible Source" is under discussion.   It has been agreed that just being an amateur Dan does not qualify - indeed, concensus is that amateurs are not a Credible Source at all.
