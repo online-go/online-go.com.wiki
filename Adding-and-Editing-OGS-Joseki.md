@@ -4,7 +4,7 @@
 
 _Draft - thoughts needing firming up!_
 
-One loose goal is for the OGS Joseki Explorer to contain _relevant and useful_ joseki.
+One broad goal is for the OGS Joseki Explorer to contain _relevant and useful_ joseki.
 
 A fear I have is that this usefulness might be diluted by sequences that were "played once by a pro or AI", or "played by AI" but actually are situational, or are "interesting for some reason" ... rather than being truly established as "joseki" in the sense of "sequences of play that are credibly established to be among the best that you can do locally"  (quote from the [Charter](https://github.com/online-go/online-go.com/wiki/OGS-Joseki-Explorer#charter)).
 
@@ -104,6 +104,6 @@ It is not expected to be a detailed reference to the specific position, because 
 
 The reference to the specific position within the Source should be in the Description.   So for example the Source for the play at [Tengen](https://online-go.com/joseki/92) is "Dwyrin", because he's the guy who said it's a valid opening, and the Description contains a pointer to where exactly he said that.
 
-Ideally all "Joseki: Position is Settled" will have a Source and a reference within the Description to where in the Source.
+Ideally all "Joseki: Done" will have a Source and a reference within the Description to where in the Source this position can be found.
 
 Exactly what constitutes a "Credible Source" is under discussion.   It has been agreed that just being an amateur Dan does not qualify - indeed, concensus is that amateurs are not a Credible Source at all.
