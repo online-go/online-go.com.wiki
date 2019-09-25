@@ -2,9 +2,9 @@
 
 # Policy / Guidelines
 
-_Draft - thoughts needing firming up!_
+*Note: these are of course subject to ongoing review, and input is welcome*
 
-One broad goal is for the OGS Joseki Explorer to contain _relevant and useful_ joseki.
+One broad goal is for the OGS Joseki Explorer to contain **relevant and useful** joseki.
 
 A fear I have is that this usefulness might be diluted by sequences that were "played once by a pro or AI", or "played by AI" but actually are situational, or are "interesting for some reason" ... rather than being truly established as "joseki" in the sense of "sequences of play that are credibly established to be among the best that you can do locally"  (quote from the [Charter](https://github.com/online-go/online-go.com/wiki/OGS-Joseki-Explorer#charter)).
 
@@ -55,9 +55,9 @@ There are also some "special joseki" markups...
 
 #### Linking to another position
 
-`<Position:222>`
+`(link text)[222]`
 
-At the moment this just renders a labelled link, but ultimately it should show a thumbnail of the referenced position.
+At the moment this just renders a labelled link - the link text with a link to the position -  but ultimately it should show a thumbnail of the referenced position.
 
 ### Variation label and meaning of
 
