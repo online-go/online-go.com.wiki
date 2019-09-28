@@ -6,7 +6,7 @@
 
 One broad goal is for the OGS Joseki Explorer to contain **relevant and useful** joseki.
 
-A fear I have is that this usefulness might be diluted by sequences that were "played once by a pro or AI", or "played by AI" but actually are situational, or are "interesting for some reason" ... rather than being truly established as "joseki" in the sense of "sequences of play that are credibly established to be among the best that you can do locally"  (quote from the [Charter](https://github.com/online-go/online-go.com/wiki/OGS-Joseki-Explorer#charter)).
+A fear I have is that this usefulness might be diluted by sequences that were "played once by a pro or AI", or "played by AI" but actually are situational, or are "interesting for some reason" ... rather than being truly established as "joseki" in the sense of "sequences of play that are credibly established to be among the best that you can do locally"  (quote from the [[Charter|OGS-Joseki-Explorer#charter]]).
 
 The "Joseki Explorer" loses some value if it has too much in it!   
 
