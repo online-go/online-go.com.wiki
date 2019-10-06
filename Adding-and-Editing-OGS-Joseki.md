@@ -98,3 +98,6 @@ It is not expected to be a detailed reference to the specific position, because 
 The reference to the specific position within the Source should be in the Description.   So for example the Source for the play at [Tengen](https://online-go.com/joseki/92) is "Dwyrin", because he's the guy who said it's a valid opening, and the Description contains a pointer to where exactly he said that.
 
 Exactly what constitutes a "Credible Source" is under discussion.   It has been agreed that just being an amateur Dan does not qualify - indeed, concensus is that amateurs are not a Credible Source at all.
+
+An unsourced sequence of moves may be included in the Joseki Dictionary if that sequence starts from a misplay that a human player is likely to make, contains only those moves necessary for disproving the misplay, and has
+been validated by AI.
