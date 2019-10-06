@@ -99,5 +99,5 @@ The reference to the specific position within the Source should be in the Descri
 
 Exactly what constitutes a "Credible Source" is under discussion.   It has been agreed that just being an amateur Dan does not qualify - indeed, concensus is that amateurs are not a Credible Source at all.
 
-An unsourced sequence of moves may be included in the Joseki Dictionary if that sequence starts from a misplay that a human player is likely to make, contains only those moves necessary for disproving the misplay, and has
+An unsourced sequence of moves may be included in the Joseki Dictionary if that sequence starts from a misplay that a human player is likely to make, contains only those moves necessary for punishing the misplay, and has
 been validated by AI.
