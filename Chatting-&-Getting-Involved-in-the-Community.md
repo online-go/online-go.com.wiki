@@ -11,6 +11,15 @@ _We are happy to say that we have a lot of not only good but also very friendly 
 **Groups**
 * [Being Part of a Group](#being-part-of-a-group)
 
+# Preface
+
+OGS offers chat alongside games for the purpose of polite and enjoyable conversation between willing participants.
+
+Nobody is obliged to chat.  At all.  Some people feel it is an imposition to do so, they would prefer to play in silence.   This is fine.
+
+The ability to chat on OGS is a privilege.   If you abuse it, typically by abusing your opponent, you will lose that privilege.    You will not necessarily be told about this.   We (OGS Moderators) have no obligation whatsoever to tell you about this.   Typically people who are abusive to their opponents are abusive to moderators, we don't need that.   If you have been particularly abusive, you will not be told, you will just be silenced.   Be nice.
+
+
 # Chat Room
 Chat is probably the fastest way to interact with many new players at once. Using the navbar you can navigate to Chat. 
 
