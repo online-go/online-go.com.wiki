@@ -60,7 +60,6 @@ You can pick one or more of these to limit the variations that the Joseki Explor
 
 The filter says "show me only sequences that lead to this tag".
 
-After you've filtered by at least one "tag", you can also filter by source and/or contributor.
 
 ### Continuation Information
 
