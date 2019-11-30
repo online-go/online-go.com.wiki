@@ -16,6 +16,8 @@ So a guideline would be to err on the side of including positions and sequences 
 
 However, we should not be too didactic about this.   If a sequence or position is useful to document for analysis and awareness, then we should do that.   In borderline or outlying cases, suitable descriptive text is important.
 
+Our "tags" also help people find "the best", by marking these as "Joseki", allowing users to filter out other "intersting but not actually joseki" positions.
+
 ## "Direction" of joseki - mirroring and reflection
 
 Please follow the principle: **all variations must go down and to the right**
