@@ -48,9 +48,17 @@ Generally, the lower number is the more commonly chosen variation.
 
 ### Filtering Joseki
 
+The "*Filter*" function is important because it lets you see only the content you are interested in.
+
 Often you come to a Joseki dictionary looking for a sequence that meets your goal.  Maybe you just want sente.  Maybe you want a joseki that gives you influence into the centre.
 
 You can use the "Filter" to help find these.
+
+More importantly, the "Filter" can be used to select only those sequences that are "well established Joseki".
+
+If you select the "Joseki:Done" tag, the variations you see will be only those that are considered to be "definitely joseki".
+
+#### How to Filter the Joseki Explorer Results
 
 If you click on the "Filter" button in the "Extra Info" area (shown above) you are offered a list of "tags" to filter by:
 
