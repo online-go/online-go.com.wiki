@@ -28,6 +28,8 @@ I can't tell you how many times I've read on Josekipedia "this position requires
 
 In OGS Joseki Explorer we help the user with this by linking to the position that shows them the ladder in the description.
 
+The plan is to pop up that position in a mini-board... when I work out how.
+
 # How to Create & Edit
 
 TL;DR:
