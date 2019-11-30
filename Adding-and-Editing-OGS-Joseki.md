@@ -26,9 +26,7 @@ Please follow the principle: **all variations must go down and to the right**
 
 I can't tell you how many times I've read on Josekipedia "this position requires the ladder" and been stuck on trying to figure out "what ladder??".    
 
-It would be nice if we can help the reader a bit with this!   
-
-Maybe mark the points where stones are going to be played that make the ladder or something?
+In OGS Joseki Explorer we help the user with this by linking to the position that shows them the ladder in the description.
 
 # How to Create & Edit
 
