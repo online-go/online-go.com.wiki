@@ -30,7 +30,7 @@ There are three kinds of moves/sequences that are candidates for inclusion:
 
 "What is the definition of Joseki for OGS Joseki Explorer?" is the most common question in discussions about what to include.
 
-*Joseki*:  Sequences of play that are credibly established to be among the best that you can do locally, such that if you play moves from one of these sequences and your opponent does not, you can expect to emerge better off, all other things being equal.
+**Joseki**:  Sequences of play that are credibly established to be among the best that you can do locally, such that if you play moves from one of these sequences and your opponent does not, you can expect to emerge better off, all other things being equal.
 
 "Credibly": A sequence or position is credible if we have a source for it who is or was a professional player.   We also accept sequences that are "demonstrably common" in professional play even if there is not a professional source that specifically mentions it, but this is not well defined, so is less ideal.   
 
