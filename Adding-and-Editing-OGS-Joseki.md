@@ -54,7 +54,7 @@ This can be included and marked accordingly, but only sparingly.
 
 Clearly not every wrong response to a Joseki will be listed - only those that have a compelling reason why it appears they would be played.
 
-Mistakes and refutations do not require the same strict level of credible sourcing, because practically speaking this level of information is not readily available.
+Mistakes and refutations do not require the same strict level of credible sourcing, because practically speaking this level of information is not readily available however they must be validated by AI.
 
 ## "Direction" of joseki - mirroring and reflection
 
