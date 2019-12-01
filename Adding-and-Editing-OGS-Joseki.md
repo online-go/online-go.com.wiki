@@ -18,6 +18,44 @@ However, we should not be too didactic about this.   If a sequence or position i
 
 Our "tags" also help people find "the best", by marking these as "Joseki", allowing users to filter out other "intersting but not actually joseki" positions.
 
+## Inclusion criteria.
+
+There are three kinds of moves/sequences that are candidates for inclusion:
+
+* Joseki
+* Interesting and valuable sequences to know (even if they are not joseki)
+* Mistakes and refutations
+
+### Joseki
+
+"What is the definition of Joseki for OGS Joseki Explorer?" is the most common question in discussions about what to include.
+
+*Joseki*:  Sequences of play that are credibly established to be among the best that you can do locally, such that if you play moves from one of these sequences and your opponent does not, you can expect to emerge better off, all other things being equal.
+
+"Credibly": A sequence or position is credible if we have a source for it who is or was a professional player.   We also accept sequences that are "demonstrably common" in professional play even if there is not a professional source that specifically mentions it, but this is not well defined, so is less ideal.   
+
+Note that just having a professional describe a position does not make it Joseki.  It also needs to be "established".
+
+"Established":  We don't have numbers for this yet, but it has to actually be, or have been, commonly used in professional play.   Use in AI-only play alone is not enough - we want it to have passed through the filter of "humans have worked out how to use it".
+
+### Interesting/valuable sequences to know
+
+Some sequences are not Joseki, for many reasons, but are arguably worth including - common "situational sequences" are an example.
+
+These will typically be marked as "Good" rather than "Ideal", and not tagged as Joseki.   
+
+Question: do they still have to be credibly sourced?   << Under consideration.
+
+### Mistakes & refutations
+
+There are some moves that appear - through their attractive shape or logic of the response - to be "correct" but are in fact substantial mistakes.
+
+This can be included and marked accordingly, but only sparingly.
+
+Clearly not every wrong response to a Joseki will be listed - only those that have a compelling reason why it appears they would be played.
+
+Mistakes and refutations do not require the same strict level of credible sourcing, because practically speaking this level of information is not readily available.
+
 ## "Direction" of joseki - mirroring and reflection
 
 Please follow the principle: **all variations must go down and to the right**
