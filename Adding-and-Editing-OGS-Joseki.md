@@ -119,7 +119,7 @@ TRICK: A trick play is a move that challenges an opponent to find a non-obvious 
 
 QUESTION:  This position is worthy of discussion, there are questions about it.  It may be removed if the discussion concludes it does not fit into one of the other categories.
 
-MISTAKE: A move that is certainly incorrect. Ranges from a little bad to completely horrible.
+MISTAKE: A move that is certainly incorrect. Ranges from a little bad to completely horrible.  Mistakes are only included when they are likely or common.   Every possible mistake does not belong.
 
 ## Tags and use and meaning of
 
