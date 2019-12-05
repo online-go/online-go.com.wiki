@@ -161,8 +161,8 @@ To set the correct score, the players simultaneously make any needed corrections
 
 This changes the status of the items. For example, stones and territory that you have captured will be marked as yours, **or if the system has marked some of your stones as dead, when they are really in seki, you can reverse that marking.** 
 
-* Clicking marks contiguous groups 
-* Shift-click will mark items one at a time.
+* Clicking on stones marks contiguous groups 
+* Shift-clicking on stones or spaces will mark items one at a time.
 
 :exclamation: **Player are required to promptly select the correct score.**
 
