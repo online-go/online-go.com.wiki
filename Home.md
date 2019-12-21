@@ -58,7 +58,7 @@ Below you should find answers to pretty much any question about using OGS servic
  * [[Learning joseki ("Play mode")|OGS-Joseki-Explorer#learning-joseki---play-mode]]
  * [[Contributing|OGS-Joseki-Explorer#contributing]]
 
-### [Frequently Asked Questions (FAQ)](https://forums.online-go.com/t/frequently-asked-questions-faq/)
+### [Frequently Asked Questions (FAQ)](https://forums.online-go.com/t/faq-frequently-asked-questions/16306) 
 
 ***
 
