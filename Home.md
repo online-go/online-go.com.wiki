@@ -30,6 +30,8 @@ Below you should find answers to pretty much any question about using OGS servic
 * [Reviewing a Game](https://github.com/online-go/online-go.com/wiki/Reviews-&-Demos-&-Puzzles#review-an-existing-game)
 * [A Demo Board (Making Moves for Both Players)](https://github.com/online-go/online-go.com/wiki/Reviews-&-Demos-&-Puzzles#create-a-demo-board)
 * [Solving and/or Creating Puzzles](https://github.com/online-go/online-go.com/wiki/Reviews-&-Demos-&-Puzzles#creating-puzzles)
+* [Understanding-the-AI-review](https://github.com/online-go/online-go.com/wiki/Understanding-the-AI-review)
+
 
 ### [Chatting & Getting Involved in the Community](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community)
 * [Chat Room](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#chat-room)
