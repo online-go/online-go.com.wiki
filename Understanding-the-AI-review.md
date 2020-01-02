@@ -9,7 +9,7 @@ Whenever you finish a game on OGS it is automatically queued for a free AI revie
 :exclamation: The review is currently supported for 9x9 13x13 or 19x19 games
 
 ## The Win Ratio Bar:
-![](http://adamruzicka.cz/OGS/the%20bar.jpg)
+![](http://adamruzicka.cz/OGS/thebar.jpg)
  
 The bar below the players' names displays the computer's prediction on who is winning the game at the current move. In the example above black is expected to win with 84,2% probability. 
 
