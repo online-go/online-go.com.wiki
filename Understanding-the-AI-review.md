@@ -50,7 +50,8 @@ The whole bar is clickable and serves as a drop down menu. Should there be more 
 
 ---
 
-![](https://adamruzicka.cz/OGS/another.jpg)  
+![](https://adamruzicka.cz/OGS/another.jpg)
+  
 **Another decent move.** The intersections marked with only the number show several other good possible moves and their respective win ratio changes.
 
 ---
