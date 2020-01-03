@@ -199,7 +199,7 @@ _This button is only available if the game is part of a tournament or ladder._ C
 [More about tournaments here.](https://github.com/online-go/online-go.com/wiki/Tournaments)
 
 ### Sound Volume
-Here you can adjust the volume of the sounds (stone tick and countdown voice). This only changes the sound volume for your current browser tab/window. To make the change permanent you have to click on the <img src="https://github.com/FortAwesome/Font-Awesome/blob/master/svgs/solid/save.svg" height="16"> icon
+Here you can adjust the volume of the sounds (stone tick and countdown voice).
 
 ### Zen mode
 If you go in zen mode, **everything** but the goban and play controls are hidden. 
