@@ -213,6 +213,9 @@ Here you can change the position of the coordinate labels on the goban. By click
 5) Labels on the bottom and right side
 6) Labels on the bottom and left side
 
+### Disable/Enable AI review
+Here you can disable or enable the display of automatic AI reviews of your finished games.
+
 ### Game info
 This opens a window with details of the game settings
 
