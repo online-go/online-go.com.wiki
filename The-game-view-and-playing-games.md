@@ -1,6 +1,6 @@
 The game view gives you access to anything needed to actually play a game.
 
-![Game view](http://adamruzicka.cz/OGS/gameview.jpg)
+![Game view](https://adamruzicka.cz/OGS/gameview.jpg)
 
 - The **goban** is where you make your [moves](#making-moves)
 - The **play controls** shows whose turn it is and holds buttons for different [move options](#playing-games)
