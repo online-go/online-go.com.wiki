@@ -37,14 +37,14 @@ The whole bar is clickable and serves as a drop down menu. Should there be more 
 
 ---
 
-![](http://adamruzicka.cz/OGS/best.jpg)
+![](https://adamruzicka.cz/OGS/best.jpg)
   
 **The best move**. The Blue circle indicates the AI thinks this is the best avilable move. The number inside indicates a percentage point change to the win chance (this will usually be zero for the best move, as it should retain the current player's best chance).
 
 
 ---
 
-![](http://adamruzicka.cz/OGS/played.jpg)
+![](https://adamruzicka.cz/OGS/played.jpg)
 
 **The move that was played**. The black circle with the small triangle inside marks the move that was played and the percantage point loss. (In this example Black lost 19 percentage points from his chance to win by playing L10)
 
