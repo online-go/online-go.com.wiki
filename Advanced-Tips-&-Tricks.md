@@ -1,7 +1,7 @@
 *This is a list of those little tricks that can help you navigate OGS a little more effectively.*
 # Keyboard Shortcuts
 ## Anywhere on OGS
-**Numpad 0** Open a searchbar (except for in chat where it just types 0).
+**Numpad 0** or **back-tick** (commonly left of top row "1") Open a searchbar (except for in chat where it just types 0 or `).
 
 ## On Game Screen
 **LEFT AND RIGHT ARROW KEY** Switch to analyze mode (if enabled) and/or scroll through moves (again, can't work if chat window is selected).
