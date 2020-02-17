@@ -67,4 +67,4 @@ The whole bar is clickable and serves as a drop down menu. Should there be more 
 
 - You can have the AI review even games that were played elsewhere or offline. Just upload an .sgf to your library and click the big blue "**Full AI review**" button.
 
-- You can chose either **Leela zero** or **Katago** for your reviews, but keep in mind that Leela only supports even 19x19 games with standart komi (7.5).
+- You can chose either **Leela zero** or **Katago** for your reviews, but keep in mind that Leela only supports even 19x19 games with standard komi (7.5).
