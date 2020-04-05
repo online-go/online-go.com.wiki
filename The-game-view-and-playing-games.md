@@ -222,7 +222,7 @@ This opens a window with details of the game settings
 ### [Analyze game](#explore-variations)
 Opens the *move tree*
 
-### [Plan conditional moves](#plan-conditional-moves)
+### [Plan conditional moves](#planing-conditional-moves)
 Opens the *conditional move tree*
 
 ### [Pause game](#pausing-and-resuming-a-game)
