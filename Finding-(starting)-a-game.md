@@ -65,8 +65,8 @@ To challenge a robot rather than a human, click Computer on the Play page. A cha
 
 # Basic Time Controls Explained
 For more detailed explanation see here: https://senseis.xmp.net/?TimeSystems
-* Fischer (there is some initial time on the clock which ticks down naturally, but gets increased by a set increment after each move. You can adjust the maximum time it can be brought up to)
+* Byo-Yomi (Most popular for live games. There is some initial time on the clock which ticks down naturally. Once the main time is depleted you have a set time period for each move. If you make a move within this period it resets. If you fail to make a move you lose a "life" by depleting all "lives" you lose by timeout)
+* Fischer (Most popular for correspondence games. There is some initial time on the clock which ticks down naturally, but gets increased by a set increment after each move. You can adjust the maximum time it can be brought up to)
 * Simple (you have a set time for each move.)
-* Byo-Yomi (there is some initial time on the clock which ticks down naturally. Once the main time is depleted you have a set time period for each move. If you make a move within this period it resets. If you fail to make a move you lose a "life" by depleting all "lives" you lose by timeout)
 * Canadian (you have a set period to place X stones. If you play X stones within the period allowed it resets)
 * Absolute (you have a set time to complete the game and no way of getting more. While this is a good setting for certain situations, beware, as it can be exploited)
