@@ -151,15 +151,9 @@ If you do this, it forces your opponent to also wait.  Repeat: that is not OK.
 
 # Scoring (the stone removal phase)
 
-When two consecutive passes occur, the game enters the stone removal phase. 
+When both players pass, the game enters the stone removal phase. The OGS system automatically provides a **preliminary scoring** of the game. Check the status of groups, and if it is correct, both players should click "Accept" to end the game.
 
-The OGS system automatically provides a **preliminary scoring** of the game. 
-
-It is not perfect however.   The purpose of it is so that players don't have to laboriously click the status of every stone.
-
-To set the correct score, the players simultaneously make any needed corrections by clicking on stones or territory/area. 
-
-This changes the status of the items. For example, stones and territory that you have captured will be marked as yours, **or if the system has marked some of your stones as dead, when they are really in seki, you can reverse that marking.** 
+Sometimes the system marks the status of groups incorrectly. The players should toggle the status of stones/territory by clicking on them. For example, stones and territory that you have captured will be marked as yours, **or if the system has marked some of your stones as dead, when they are really in seki, you can reverse that marking.** 
 
 * Clicking on stones marks contiguous groups 
 * Shift-clicking on stones or spaces will mark items one at a time.
