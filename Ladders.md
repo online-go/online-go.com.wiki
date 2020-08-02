@@ -1,33 +1,33 @@
 Ladders Basics
 ==============
 
-Ladders are a great way to find competitive matchups on the site. They can be thought of as a “King of the Hill” ongoing tournament. Once you join a ladder you start at the very bottom and try to work your way to the top by challenging players above you. There are 3 sitewide ladders for each of the main board sizes: 19x19, 13x13, and 9x9. All ladders are without handicap stones (even games) and have the same correspondence time control settings: [[Fischer|Finding-(starting)-a-game#basic-time-controls-explained]] with 3 day start time, 1 day increment and a max of 3 days. 
+Ladders are a great way to find competitive matches on the site. They can be thought of as a “King of the Hill” ongoing tournament. Once you join a ladder you start at the very bottom and try to work your way to the top by challenging players above you. There are 3 site-wide ladders, one for each board size: 19x19, 13x13, and 9x9. All ladders are without handicap stones (even games) and have the same correspondence time control settings: [[Fischer|Finding-(starting)-a-game#basic-time-controls-explained]] with 3 day start time, 1 day increment and a max of 3 days. 
 
-To reach the Ladders select the link at the top of the screen highlighted in green here.
+To reach the Ladders page, select the link at the top of the screen highlighted in green here.
 
 ![Ladder link in top bar](https://files.readme.io/wrJPXRs9RiSzNjdJGH1f_Screen%20Shot%202014-11-15%20at%206.09.46%20PM.png)
 
-Once on the site Ladders page, we show a condensed view of the 3 ladders.
+Onc the Ladders page, there is a condensed view of the three ladders.
 
 ![Ladder view](https://files.readme.io/8YPAXreSSQCstvGd3aIg_Screen%20Shot%202014-11-15%20at%206.13.42%20PM.png)
 
-You can join any of the site ladders by “View”ing the detail page for the ladder as listed above.
+You can join any of the site ladders by clicking on the "Join" button underneath the ladder you want to join.
 
 
 Who can you challenge in a ladder?
 ==================================
 
-Once you have joined, the page will show you at the bottom of the ladder. Players above you will appear with a challenge button to the left. 
+Once you have joined a ladder, you will start at the bottom of the ladder. You can challenge someone by clicking on their username.
 
-You can challenge players above you up to (the highest counts):
-- 10 positions above your own
-- 40% of the players above your position (e.g. if you are 70th, you could challenge 42nd — 28 positions above)
-- 5 + your theoretical position ordered by rating (e.g. if you are the 7th best player in the ladder you could challenge 12th and below)
+You can challenge players higher than you on the ladder, subject to the following limits:
+* 10 positions higher than you
+* 40% of the players above your position (e.g. if you are 100th, you could challenge the player in 60th place on the ladder)
+* 5 positions lower than where you would be if the ladder was sorted by rating (e.g. if you are the 7th highest-rated player in the ladder, you could challenge for 12th place, even though you are at the bottom of the ladder.)
 
-You can only challenge people when they have below the “max incoming challenges” for their position. This value is as follows:
-- 1st to 5th: 5 challenges,
-- 6th to 10th: 4 challenges,
-- 11th and below: 3 challenges.
+Players have a limited number of incoming challenges at a time. You cannot challenge someone if they have already have been challenged by too many other players.
+* 1st to 5th place: 5 incoming challenges max
+* 6th to 10th place: 4 incoming challenges max
+* 11th place and below: 3 incoming challenges max
 
 You cannot challenge someone again within 7 days of finishing your last game against them.
 
