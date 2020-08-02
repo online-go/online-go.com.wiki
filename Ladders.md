@@ -43,12 +43,12 @@ Ladder challenges are automatically accepted by the person you are challenging. 
 Withdrawing from a Ladder
 =========================
 
-Withdrawing from a ladder will not automatically resign you from any games you are playing in the ladder. If a person you were playing withdraws from the ladder then the game becomes a normal game and will not count towards ladder position.
+Withdrawing from a ladder will not automatically resign you from any ladder games you are playing. If a person you were playing withdraws from the ladder, then your game becomes a normal game and will not count towards ladder position.
 
 
 Timing out in a Ladder
 ======================
 
-If you time out in a ladder game you will automatically be removed from the ladder but any games you are playing but have not timed out in will continue. If you wish to rejoin the ladder you must do so from the bottom.
+If you time out in a ladder game, you will be automatically removed from the ladder. Any other ladder games you are playing will continue as normal games. If you wish to rejoin the ladder, you must do so from the bottom.
 
-However, a reprieve is offered. If, after rejoining the ladder, you win a challenge you were playing previously then you will jump up to the new place.
+However, a reprieve is offered. If you rejoin the ladder and then win a challenge you were previously playing, then you will jump up to the new position.
