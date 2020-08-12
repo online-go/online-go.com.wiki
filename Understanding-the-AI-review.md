@@ -39,7 +39,7 @@ The whole bar is clickable and serves as a drop down menu. Should there be more 
 
 ![](https://adamruzicka.cz/OGS/best.jpg)
   
-**The best move**. The Blue circle indicates the AI thinks this is the best avilable move. The number inside indicates a percentage point change to the win chance (this will usually be zero for the best move, as it should retain the current player's best chance).
+**The best move**. The Blue circle indicates the AI thinks this is the best available move. The number inside indicates a percentage point change to the win chance (this will usually be zero for the best move, as it should retain the current player's best chance).
 
 
 ---
