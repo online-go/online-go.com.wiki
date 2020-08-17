@@ -27,6 +27,7 @@ When on the review screen you have several tools at your disposal (labelled 1-10
 A demo board is very similar to review, with the difference that there is no main branch of a played game already created, but you are placing the moves from the start. This is useful to record games you played on a real board or to relay and comment on tournaments and other games not played at OGS.
 
 To create a demo board click the upper left OGS logo and press "Demo Board"
+To delete a demo board, click on Game Information. At the bottom of the page there is a delete button.
 
 A window similar to "challenge" will pop up, where you can specify the settings and name the players and chose their rank. After you confirm the settings a new page will open with the very same review tools you already know.
 
