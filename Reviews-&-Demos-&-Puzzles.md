@@ -16,7 +16,7 @@ When on the review screen you have several tools at your disposal (labelled 1-10
 7. **Lettering** - Marks stones or intersections progressively from A-Z. Click on the mark again to undo it.
 8. **Numbering** - Marks stones or intersections progressively from 1-99. Click on the mark again to undo it.
 9. **Marking** - Selection of other marks to mark stones or intersections.
-10. **pass** - Simulate a pass.
+10. **Pass** - Simulate a pass.
 11. **Game tree** - All the branches are visible here. Click on any number to change the game to that state.
 12. **Move Comments** - Anything written here will be visible to anyone who visits that particular move. 
 13. **Variations and chat** - With these tools observers can chat and ask questions or share their own variations.
