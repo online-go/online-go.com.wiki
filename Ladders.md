@@ -7,7 +7,7 @@ To reach the Ladders page, select the link at the top of the screen highlighted 
 
 ![Ladder link in top bar](https://files.readme.io/wrJPXRs9RiSzNjdJGH1f_Screen%20Shot%202014-11-15%20at%206.09.46%20PM.png)
 
-Onc the Ladders page, there is a condensed view of the three ladders.
+On the Ladders page, there is a condensed view of the three ladders.
 
 ![Ladder view](https://files.readme.io/8YPAXreSSQCstvGd3aIg_Screen%20Shot%202014-11-15%20at%206.13.42%20PM.png)
 
