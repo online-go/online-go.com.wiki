@@ -22,6 +22,7 @@ When on the review screen you have several tools at your disposal (labelled 1-10
 13. **Variations and chat** - With these tools observers can chat and ask questions or share their own variations.
 
 **If you wish to pass control to another player so he/she can comment on moves and create branches for everyone just click on his/her name anywhere in chat and select "pass control"**
+If you want to go to a specific move in the game, you can do so by appending the move number to the game url, e.g. https://online-go.com/game/425048/92 21 will skip to move 92 in that game when you open it.
 
 # Create a Demo Board
 A demo board is very similar to review, with the difference that there is no main branch of a played game already created, but you are placing the moves from the start. This is useful to record games you played on a real board or to relay and comment on tournaments and other games not played at OGS.
@@ -49,17 +50,11 @@ You can click anywhere on the board to place a stone in an attempt to solve the 
 ## Puzzle tools
 Several tools are available to help you enjoy the puzzles.
 1. **Problems** - Here you can see the name of the current puzzles and by clicking navigate to other puzzles in the collection (if there are any)
-
 2. **Difficulty** - What level the puzzle is designed for according to the author's estimate.
-
 3. **Rating** - See the current rating and also rate the collection to help good collections be more visible for others.
-
-4. **Transformation** - Transform the puzzle by different axes, or switch stone color.
-
+4. **Transformation** - Transform the puzzle by different axes, or switch stone colour.
 5. **Crop** - Crop the puzzles automatically, so only the important part of the whole board is visible.
-
 6. _**Randomization** - Allow the puzzle to be randomized. Good if you are going through the same collection several times to keep it "fresh"._
-
 7. **Hint** - shows the next move leading to a solution.
 8. **Edit** - _Only visible if you are the author of current puzzle. _ Allows you to edit the puzzle should you discover some mistakes.
 
@@ -70,17 +65,11 @@ There are two parts to creating a puzzle. First the **Setup **- that is the init
 
 ### Setup
 1. Add the new puzzle to any of your collections or select "- Create collection" to start a new one.
-
 2. **Puzzle name** - Chose a simple but clear name to make the puzzle easily recognizable.
-
 3. **Properties** - Chose the appropriate category, board size, and difficulty of the puzzle.
-
 4. What color the placed stones will be.
-
 5. **Player color** - What color is to be expected when the puzzle starts (who's turn it is now).
-
 6. **Black/white move mode** - Determines whether the player can place a stone anywhere on the board, or is limited only to the pre-programmed variations.
-
 7. **White/black move mode** - Determines whether the opponent is played by the computer (pre-programmed moves) or whether the player himself is expected to place even the opponent's stones.
 
 ### Moves
