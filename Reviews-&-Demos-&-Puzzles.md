@@ -27,10 +27,8 @@ If you want to go to a specific move in the game, you can do so by appending the
 # Create a Demo Board
 A demo board is very similar to review, with the difference that there is no main branch of a played game already created, but you are placing the moves from the start. This is useful to record games you played on a real board or to relay and comment on tournaments and other games not played at OGS.
 
-To create a demo board click the upper left OGS logo and press "Demo Board"
+To create a demo board click the upper left OGS logo and press "Demo Board" A window similar to "challenge" will pop up, where you can specify the settings and name the players and chose their rank. After you confirm the settings a new page will open with the very same review tools you already know.
 To delete a demo board, click on Game Information. At the bottom of the page there is a delete button.
-
-A window similar to "challenge" will pop up, where you can specify the settings and name the players and chose their rank. After you confirm the settings a new page will open with the very same review tools you already know.
 
 # Puzzles
 _Puzzles are short "self-contained" problems where you solve a given situation usually without the regard for the rest of the board (like life & death of a particular group, tesuji, best endgame...)_
