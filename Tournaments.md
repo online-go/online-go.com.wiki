@@ -188,4 +188,8 @@ After you have saved your tournament, three new options appear under the tournam
 
 The [OGS Forums](https://forums.online-go.com/) is a great place to raise any questions you might still have or to just share your confusion with others.  Have fun creating and participating in OGS tournaments.  It is a great feature of the site.
 
+If you have created a tournament, don't forget to advertise it. It would be a pity after you put time and energy in creating a tournament and nobody showed up. You can announce your tournament on the OGS forum (category Announcements), or via social media, other go servers and private messages when you play others. Be careful not to spam!
+
+The OGS forum announcements is not restricted to OGS tournaments. It is also open for non OGS go tournaments.
+
 
