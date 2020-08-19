@@ -57,10 +57,10 @@ If you want to participate in a tournament, you have to join the tournament firs
 
 When one of your tournaments start, you get a notification. The games start automatically. You can find them on your overview or profile page. All games of the tournament are listed on the tournaments overview page as well.
 
-Automatic Sitewide Tournaments
-------------------------------
+Automatic Sitewide Tournaments (AST)
+------------------------------------
 
-OGS hosts 9 tournaments which are held on a regular schedule. 5 correspondence, 2 live and 2 blitz tournaments. You can find the schedule on the [tournaments page](https://online-go.com/tournaments)
+OGS hosts 9 tournaments which are held on a regular schedule. 5 correspondence, 2 live and 2 blitz tournaments. You can find the schedule on the [tournaments page](https://online-go.com/tournaments). If an AST does not reach the required number of participants, it wil not start and automatically after 5 minutes will will cease to exist. Within the 5 minutes period you still can still join the tournament (so that it does reach the required number of participants). This can be done via [tournaments page](https://online-go.com/tournaments), select Live and then the tournament you wish to join.
 
 OGS Title Tournaments
 ---------------------
