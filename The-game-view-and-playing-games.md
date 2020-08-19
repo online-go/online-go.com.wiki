@@ -242,6 +242,7 @@ Please try first to solve the problem yourself and talk with your opponent first
 If you wish to share a link to this game with another person, you can either copy and paste the URL from your browser to your friend, or you can click here to open up a dialog box that contains the link to copy and paste to your friend. 
 
 ### Download SGF
-SGF files (which many Go programs can use to load a game) can be downloaded from any game by clicking this button. Note that if you have created a game where analysis mode has been disabled, you cannot download an SGF of it until the game has concluded.
+SGF files (smart game files, which many Go programs can use to load a game) can be downloaded from any game by clicking this button. Note that if you have created a game where analysis mode has been disabled, you cannot download an SGF of it until the game has concluded.
 
 The SGF will contain all of the moves made throughout the game along with the chat log.
+For further information on SGF and software, consult https://senseis.xmp.net/?SGF
