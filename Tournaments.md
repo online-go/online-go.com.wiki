@@ -62,7 +62,7 @@ Automatic Sitewide Tournaments (AST)
 
 OGS hosts 9 tournaments which are held on a regular schedule. 5 correspondence, 2 live and 2 blitz tournaments. You can find the schedule on the [tournaments page](https://online-go.com/tournaments). You can join an AST by clicking the trophy in the top right corner of the screen.
 
-(/Users/attorante/Desktop/Schermafbeelding 2020-08-19 om 10.02.18.png)
+! (/Users/attorante/Desktop/Schermafbeelding 2020-08-19 om 10.02.18.png)
 
 If an AST does not reach the required number of participants, it wil not start and automatically after 5 minutes will will cease to exist. Within the 5 minutes period you still can still join the tournament (so that it does reach the required number of participants). This can be done via [tournaments page](https://online-go.com/tournaments), select Live and then the tournament you wish to join.
 
