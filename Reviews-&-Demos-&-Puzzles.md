@@ -24,7 +24,7 @@ When on the review screen you have several tools at your disposal (labelled 1-10
 **If you wish to pass control to another player so he/she can comment on moves and create branches for everyone just click on his/her name anywhere in chat and select "pass control"**
 If you want to go to a specific move in the game, you can do so by appending the move number to the game url, e.g. https://online-go.com/game/game number/move number will skip to the desired move in that game when you open it.
 
-# Create a Demo Board
+# Create/delete a Demo Board
 A demo board is very similar to review, with the difference that there is no main branch of a played game already created, but you are placing the moves from the start. This is useful to record games you played on a real board or to relay and comment on tournaments and other games not played at OGS.
 
 To create a demo board click the upper left OGS logo and press "Demo Board" A window similar to "challenge" will pop up, where you can specify the settings and name the players and chose their rank. After you confirm the settings a new page will open with the very same review tools you already know.
