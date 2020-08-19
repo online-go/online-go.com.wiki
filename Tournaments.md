@@ -184,7 +184,7 @@ Lastly, there is a check box to decide whether or not to allow provisional playe
 :exclamation: Remember to SAVE your tournament  
 After you have saved your tournament, three new options appear under the tournament name: 'Edit Tournament', 'Start Tournament Now' and 'Delete Tournament'.
 
-### A Final Note:
+### A Final Note
 
 The [OGS Forums](https://forums.online-go.com/) is a great place to raise any questions you might still have or to just share your confusion with others.  Have fun creating and participating in OGS tournaments.  It is a great feature of the site.
 
