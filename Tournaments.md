@@ -43,7 +43,7 @@ Tournament overview page
 
 On the top left of the tournament overview page is the **name of the tournament**, the **Start time** and the time settings (**clock**) for the games (this time more verbose). 
 
-Directly below that you can find a description of the tournament. Some tournaments use special rules. They are usually written down there, too.
+Directly below that you can find a description of the tournament. Some tournaments use special rules. They are usually written down there too.
 
 On the right side you can find an overview of the tournament settings. 
 
