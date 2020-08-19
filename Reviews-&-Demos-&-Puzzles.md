@@ -60,7 +60,7 @@ Several tools are available to help you enjoy the puzzles.
 ## Creating Puzzles
 After clicking "New puzzle" on the puzzles page, you are taken to puzzle creation. 
 
-There are two parts to creating a puzzle. First the **Setup **- that is the initial position where the puzzle starts and then **Moves** - where you program possible moves and their responses. You can switch between these two modes by clicking the two buttons.
+There are two parts to creating a puzzle. First the **Setup**- that is the initial position where the puzzle starts and then **Moves** - where you program possible moves and their responses. You can switch between these two modes by clicking the two buttons.
 
 ### Setup
 1. Add the new puzzle to any of your collections or select "- Create collection" to start a new one.
