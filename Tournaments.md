@@ -56,6 +56,7 @@ After a tournament has started you can follow its progress here.
 If you want to participate in a tournament, you have to join the tournament first. If it is an *live* or *blitz* tournament you have to be on the [tournament overview page](#tournament-overview-page) when the tournament starts. If you are not on the overview page when the tournament starts, you get removed from the tournament. You don't have to be on the overview page if it is a *correspondence* tournament.
 
 When one of your tournaments start, you get a notification. The games start automatically. You can find them on your overview or profile page. All games of the tournament are listed on the tournaments overview page as well.
+:exclamation: Nb. If you lose a tournament game by "timeout" you will be disqualified and not included in future rounds of the tournament.
 
 Automatic Sitewide Tournaments (AST)
 ------------------------------------
