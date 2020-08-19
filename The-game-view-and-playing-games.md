@@ -8,6 +8,7 @@ The game view gives you access to anything needed to actually play a game.
 - The **action bar** allows you to [review past moves](#reviewing-past-moves)
 - The [game chat](#chat) where you can talk to your opponents and spectators
 - On the far right is an [additional action bar](#additional-game-actions)
+- Extra feature: apart from the traditional wooden goban, you can also chose a custom go board when you click the top right avatar and chose Custom. All kind of boards available via the Board Background Library: https://forums.online-go.com/t/board-backgrounds-library/29388
 
 Playing games
 =============
