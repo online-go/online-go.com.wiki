@@ -66,7 +66,6 @@ OGS hosts 9 tournaments which are held on a regular schedule. 5 correspondence, 
 You can join an AST by clicking the trophy in the top right corner of the screen. If an AST does not reach the required number of participants, it will not start and after 5 minutes will will automatically cease to exist. Within the 5 minutes period you still can join the tournament (so that it does reach the required number of participants). This can be done via [tournaments page](https://online-go.com/tournaments), select Live and then the tournament you wish to join.
 
 You can also watch the games of other players in the AST by clicking the "little goban" (cross with a black and a white stone) left of the profile pic/name player of the game you wish to watch.
-
 OGS Title Tournaments
 ---------------------
 
