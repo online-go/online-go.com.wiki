@@ -221,6 +221,8 @@ Opens the *move tree*
 Opens the *conditional move tree*
 
 ### [Pause game](#pausing-and-resuming-a-game)
+Every player has four opportunities to pause a game. Discussing a pause (reason, length) with your opponent is advisable, for the other player does not have to accept a pause and can unpause the game.
+During a pause you can proceed playing.
 
 ### Review this game 
 If you create a review, a copy of this game will be created and linked to this game. A review allows you to store comments and variations along the game tree. 
