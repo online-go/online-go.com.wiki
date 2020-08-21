@@ -28,7 +28,7 @@ Both live and correspondence can be independently set to 'single click', 'double
 Passing
 -------
 
-There comes a moment in a game when black and/or white run out of playing useful moves. The only option left is either to play a stone in the opponents territory or to play a stone in their own territory. In both cases it costs the player one point. In this situation the player will decide to pass instead of placing a stone. When both players pass, this signals the end of the game and the players enter the [stone removal phase](#stone-removal-phase).
+There comes a moment in a game when black and/or white run out of useful moves. The only option left is either to play a stone in the opponents territory or to play a stone in their own territory. In both cases it costs the player one point. In this situation the player will decide to pass instead of placing a stone. When both players pass, this signals the end of the game and the players enter the [stone removal phase](#stone-removal-phase).
 
 To pass, click the **Pass** button, as seen on the above.
 
