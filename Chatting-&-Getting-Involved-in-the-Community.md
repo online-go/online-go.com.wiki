@@ -24,6 +24,7 @@ The ability to chat on OGS is a privilege.   If you abuse it, typically by abusi
 Chat is probably the fastest way to interact with many new players at once. Using the navbar you can navigate to Chat. 
 
 ![Navbar position](http://adamruzicka.cz/OGS/chat.jpg)
+
 The chat page is divided into three columns. In the first column You can see all the available rooms to chat in. There is a room for every language, but the English channel is usually the most active. 
 There is also a separate room for any group you are subscribed to, and a "help" channel for asking for help.
 
