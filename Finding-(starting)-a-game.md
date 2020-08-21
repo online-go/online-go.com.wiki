@@ -58,6 +58,7 @@ A familiar challenge box will pop up. Set up your preferences just like before a
 :grey_exclamation: Bots are not run by OGS but by our players. You can find the administrator of a bot and details about it in the bot's profile.
 
 To challenge a robot rather than a human, click Computer on the Play page. A challenge window similar to custom games will appear. Select the preferred robot (their approximate ranks are displayed) and your preferences.
+Undoing a move via an undo button usually is not possible (because there is no such button in games against bots), but sometimes there are exceptions, where you can type 'undo' in the game chat and the move will be undone.
 
 ![Bot](http://adamruzicka.cz/OGS/Challengeabot.jpg)
 
