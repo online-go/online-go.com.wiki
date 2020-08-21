@@ -212,7 +212,21 @@ Here you can change the position of the coordinate labels on the goban. By click
 Here you can disable or enable the display of automatic AI reviews of your finished games.
 
 ### Game info
-This opens a window with details of the game settings
+This opens a window with details of the **game settings**:
+- Game: description of game context
+- Creator: who created the game
+- Black: black player (rank)
+- White: white player (rank)
+- Time: start time of game
+- Rules: Japanese, Chinese, etc.
+- Ranked: yes/no
+- Annulled: yes/no
+- Board Size: 19 x 19, etc.
+- Handicap: auto or none
+- Result: result of the game
+- Komi: komi
+- Analysis: analysis and conditional moves (not) enabled
+- Time Control: Fischer, etc.
 
 ### [Analyze game](#explore-variations)
 Opens the *move tree*
