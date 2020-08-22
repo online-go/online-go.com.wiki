@@ -1,6 +1,7 @@
 ## Intro ## 
 
-Forums on OGS are a world apart. They serve as the backbone of the OGS community. When you first enter the OGS forum you see an overwhelming variety of categories, topics and more, much more. 
+Forums on OGS are a world apart. They serve as the backbone of the OGS community. When you first enter the OGS forum you see an overwhelming variety of categories, topics and more, much more. In the following paragraph there is info on how the forum works. 
+On the forum you can meet other players, share ideas, say hi and discuss all sorts of subjects. Of course go is the main subject to talk about. However the forum is not limited to go alone; there are also topics which have absolutely nothing to do with go or are only vaguely related to go.
 
 ## Top left ## 
 
@@ -16,15 +17,17 @@ If there is a new topic this category will show. New (6) means that there are si
 When there is nothing new this category is absent. So there is no New (0).
 
 ### Unread (x) ###
-If there is an unread item in an already existing topic (a reply) this category will show. Unread (6) means that there are six topic where one or more new replies have been entered.
-When there is nothing new this category is absent. So there is no Unread (0).
+If there is an unread item in an already existing topic (a reply) this category will show. Unread (6) means that there are six topic where one or more new replies have been entered. When there is nothing new this category is absent. So there is no Unread (0).
 
 ### Categories ###
+OGS forum has a lot of categories and subcategories.
+
 
 
 ## Top right ## 
 
 ### Search ### 
+Here you can type what you are looking for and automatically topics that deal with your search will appear.
 
 ### Three lying bars ### 
 The three lying bars include:
@@ -45,8 +48,9 @@ The three lying bars include:
 ### Create new topic 
 - type title or paste link
 - category
-- write post
-- create topic / cancel
+- write post:
+- create topic / cancel: if you hit create topic, your topic will become public. If you don't want this, you can cancel your topic permanently or save it as a draft. 
+
 
 ## Topic table ## 
 
@@ -62,12 +66,12 @@ From left to right you see:
 
 - title
 - category
-- (initial) post
-- like
+- (initial) post: if you create a new topic, your post will be the first of the thread. Other users can reply to it or give it a like (heart will turn red) 
+- like: if you agree with a post, but don't want to reply, you can like the post. 
 - link
 - ... (flag, bookmark)
-- reply 2x
-- suggested topics
+- reply: you can respond to a post in two ways; namely direct to the poster or in general (at the bottom of the topic). Both replies are visible for everyone. If you don't want this, send the poster a personal message.
+- suggested topics: shows topics which are more or less related with the topic and/or the category in which the topic is placed.
 
 ## Badges ## 
 - system
