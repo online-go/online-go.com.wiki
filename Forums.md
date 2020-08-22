@@ -1,4 +1,4 @@
-# Intro # 
+## Intro ## 
 
 Forums on OGS are a world apart. They serve as the backbone of the OGS community. When you first enter the OGS forum you see an overwhelming variety of categories, topics and more, much more. 
 
