@@ -42,8 +42,11 @@ The three lying bars include:
 
 ### Profile pic ### 
 
-### Create new topic
-
+### Create new topic 
+- type title or paste link
+- category
+- write post
+- create topic / cancel
 
 ## Topic table ## 
 
@@ -67,10 +70,10 @@ From left to right you see:
 - suggested topics
 
 ## Badges ## 
+- system
+- link
 
-
-
-## Finaly ## 
+## Miscellaneous ## 
 
 - last visit line
 - 
