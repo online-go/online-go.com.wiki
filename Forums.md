@@ -1,3 +1,5 @@
+# DISCLAIMER: STILL UNDER CONSTRUCTION #
+
 ## Intro ## 
 
 Forums on OGS are a world apart. They serve as the backbone of the OGS community. When you first enter the OGS forum you see an overwhelming variety of categories, topics and more, much more. In the following paragraph there is info on how the forum works. 
@@ -69,7 +71,10 @@ From left to right you see:
 - (initial) post: if you create a new topic, your post will be the first of the thread. Other users can reply to it or give it a like (heart will turn red) 
 - like: if you agree with a post, but don't want to reply, you can like the post. 
 - link
-- ... (flag, bookmark)
+- ... (flag, bookmark): via ... you can either bookmark or flag a post. 
+Bookmark ....
+You can flag a post when it is is inappropriate. Flagging a post helps to keep the OGS community civil.
+There are several options to choose from: direct message to poster, notify the OGS staff if the post is off topic, inappropriate spam or something else.
 - reply: you can respond to a post in two ways; namely direct to the poster or in general (at the bottom of the topic). Both replies are visible for everyone. If you don't want this, send the poster a personal message.
 - suggested topics: shows topics which are more or less related with the topic and/or the category in which the topic is placed.
 
@@ -80,4 +85,16 @@ From left to right you see:
 ## Miscellaneous ## 
 
 - last visit line
-- 
+
+- on https://forums.online-go.com/guidelines you will find community guidelines on forum etiquette. Summarised it all boils down to:
+1. a civilized place for public discussion
+2. improve the discussion
+3. be agreeable, even when you disagree
+4. your participation counts
+5. if you see a problem, flag it
+6. always be civil
+7. keep it tidy
+8. post only your own stuff
+As a poster you also have a responsibility for what you post. 
+Check the Terms of Service: https://forums.online-go.com/tos
+ 
