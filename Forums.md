@@ -24,9 +24,13 @@ When there is nothing new this category is absent. So there is no New (0).
 If there is an unread item in an already existing topic (a reply) this category will show. Unread (6) means that there are six topic where one or more new replies have been made. 
 
 ### Categories ###
-OGS forum has a lot of categories and subcategories.
-
-
+OGS forum has a lot of categories and subcategories. To name just a few of the categories:
+- General Go Discussion: general Go discussion that doesn't fit into other categories
+- Support: OGS site and forum support
+- Strategy and tactics: discuss topic related to strategy and tactics
+- Ladders: discuss all things related to ladders here.
+- Feedback: suggestions for how to improve OGS. 
+There are many more categories. It will take some time to find your way in the system of categories. 
 
 ## Top right ## 
 
@@ -47,7 +51,7 @@ https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/
 - about: list with admins (OGS developers) and moderators.
 See https://forums.online-go.com/about
 - FAQ: https://forums.online-go.com/faq deals with forum etiquette.
-- keyboard shortcuts: https://forums.online-go.com/badges
+- keyboard shortcuts:
 
 ### Profile pic ### 
 - notifications: responses, likes, mentions or edits
@@ -78,11 +82,7 @@ From left to right you see:
 - (initial) post: if you create a new topic, your post will be the first of the thread. Other users can reply to it or give it a like (heart will turn red).
 - like: if you agree with a post, but don't want to reply, you can like the post. 
 - link
-- ... (flag, bookmark): via ... you can either bookmark or flag a post. 
-1. Bookmark ....
-
-2. You can flag a post when it is is inappropriate. Flagging a post helps to keep the OGS community civil.
-There are several options to choose from: direct message to posteror notify the OGS staff if the post is off topic, inappropriate, spam or something else.
+- ... (flag, bookmark): via ... you can either bookmark or flag a post. Bookmark: .... Flagging a post: You can flag a post when it is is inappropriate. Flagging a post helps to keep the OGS community civil. There are several options to choose from: direct message to posteror notify the OGS staff if the post is off topic, inappropriate, spam or something else.
 - reply: you can respond to a post in two ways; namely direct to the poster (reply in the post) or in general (at the bottom of the topic). Both replies are visible for everyone. If you don't want this, send the poster a personal message.
 - suggested topics: shows topics which are more or less related with the topic and/or the category in which the topic is placed.
 
@@ -93,10 +93,8 @@ There are several options to choose from: direct message to posteror notify the 
 4. muted: no notification at all
 
 ## Badges ## 
-- system: OGS uses the Discourse badge system. 
-- list of badges: 
-- link: https://forums.online-go.com/badges
-https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/
+- system: OGS uses the Discourse badge system and trust levels. For more info on badges: .... and trust levels: https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/
+- list of badges: link:
 
 ## Miscellaneous ## 
 - last visit line: in the topic table there is placed the last visit line. It shows the topics where activity has taken place since you last visited the OGS forum.
