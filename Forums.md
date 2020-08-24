@@ -29,7 +29,8 @@ OGS forum has a lot of categories and subcategories. To name just a few of the c
 - Support: OGS site and forum support
 - Strategy and tactics: discuss topic related to strategy and tactics
 - Ladders: discuss all things related to ladders here.
-- Feedback: suggestions for how to improve OGS. 
+- Feedback: suggestions for how to improve OGS.
+
 There are many more categories. It will take some time to find your way in the system of categories. 
 
 ## Top right ## 
@@ -48,10 +49,10 @@ https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/
 - users: listing OGS forum user's statistics (hearts given/received, topics, replies, viewed read and visited) per **last** day, week, month, quarter, year and all time.
 - groups: shows moderators group (activity: post, topics, mentions per member)
 - categories: colour coded list of categories
-- about: list with admins (OGS developers) and moderators.
+- about: listing admins (developers) and moderators; that is the people who run and rule (benevolently) the OGS site and forum.
 See https://forums.online-go.com/about
 - FAQ: https://forums.online-go.com/faq deals with forum etiquette.
-- keyboard shortcuts:
+- keyboard shortcuts: only interesting for hardcore forum junkies :-)
 
 ### Profile pic ### 
 - notifications: responses, likes, mentions or edits
@@ -62,7 +63,7 @@ See https://forums.online-go.com/about
 - type title or paste link: this is the subject of your topic. Keep it short and clear.
 - category: chose the category your topic fits in best
 - write post: initially the field says 'Type here. Use Markdown, BBCode or HTML code to format. Drag or paste images.' This text disappears when you start to type.  
-- create/ cancel topic: if you hit create topic, your topic will become public. If you don't want this, you can cancel your topic permanently or save it as a draft (and post it later). 
+- create/ cancel topic: if you hit create topic, your topic will become public. If you don't want this, you can cancel (by abandoning) your topic permanently or save it as a draft (and post it later). 
 
 
 ## Topic table ## 
@@ -86,6 +87,7 @@ From left to right you see:
 - reply: you can respond to a post in two ways; namely direct to the poster (reply in the post) or in general (at the bottom of the topic). Both replies are visible for everyone. If you don't want this, send the poster a personal message.
 - suggested topics: shows topics which are more or less related with the topic and/or the category in which the topic is placed.
 
+And just before the suggested topics you will find:
 - bell alert: how do you want to follow this topic?
 1. watching: notification of every new reply in a topic, count of new replies are shown
 2. tracking: count of new replies are shown, notification if your @name is mentioned or replies
@@ -94,20 +96,11 @@ From left to right you see:
 
 ## Badges ## 
 - system: OGS uses the Discourse badge system and trust levels. For more info on badges: .... and trust levels: https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/
-- list of badges: link:
+- list of badges: link 
 
 ## Miscellaneous ## 
 - last visit line: in the topic table there is placed the last visit line. It shows the topics where activity has taken place since you last visited the OGS forum.
-- community guideline: on https://forums.online-go.com/guidelines you will find community guidelines on forum etiquette. Summarised it all boils down to:
-1. a civilized place for public discussion
-2. improve the discussion
-3. be agreeable, even when you disagree
-4. your participation counts
-5. if you see a problem, flag it
-6. always be civil
-7. keep it tidy
-8. post only your own stuff
-
+- community guideline: on https://forums.online-go.com/guidelines you will find community guidelines on forum etiquette. Summarised it all boils down to: the OGS forum is a place where you input is appreciated. We love the way you improve in your own words a discussion in a civilised and respectful way. So even when you disagree, do it in your most charming way. If you encounter problems on the forum, don't be shy and flag it. Keep the forum tidy.
 - responsibility: as a poster you also have a responsibility for what you post. 
 Check the **Terms of Service**: https://forums.online-go.com/tos
 
