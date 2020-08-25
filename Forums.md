@@ -2,8 +2,9 @@
 
 ## Intro ## 
 
-Forums on OGS are a world apart. They serve as the backbone of the OGS community. When you first enter the OGS forum you see an overwhelming variety of categories, topics and more, much more. In the following paragraph there is info on how the forum works. 
-On the forum you can meet other players, share ideas, say hi and discuss all sorts of subjects. Of course go is the main subject to talk about. However the forum is not limited to go alone; there are also topics which have absolutely nothing to do with go or are only vaguely related to go.
+Forums on OGS are a world apart. They serve as the backbone and heart of the OGS community. When you first visit the OGS forum you see an overwhelming variety of categories, topics and more, much more. In the following paragraphs we introduce you into how the forum functions.
+
+On the forum you can meet other players, share ideas, say hi and discuss all sorts of subjects. Of course go is the main subject to talk about. However the forum is not limited to go alone; there are also categories with topics that have absolutely nothing to do with go or are only vaguely related to go.
 
 _(insert screenshot start page OGS forum)_
 
@@ -28,8 +29,8 @@ OGS forum has a lot of categories and subcategories. To name just a few of the c
 - General Go Discussion: general Go discussion that doesn't fit into other categories
 - Support: OGS site and forum support
 - Strategy and tactics: discuss topic related to strategy and tactics
-- Ladders: discuss all things related to ladders here.
-- Feedback: suggestions for how to improve OGS.
+- Ladders: discuss all things related to ladders here
+- Feedback: suggestions for how to improve OGS
 
 There are many more categories. It will take some time to find your way in the system of categories. 
 
@@ -40,30 +41,30 @@ Here you can type what you are looking for and automatically topics that deal wi
 
 ### Three lying bars ### 
 The three lying bars include:
-- latest: a chronological list of topic where recently activity took place.
+- latest: a chronological list of topics where recently activity took place.
 - new: new topic appear here
 - unread: new post at already existing topics
-- top:????
-- badges: https://meta.discourse.org/t/what-are-badges/32540
-https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/
-- users: listing OGS forum user's statistics (hearts given/received, topics, replies, viewed read and visited) per **last** day, week, month, quarter, year and all time.
+- top: shows the most popular topics of the period before today; so if you select week, it will show the topics of the 7 days up until today
+- badges: see special paragraph on badges
+- users: listing OGS forum user's statistics (hearts given/received, topics, replies, viewed read and visited) per **last** day, week, month, quarter, year and all time
 - groups: shows moderators group (activity: post, topics, mentions per member)
 - categories: colour coded list of categories
 - about: listing admins (developers) and moderators; that is the people who run and rule (benevolently) the OGS site and forum.
 See https://forums.online-go.com/about
 - FAQ: https://forums.online-go.com/faq deals with forum etiquette.
-- keyboard shortcuts: only interesting for hardcore forum junkies :-)
+- keyboard shortcuts: for hardcore forum junkies there is a list with keyboard shortcuts
+_(insert screenshot keyboard shortcuts)_
 
 ### Profile pic ### 
 - notifications: responses, likes, mentions or edits
 - bookmarks: saving important topics
-- mails: inbox, sent archive
+- mails: inbox, sent, archive
 
 ### Create **new topic** 
 - type title or paste link: this is the subject of your topic. Keep it short and clear.
 - category: chose the category your topic fits in best
 - write post: initially the field says 'Type here. Use Markdown, BBCode or HTML code to format. Drag or paste images.' This text disappears when you start to type.  
-- create/ cancel topic: if you hit create topic, your topic will become public. If you don't want this, you can cancel (by abandoning) your topic permanently or save it as a draft (and post it later). 
+- create/ cancel topic: if you hit create topic, your topic will become public. If you don't want this, you can cancel it (by abandoning) permanently or save it as a draft and (maybe) post it later. 
 
 
 ## Topic table ## 
@@ -88,20 +89,30 @@ From left to right you see:
 - suggested topics: shows topics which are more or less related with the topic and/or the category in which the topic is placed.
 
 And just before the suggested topics you will find:
-- bell alert: how do you want to follow this topic?
-1. watching: notification of every new reply in a topic, count of new replies are shown
-2. tracking: count of new replies are shown, notification if your @name is mentioned or replies
-3. normal: notification if your @name is mentioned or replies
-4. muted: no notification at all
+- bell alert: how do you want to follow this topic? There are four options: **watching** (notification of every new reply in a topic, count of new replies are shown), **tracking** (count of new replies are shown, notification if your @name is mentioned or replies),**normal** (notification if your @name is mentioned or replies to you) and **muted** (no notification at all).
 
 ## Badges ## 
-- system: OGS uses the Discourse badge system and trust levels. For more info on badges: .... and trust levels: https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/
-- list of badges: link 
+- system: OGS uses the Discourse badge system and trust levels. 
+- badges: have as a goal to reinforce positive users behaviour and facilitates and stimulate users to learn by doing. There are two ways to receive a badge: an administrative user manually grants you one or they are automatically granted by the system. Badges can have some optional properties: you may use them as a title, they can be granted multiple times, you may show badge on the public badges page and post granting badge on badge page.
+- trust levels: are a method of protecting** new forum users** so that they cannot accidentally hurt themselves, or other users while they are learning what to do and at the same time granting **experienced users** more rights over time, so that they can help everyone maintain and moderate the community they generously contribute so much of their time to.
+There are five trust levels:
+0. new: visitors who just created an account, and are still learning the community norms and the way the community works. Very limited functionality. They are **not allowed** to send personal messages, flag posts, post an attachments, post more than 3 topics, post more than 10 replies, etc.
+1. basic:
+2. member:
+3. regular:
+4. leader:
+
+- list of badges:
+
+_(insert screenshot list of badges)_
+
+- for more info on badges: https://meta.discourse.org/t/what-are-badges/32540 and trust levels: https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/
 
 ## Miscellaneous ## 
 - last visit line: in the topic table there is placed the last visit line. It shows the topics where activity has taken place since you last visited the OGS forum.
+_(insert screenshot of last visit line)_
 - community guideline: on https://forums.online-go.com/guidelines you will find community guidelines on forum etiquette. Summarised it all boils down to: the OGS forum is a place where you input is appreciated. We love the way you improve in your own words a discussion in a civilised and respectful way. So even when you disagree, do it in your most charming way. If you encounter problems on the forum, don't be shy and flag it. Keep the forum tidy.
-- responsibility: as a poster you also have a responsibility for what you post. 
+- responsibility: do realise that as a poster you also have a responsibility for what you post. If you don't you might be warned or even banned by the OGS moderators.
 Check the **Terms of Service**: https://forums.online-go.com/tos
 
  
