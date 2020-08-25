@@ -88,7 +88,7 @@ From left to right you see:
 - **(initial) post**: if you create a new topic, your post will be the first of the thread. Other users can reply to it or give it a like (heart will turn red).
 - **like**: if you agree with a post, but don't want to reply, you can like the post. 
 - **link**: 
-- **...**(flag, bookmark): via ... you can either bookmark or flag a post. ** Bookmark** : adding/saving a favourite as to facilitate quick access to tthat specific topic. **Flagging** a post: you can flag a post when it is is inappropriate. Flagging a post helps to keep the OGS community civil. There are several options to choose from: direct message to poster or notify the OGS staff if the post is off topic, inappropriate, spam or something else.
+- **...**(flag, bookmark): via ... you can either bookmark or flag a post. **Bookmark**: adding/saving a favourite as to facilitate quick access to tthat specific topic. **Flagging** a post: you can flag a post when it is is inappropriate. Flagging a post helps to keep the OGS community civil. There are several options to choose from: direct message to poster or notify the OGS staff if the post is off topic, inappropriate, spam or something else.
 - **reply**: you can respond to a post in two ways; namely direct to the poster (reply in the post) or in general (at the bottom of the topic). Both replies are visible for everyone. If you don't want this, send the poster a personal message.
 - **suggested topics**: shows topics which are more or less related with the topic and/or the category in which the topic is placed.
 
@@ -101,21 +101,8 @@ _(insert icon bell alert)_
 - **system**: OGS uses the Discourse badge system and trust levels. 
 - **badges**: have as a goal to reinforce positive user behaviour and facilitates and stimulates users to learn by doing. There are two ways to receive a badge: an administrative user manually grants you one or they are automatically granted by the system. Badges can have some optional properties: you may use them as a title, they can be granted multiple times, you may show badge on the public badges page and post granting badge on badge page.
 - **trust levels**: are a method of protecting **new forum users** so that they cannot accidentally hurt themselves, or other users while they are learning what to do and at the same time granting **experienced users** more rights over time, so that they can help everyone maintain and moderate the community they generously contribute so much of their time to.
-
-There are five trust levels:
-
-**0. new**: visitors who just created an account, and are still learning the community norms and the way the community works. Very limited functionality. They are **not allowed** to send personal messages, flag posts, post an attachments, post more than 3 topics, post more than 10 replies, etc.
-
-**1. basic**: when new user spend some time reading on the OGS forum and entering some topics, they will be granted trust level 1 (Basic).
-At this level the new users **are allowed** to send personal messages, upload images and attachments, flag posts, etc. 
-
-**2. member**: users who keep coming back to the forum over a certain period and have actively participated long and consistently enough to be trusted with full citizenship. Becoming a member when you have visited the forum several times, casted and received at least 1 like, replied to some topics, entering several topics, spend some time reading a number of posts for, etc.
-Users at trust level 2 can give more likes, ignore other users and edit their own posts for a longer period after posting, etc.
-
-**3. regular**: active readers and reliable contributors over a period of months, even years. They’re always around, can be trusted to help tidy up and organise the OGS community. Level 3 users have in the last 100 days at least visited half of the days, replied to several different  topics, viewed a lot of newly created topics, received and given a number of likes, etc.
-At trust level 3 you can recategorise/rename topics, receive more likes, etc.
-
-**4. leader**:have been around forever and seen everything. A positive example for the community through their actions and their posts. For advice you go to the leader. Reaching level 4 by only by manual promotion by staff.
+There are five trust levels: **0. new**: visitors who just created an account, and are still learning the community norms and the way the community works. Very limited functionality. They are **not allowed** to send personal messages, flag posts, post an attachments, post more than 3 topics, post more than 10 replies, etc. **1. basic**: when new user spend some time reading on the OGS forum and entering some topics, they will be granted trust level 1 (Basic). At this level the new users **are allowed** to send personal messages, upload images and attachments, flag posts, etc.  **2. member**: users who keep coming back to the forum over a certain period and have actively participated long and consistently enough to be trusted with full citizenship. Becoming a member when you have visited the forum several times, casted and received at least 1 like, replied to some topics, entering several topics, spend some time reading a number of posts for, etc.
+Users at trust level 2 can give more likes, ignore other users and edit their own posts for a longer period after posting, etc. **3. regular**: active readers and reliable contributors over a period of months, even years. They’re always around, can be trusted to help tidy up and organise the OGS community. Level 3 users have in the last 100 days at least visited half of the days, replied to several different  topics, viewed a lot of newly created topics, received and given a number of likes, etc. At trust level 3 you can recategorise/rename topics, receive more likes, etc. **4. leader**:have been around forever and seen everything. A positive example for the community through their actions and their posts. For advice you go to the leader. Reaching level 4 by only by manual promotion by staff.
 Users at trust level 4 can edit all posts, (un)pin, close, archive, split and merge a topic, etc.
 - for more detailed info on _badges and trust levels_: https://meta.discourse.org/t/what-are-badges/32540 and trust levels: https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/
 - list of badges: the list of badges is divided into four subcategories: getting started, community, posting and trust level.
