@@ -41,7 +41,7 @@ Here you can type what you are looking for and automatically topics that deal wi
 
 _(insert icon magnifying glass)_
 
-### Three lying bars ### 
+### Three lying bars ### (insert icon magnifying glass)
 The three lying bars include:
 - latest: a chronological list of topics where recently activity took place.
 - new: new topic appear here
