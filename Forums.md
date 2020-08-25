@@ -88,7 +88,7 @@ From left to right you see:
 - **(initial) post**: if you create a new topic, your post will be the first of the thread. Other users can reply to it or give it a like (heart will turn red).
 - **like**: if you agree with a post, but don't want to reply, you can like the post. 
 - **link**: 
-- **...**(flag, bookmark): via ... you can either bookmark or flag a post. ** Bookmark**: adding/saving a favourite as to facilitate quick access to tthat specific topic. **Flagging** a post: you can flag a post when it is is inappropriate. Flagging a post helps to keep the OGS community civil. There are several options to choose from: direct message to poster or notify the OGS staff if the post is off topic, inappropriate, spam or something else.
+- **...**(flag, bookmark): via ... you can either bookmark or flag a post. ** Bookmark** : adding/saving a favourite as to facilitate quick access to tthat specific topic. **Flagging** a post: you can flag a post when it is is inappropriate. Flagging a post helps to keep the OGS community civil. There are several options to choose from: direct message to poster or notify the OGS staff if the post is off topic, inappropriate, spam or something else.
 - **reply**: you can respond to a post in two ways; namely direct to the poster (reply in the post) or in general (at the bottom of the topic). Both replies are visible for everyone. If you don't want this, send the poster a personal message.
 - **suggested topics**: shows topics which are more or less related with the topic and/or the category in which the topic is placed.
 
