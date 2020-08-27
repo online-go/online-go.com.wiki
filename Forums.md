@@ -25,11 +25,11 @@ If there is an unread item in an already existing topic (a reply) this category 
 
 ### Categories ###
 OGS forum has a lot of categories and subcategories. To name just a few of the categories:
-- **General Go Discussion**: general Go discussion that doesn't fit into other categories
-- **Support**: OGS site and forum support
-- **Strategy and tactics**: discuss topic related to strategy and tactics
-- **Ladders**: discuss all things related to ladders here
-- **Feedback**: suggestions for how to improve OGS
+- **general go discussion**: general go discussion that doesn't fit into other categories
+- **support**: OGS site and forum support
+- **strategy and tactics**: discuss topic related to strategy and tactics
+- **ladders**: discuss all things related to ladders here
+- **feedback**: suggestions on how to improve OGS
 
 There are many more categories. It will take some time to find your way in the system of categories. 
 
@@ -102,13 +102,11 @@ _(insert icon bell alert)_
 
 ### Badges & trust levels ###
 - **system**: OGS uses the Discourse badge system and trust levels. 
-- **badges**: have as a goal to reinforce positive user behaviour and facilitates and stimulates users to learn by doing. There are two ways to receive a badge: an administrative user manually grants you one or they are automatically granted by the system. Badges can have some optional properties: you may use them as a title, they can be granted multiple times, you may show badge on the public badges page and post granting badge on badge page.
+- **badges**: have as a goal to reinforce positive user behaviour and facilitates and stimulates users to learn by doing. There are two ways to receive a badge: an administrative user manually grants you one or they are automatically granted by the system.
 - **trust levels**: are a method of protecting **new forum users** so that they cannot accidentally hurt themselves or other users, while they are learning what to do and at the same time granting **experienced users** more rights over time, so that they can help everyone maintain and moderate the community they generously contribute so much of their time to.
-There are five trust levels: **0. new**: visitors who just created an account, and are still learning the community norms and the way the community works. Very limited functionality. They are **not allowed** to send personal messages, flag posts, post an attachments, post more than 3 topics, post more than 10 replies, etc. **1. basic**: when new user spend some time reading on the OGS forum and entering some topics, they will be granted trust level 1 (Basic). At this level the new users **are allowed** to send personal messages, upload images and attachments, flag posts, etc.  **2. member**: users who keep coming back to the forum over a certain period and have actively participated long and consistently enough to be trusted with full citizenship. Becoming a member when you have visited the forum several times, casted and received at least 1 like, replied to some topics, entering several topics, spend some time reading a number of posts for, etc.
-Users at trust level 2 can give more likes, ignore other users and edit their own posts for a longer period after posting, etc. **3. regular**: active readers and reliable contributors over a period of months, even years. They’re always around, can be trusted to help tidy up and organise the OGS community. Level 3 users have in the last 100 days at least visited half of the days, replied to several different  topics, viewed a lot of newly created topics, received and given a number of likes, etc. At trust level 3 you can recategorise/rename topics, receive more likes, etc. **4. leader**:have been around forever and seen everything. A positive example for the community through their actions and their posts. For advice you go to the leader. Reaching level 4 by only by manual promotion by staff.
-Users at trust level 4 can edit all posts, (un)pin, close, archive, split and merge a topic, etc.
+There are five trust levels: **new, basic, regular & leader**
 - for more detailed info on _badges and trust levels_: https://meta.discourse.org/t/what-are-badges/32540 and trust levels: https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/
-- list of badges: the list of badges is divided into four subcategories: getting started, community, posting and trust level. When a badge has a green circle with a letter v in it, this badge has been granted. The badge colour signifies the place in the badge hierarchy. There are badges in three colours: yellow (gold), white (silver) and orange (bronze).
+- list of badges: the list of badges is divided into four subcategories: getting started, community, posting and trust level.
 
 _(insert screenshot list of badges)_
 
