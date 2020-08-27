@@ -100,7 +100,7 @@ _(insert icon bell alert)_
 - **bell alert**: how do you want to follow this topic? There are four options: **watching** (notification of every new reply in a topic, count of new replies are shown), **tracking** (count of new replies are shown, notification if your @name is mentioned or replies),**normal** (notification if your @name is mentioned or replies to you) and **muted** (no notification at all).
 
 
-### Badges & trust levels ###
+## Badges & trust levels ##
 - **system**: OGS uses the Discourse badge system and trust levels. 
 - **badges**: have as a goal to reinforce positive user behaviour and facilitates and stimulates users to learn by doing. There are two ways to receive a badge: an administrative user manually grants you one or they are automatically granted by the system.
 - **trust levels**: are a method of protecting **new forum users** so that they cannot accidentally hurt themselves or other users, while they are learning what to do and at the same time granting **experienced users** more rights over time, so that they can help everyone maintain and moderate the community they generously contribute so much of their time to.
