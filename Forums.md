@@ -1,4 +1,4 @@
-# DISCLAIMER: STILL UNDER CONSTRUCTION; CONSULT AT YOUR OWN RISK :-) #
+## Disclaimer: still under construction. If you have feedback, let met know (@Atorrante) or (if you have a Github-account) you edit it yourself. ##
 
 ## Intro ## 
 
