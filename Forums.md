@@ -114,7 +114,6 @@ There are five trust levels: **new, basic, regular & leader**
 
 _(insert screenshot list of badges)_
 
-
 ## Miscellaneous ## 
 - **community guideline**: on https://forums.online-go.com/guidelines you will find community guidelines on forum etiquette. Summarised it all boils down to: the OGS forum is a place where you input is appreciated. We love the way you improve in your own words a discussion in a civilised and respectful way. So even when you disagree, do it in your most charming way. If you encounter problems on the forum, don't be shy and flag it. Keep the forum tidy.
 - **responsibility**: do realise that as a poster you also have a responsibility for what you post. If you don't, you might be warned (at first) or (eventually) banned by the moderators. It is wise to check the **Terms of Service**: https://forums.online-go.com/tos.
