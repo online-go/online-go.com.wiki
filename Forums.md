@@ -108,11 +108,11 @@ _(insert icon bell alert)_
 - **system**: OGS uses the Discourse badge system and trust levels. 
 - **badges**: have as a goal to reinforce positive user behaviour and facilitates and stimulates users to learn by doing. There are two ways to receive a badge: an administrative user manually grants you one or they are automatically granted by the system.
 - **trust levels**: are a method of protecting **new forum users** so that they cannot accidentally hurt themselves or other users, while they are learning what to do and at the same time granting **experienced users** more rights over time, so that they can help everyone maintain and moderate the community they generously contribute so much of their time to.
-There are five trust levels: **new, basic, regular & leader**
+There are our trust levels: **new, basic, regular & leader**
+- the category badges is divided into four subcategories: getting started, community, posting and trust level.
+To name a few badges: Autobiographer, Editor, First Emoji/Flag/Like/Link, Read Guidelines & Reader (Getting Started); Appreciated, Enthusiast, Nice Share, Thank You, Welcome, Aficionado, Campaigner & Devotee (Community) and Nice Reply/Topic, Popular Link, Good Reply/Topic & Great Reply/Topic (Posting).
 - for more detailed info on _badges and trust levels_: https://meta.discourse.org/t/what-are-badges/32540 and trust levels: https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/
-- list of badges: the list of badges is divided into four subcategories: getting started, community, posting and trust level.
 
-_(insert screenshot list of badges)_
 
 ## Miscellaneous ## 
 - **community guideline**: on https://forums.online-go.com/guidelines you will find community guidelines on forum etiquette. Summarised it all boils down to: the OGS forum is a place where you input is appreciated. We love the way you improve in your own words a discussion in a civilised and respectful way. So even when you disagree, do it in your most charming way. If you encounter problems on the forum, don't be shy and flag it. Keep the forum tidy.
