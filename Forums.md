@@ -1,4 +1,4 @@
-## Disclaimer: still under construction. If you have feedback, let met know (@Atorrante) or (if you have a Github-account) you can edit it yourself. ##
+# Forums #
 
 ## Intro ## 
 
