@@ -40,6 +40,8 @@ Here you can type what you are looking for and automatically topics that deal wi
 
 _(insert icon magnifying glass)_
 
+The OGS search function is not super, but there is a more advanced way of searching by using an external browser (Google, duckduckgo, etc.) and adding **site:forums.online-go.com** at the end of your search request. The search is then limited to the OGS forum.
+
 ### Three lying bars ### 
 
  _(insert icon 'three lying bars')_
@@ -117,5 +119,6 @@ To name a few badges: Autobiographer, Editor, First Emoji/Flag/Like/Link, Read G
 ## Miscellaneous ## 
 - **community guideline**: on https://forums.online-go.com/guidelines you will find community guidelines on forum etiquette. Summarised it all boils down to: the OGS forum is a place where you input is appreciated. We love the way you improve in your own words a discussion in a civilised and respectful way. So even when you disagree, do it in your most charming way. If you encounter problems on the forum, don't be shy and flag it. Keep the forum tidy.
 - **responsibility**: do realise that as a poster you also have a responsibility for what you post. If you don't, you might be warned (at first) or (eventually) banned by the moderators. It is wise to check the **Terms of Service**: https://forums.online-go.com/tos.
+- **Meta: advanced forum tricks**: the OGS forum category _Meta_ is completely dedicated to hints for using the forum: https://forums.online-go.com/t/useful-hints-for-using-this-forum/1833
 
-See you on the forums! 
+See you on the forums, where you can create your own topic, reply (seriously or jokingly) to other topics, make friends and be a part of the OGS community!
