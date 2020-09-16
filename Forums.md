@@ -122,5 +122,6 @@ To name a few badges: Autobiographer, Editor, First Emoji/Flag/Like/Link, Read G
 - **Meta: advanced forum tricks**: the OGS forum category _Meta_ is completely dedicated to hints for using the forum: https://forums.online-go.com/t/useful-hints-for-using-this-forum/1833
 - **trolls**: if you have troubles with trolls on the forum, you can mute or ignored them. Click on their profile pic and then once again. In top right corner you see message / normal. Click on normal: choose **mute** (you won't receive notifications related to that user) or **ignore** (no notifications plus topics and replies of that user will be hidden).
 Disclaimer: at the moment you can't command a list with all people you muted/ignored. So be sure that you want to mute / ignore that user or remember the name.
+- **stop tracking** a topic or topic post: a topic/post can be dismissed if you click on **unread (1) or new.**
 
 See you on the forums, where you can create your own topic, reply (seriously or jokingly) to other topics, make friends and be a part of the OGS community!
