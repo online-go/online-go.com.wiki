@@ -113,6 +113,8 @@ Josekipedia's [definition of position types](http://josekipedia.com/info/contrib
 
 IDEAL:   A correct move. This is a perfect move that cannot be shown as inferior to another choice. Of course, multiple Ideal choices often exist for each position. A series of Ideal moves forms a joseki.
 
+Note: recent update on policy: https://forums.online-go.com/t/multiple-mistakes-in-ogs-joseki-position/30883/41?u=eugene
+
 GOOD: A move that is almost perfect, but can be shown to be slightly inferior to the Ideal choice. This move may be played if outside circumstances (like a big wall) dictate an unconventional approach. Or possibly it's a way to avoid complications while only sacrificing a small advantage. A Good move cannot be part of a joseki.
 
 TRICK: A trick play is a move that challenges an opponent to find a non-obvious refutation. Should they fail to do so, they will often incur a large disadvantage. With the correct response, the position typically ends slightly unfavorably for the side that attempted the trick, although this is not always the case.
