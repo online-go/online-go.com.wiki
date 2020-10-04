@@ -29,7 +29,7 @@ Below you should find answers to pretty much any question about using OGS servic
 ### [Reviews, Demos and Puzzles](https://github.com/online-go/online-go.com/wiki/Reviews,-Demos-and-Puzzles)
 * [Reviewing a Game](https://github.com/online-go/online-go.com/wiki/Reviews,-Demos-and-Puzzles#review-an-existing-game)
 * [A Demo Board (Making Moves for Both Players)](https://github.com/online-go/online-go.com/wiki/Reviews,-Demos-and-Puzzles#createdelete-a-demo-board)
-* [Solving and/or Creating Puzzles](https://github.com/online-go/online-go.com/wiki/Reviews,-Demos-and-Puzzles#createdelete-a-demo-board)
+* [Solving and/or Creating Puzzles](https://github.com/online-go/online-go.com/wiki/Reviews,-Demos-and-Puzzles#puzzles)
 
 ### [Understanding the AI review](https://github.com/online-go/online-go.com/wiki/Understanding-the-AI-review)
 
