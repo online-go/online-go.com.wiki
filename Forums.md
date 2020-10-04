@@ -37,15 +37,11 @@ There are many more categories. It will take some time to find your way in the s
 
 ### Search ### 
 Here you can type what you are looking for and automatically topics that deal with your search will appear.
-
-_(insert icon magnifying glass)_
-
 The OGS search function is not super, but there is a more advanced way of searching by using an external browser (Google, duckduckgo, etc.) and adding **site:forums.online-go.com** at the end of your search request. The search is then limited to the OGS forum.
 
+_(insert icon magnifying glass + 'three lying bars')_
+
 ### Three lying bars ### 
-
- _(insert icon 'three lying bars')_
-
 The three lying bars include:
 - **latest**: a chronological list (from newest till older) of topics where recently activity took place.
 - **new**: new topics appear here.
@@ -123,6 +119,6 @@ To name a few badges: Autobiographer, Editor, First Emoji/Flag/Like/Link, Read G
 - **trolls**: if you have troubles with trolls on the forum, you can mute or ignored them. Click on their profile pic and then once again. In top right corner you see message / normal. Click on normal: choose **mute** (you won't receive notifications related to that user) or **ignore** (no notifications plus topics and replies of that user will be hidden).
 Disclaimer: at the moment you can't command a list with all people you muted/ignored. So be sure that you want to mute / ignore that user or remember the name.
 - **stop tracking** a topic or topic post: a topic/post can be dismissed if you click on **unread (1) or new.**
--**colours on reply/view counts**: from grey, brown, orange to bright orange signals from low to high counts. For more info: see https://forums.online-go.com/t/colours-on-reply-and-view-counts/31086
+- **colours on reply/view counts**: from grey, brown, orange to bright orange signals from low to high counts. For more info: see https://forums.online-go.com/t/colours-on-reply-and-view-counts/31086
 
 See you on the forums, where you can create your own topic, reply (seriously or jokingly) to other topics, make friends and be a part of the OGS community!
