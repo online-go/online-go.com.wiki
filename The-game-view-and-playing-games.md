@@ -249,10 +249,10 @@ Clicking this button gives an estimate (and estimate only) of the current score.
 Game forking is when you start playing a game from a particular board position. So for instance, if you want to start playing a game starting at a particular move from another game, you can click this button to challenge another player or the computer. When the game begins, you will start at the same position you were looking at when you clicked **Fork game**
 :grey_exclamation: Forked games are never ranked
 
-### Call moderator
+### [Call moderator](#call-moderator)
 If there is a problem with the game that you cannot solve on your own, you can send a message to call a moderator for help. 
 
-Please try first to solve the problem yourself and talk with your opponent first before calling a moderator. The moderator team is run by volunteers and there is not someone present 24/7. Please do not spam the button several times. It will in fact make the reaction time slower for us. If no-one is showing up immediately and you are getting frustrated, just resign the game and play with someone nicer in the meantime. We will get to you eventually, annul the game, and punish the culprit where applicable. 
+The moderator team is run by volunteers and there is not someone present 24/7. Please do not spam the button several times. It will in fact make the reaction time slower for us. If no-one is showing up immediately and you are getting frustrated, just resign the game and play with someone nicer in the meantime. We will get to you eventually, annul the game, and punish the culprit where applicable. 
 
 ### Link the game
 If you wish to share a link to this game with another person, you can either copy and paste the URL from your browser to your friend, or you can click here to open up a dialog box that contains the link to copy and paste to your friend. 
