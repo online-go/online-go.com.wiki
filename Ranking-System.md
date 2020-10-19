@@ -8,49 +8,54 @@ The calculation of your rank is based on the last 15 games you played on a regul
 
 ## An example
 Let's look at a fictional situation.
+***
+_Game  / Rank / Change_
+_Number_
+***
+0 ~~~~~~ 1650 ~~~~~~   0
 
-_Game Number / Rank / Rank Change_	
+1 ~~~~~~ 1656 ~~~~~~   6
 
-0   1650 	0
+2 ~~~~~~ 1688 ~~~~~~  32
 
-1   1656 	6
+3 ~~~~~~ 1681 ~~~~~~  -7
 
-2   1688	32
+4 ~~~~~~ 1685 ~~~~~~   4
 
-3   1681 	-7
+5 ~~~~~~ 1685 ~~~~~~   0
 
-4   1685 	4
+6 ~~~~~~ 1660 ~~~~~~ -25
 
-5   1685 	-
+7 ~~~~~~ 1674 ~~~~~~  14
 
-6   1660 	-25
+8 ~~~~~~ 1675 ~~~~~~   1
 
-7   1674 	14
+9 ~~~~~~ 1697 ~~~~~~  22
 
-8   1675 	1
+10 ~~~~~ 1681 ~~~~~~ -16
 
-9   1697 	22
+11 ~~~~~ 1700 ~~~~~~  19
 
-10  1681 	-16
+12 ~~~~~ 1677 ~~~~~~ -23
 
-11  1700 	19
+13 ~~~~~ 1697 ~~~~~~  20
 
-12  1677 	-23
+14 ~~~~~ 1707 ~~~~~~  10
 
-13  1697 	20
+15 ~~~~~ 1680 ~~~~~~ -27
 
-14  1707 	10
-
-15  1680 	-27
-
-16  1651 	-29
+16 ~~~~~ 1651 ~~~~~~ -29
+***
 
 ## Ranking for nerds
 The ranking system OGS uses is Glicko 2, which is based on ELO rating & further developed by professor Mark E. Glickman.
-
-## Further reading for math wizards
+Further reading for math wizards:
 - https://en.wikipedia.org/wiki/Go_ranks_and_ratings
 - https://en.wikipedia.org/wiki/Elo_rating_system
 - https://en.wikipedia.org/wiki/Glicko_rating_system
 - http://www.glicko.net/glicko/glicko2.pdf
+
+
+
+
 
