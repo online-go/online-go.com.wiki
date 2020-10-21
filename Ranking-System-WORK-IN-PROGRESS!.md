@@ -9,6 +9,8 @@ The calculation of your rank is based on the last 15 games you played on a regul
 ## An example
 Let's look at a fictional situation.
 
+
+
  _Game  / Rank / Change_
 
 0 ~~~~~~ 1650 ~~~~~~   0
