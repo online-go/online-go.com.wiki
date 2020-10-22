@@ -64,6 +64,10 @@ Next to your profile avatar you can see your **Rating**.
 By default your rating is unknown and will only calculate after you have played some ranked games (usually about 5 are needed for a decent estimate). We provide ratings for different board sizes and time-settings, but for the purposes of matchmaking the overall rank is always used. The rating consists of two numbers - the first number is your rating points (the bigger the better) the second number is "give or take" i.e. your possible deviation from the first number (the more confident the system is about your rank the lower this number will be).
 Below these numbers is a graph of your past progress (blank until you play some games). You can "zoom-in" by dragging across a desired time period on the timeline.
 
+Your overall rank is only based off of the last 15 ranked games. Due to this, your rank can sometimes go down after you win, if another win goes outside of the 15-game window. This may be annoying at first, but it is normal. The other ratings on your Profile page do not affect your overall rating, which is the only one used. Some games may be annulled, if the game ends before move 2, or if a moderator decides so. These will not count towards your rank.
+
+Some correspondence games that end in a timeout will also be annulled. If you time out of a correspondence game, you will get the "Has recently timed out of a game" marker under your name. If you time out of subsequent correspondence games with the marker, they will be annulled, though they do not show as such. The marker is removed when one of your correspondence games is ended by resignation or scoring. This marker is buggy sometimes, though, so don't worry if it stays on when it shouldn't.
+
 ### Game History
 Below the ratings you can see your **Game History**
 Here you can re-open your finished games and see your past opponents.
