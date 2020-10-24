@@ -1,8 +1,8 @@
 # The OGS ranking system
 
-A go player who just learned the rules will not be of the same strength compared to a player who has been playing for years. In order to distinguish between different players, ranks are assigned to individual players. The strength of a go player is ranked according to their results in competition with other ranked players. By winning games of stronger opponents, a player will be assigned a higher rank.
+A go player who just learned the rules will not be of the same strength compared to a player who has been playing for years. In order to distinguish between different players, ranks are assigned to individual players. The strength of a go player is ranked according to their results in competition with other ranked players. A player's rank increases when they win a game and decreases when they lose a game.  A win against a stronger player counts for more than a win against a weaker player.
 
-Ranking systems are never perfect. On the OGS forums there are literally dozens of topics dealing with ranking. And it is not very likely that this will change any time soon. So every once in a while you will come across a topic like _I won three games in a row, but my ranking went down. How is this possible?_ 
+Ranking systems are never perfect. On the OGS forums there are literally dozens of topics dealing with ranking.   The ranking system at OGS is continually under review, but change is necessarily slow.   So every once in a while you will come across a topic like _I won three games in a row, but my ranking went down. How is this possible?_ 
 
 Often your rank goes down after you have won a few games and vice versa. This is confusing and feels illogical. This is because the OGS ranking system is based on a **15 game sliding window.** This sliding window only takes into account the **regular boards** (9x9, 13x13 and 19x19). Other board sizes, such as 25x25, 15x15, 12x7, etc., are not used in calculating your rank. Also other forms of **fantasy go games**, such as Diplomat Go, are not used to ascertain your rank.
 All **types of games** (blitz, normal and correspondence) are included in calculating your rank.
