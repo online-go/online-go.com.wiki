@@ -1,3 +1,5 @@
+ WORK IN PROGRESS!
+
 # The OGS ranking system
 
 A go player who just learned the rules will not be of the same strength compared to a player who has been playing for years. In order to distinguish between different players, ranks are assigned to individual players. The strength of a go player is ranked according to their results in competition with other ranked players. A player's rank increases when they win a game and decreases when they lose a game.  A win against a stronger player counts for more than a win against a weaker player.
