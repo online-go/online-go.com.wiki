@@ -4,9 +4,9 @@
 
 A go player who just learned the rules will not be of the same strength compared to a player who has been playing for years. 
 
-In order to distinguish between different players, ranks are assigned to individual players. This helps players find matches with people of appropriate skill. The strength of a go player is ranked according to their results in competition with other ranked players. You would expect that a player's rank increases when they win a game and decreases when they lose a game. (A win against a stronger player counts for more than a win against a weaker player.) However the ranking system OGS uses (Glicko 2) that works in a different way.
+In order to distinguish between different players, ranks are assigned to individual players. This helps players find matches with people of appropriate skill. The strength of a go player is ranked according to their results in competition with other ranked players. You would expect that a player's rank increases when they win a game and decreases when they lose a game. However the ranking system OGS uses (Glicko 2) that works in a different way.
 
-Often your rank goes down after you have won a few games and vice versa. This is confusing and feels illogical. This is because the OGS ranking system is based on a **15 game sliding window.** This sliding window only takes into account the **regular boards** (9x9, 13x13 and 19x19). Other board sizes, such as 25x25, 15x15, 12x7, etc., are not used in calculating your rank. Also other forms of **fantasy go games**, such as Diplomat Go, are not used to ascertain your rank. All **types of games** (blitz, normal and correspondence) are included in calculating your rank.
+You have probably noticed that sometimes your rank goes down after you have won a few games and vice versa. This is confusing and feels illogical. This is because the OGS ranking system is based on a **15 game sliding window.** This sliding window only takes into account the **regular boards** (9x9, 13x13 and 19x19). Other board sizes, such as 25x25, 15x15, 12x7, etc., are not used in calculating your rank. Also other forms of **fantasy go games**, such as Diplomat Go, are not used to ascertain your rank. All **types of games** (blitz, normal and correspondence) are included in calculating your rank.
 
 ## What is a 15 game sliding window?
 The calculation of your rank is based on the last 15 games you played on a regular board. When you finish your 16th game, the first game used in calculating your previous rank falls out of the window and is replaced by the result of your 16th game. If that first game was a good result for you (winning of a higher ranked player) and it is replaced by a less good or bad result in your 16th game (winning, losing to an equal or lower strength opponent), your rank will drop. Of course the opposite is also true.
@@ -22,14 +22,14 @@ In the following table you see the crates' weight that are on the belt. With eac
 |    |     |22   |19   |25   |13   |27   |     |106  |
 |    |     |     |19   |25   |13   |27   |18   |102  |
 
-This is very simplistically why ratings change.
+If you replace the crates total weight by rating, you see what is happening.This is very simplistically why ratings sometimes change in an unexpected way.
 
-## Coda
+## Miscellaneous 
 - When you start playing at OGS you have no ranking yet, so your rank (next to your name) is displayed as "?". The system has no information on your actual strength yet. This will quickly change if you play several ranked matches (usually about 5 are needed).
 - The rating is calculated in Glicko points. To make it easier for you the Glicko-rating is converted to the traditional kyu and dan. When you just have learned the rules and started playing, your rank starts on 25k and as you get better you will eventually climb to 1k (which is the highest kyu rank). If you surpass this you will become a dan (a master rank) and starting from 1d will grow up to a maximum of 9d.
 - Ranking systems are never perfect. On the OGS forums there are literally dozens of topics dealing with ranking. The ranking system at OGS is continually under review, but change is necessarily slow. So every once in a while you will come across a topic like _I won three games in a row, but my ranking went down. How is this possible?_ 
 
-### Further reading
+## Further reading
 - [Go ranks & ratings](https://en.wikipedia.org/wiki/Go_ranks_and_ratings)
 - [ELO rating](https://en.wikipedia.org/wiki/Elo_rating_system)
 - [Glicko rating](https://en.wikipedia.org/wiki/Glicko_rating_system)
