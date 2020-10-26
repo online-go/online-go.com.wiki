@@ -40,6 +40,12 @@ If you replace the crates total weight by rating, you see what is happening.This
 
 ============
 
+
+ranking• a position in a hierarchy or scale.
+
+rating =a classification or ranking of someone or something based on a comparative assessment of their quality, standard, or performance.
+
+
 Let's look at a fictional situation. The ranking system OGS uses is Glicko 2, which is based on ELO rating & further developed by professor Mark E. Glickman (see Further reading). 
 
 Nr. refers to _number of the game played_, Rank to _overall ranking_ and Change to _points you earned or lost after a game_.
