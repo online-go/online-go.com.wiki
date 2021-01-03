@@ -36,7 +36,8 @@ Resigning or Canceling a game
 -----------------------------
 
 If you are confident you have lost, it's not necessary (or even courteous) to play out the game until the end. You may resign from a game by clicking the **Resign** icon, which is the last icon located on the right side of the screen.
-If the game is just getting started but for some reason you are unhappy with your opponent, you can also **Cancel Game** a game within the first few moves.  This is done in the same way as resign is done, but the result of the game will not be counted against you or your opponent, the game is effectively annulled.
+If the game is just getting started but for some reason you are unhappy with your opponent, you can also **Cancel Game** a game prior to playing any stone.  
+This is done in the same way as resign is done, but the result of the game will not be counted against you or your opponent, the game is effectively annulled.
 
 You can cancel the game if the **Cancel Game** button is shown. The **Resign** button replaces the **Cancel Game** button after both players have made a move.
 
@@ -149,6 +150,7 @@ All players are required to either:
 
 If you do this, it forces your opponent to also wait.  Repeat: that is not OK.
 
+:bangbang: A player is never required to resign.  If you think you have won, you need to pass.  If you can't pass yet, the game is not over.
 
 # Scoring (the stone removal phase)
 
