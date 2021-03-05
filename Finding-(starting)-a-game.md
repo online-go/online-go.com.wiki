@@ -12,6 +12,20 @@ The three available game speeds are:
 
 ![Automatch](http://adamruzicka.cz/OGS/automatch.gif)
 
+Notice the scatter plot on the right which shows available challenges. The horizontal line shows the user's rank, and each of the points is an available game (not necessarily eligible according to each user settings)
+
+![Scatterplot](https://imgur.com/nQhzQnw)
+
+and the meaning of the colors is as follows:
+* **blue** for live games.
+* **green** ranked 19x19 games one can accept.
+* **magenta** ranked 13x13 games one can accept.
+* **cyan** ranked 9x9 games one can accept.
+* **orange** unranked games one can accept (any board size).
+* **red** own challenges.
+* **gray** not acceptable challenges.
+
+
 ### Adjusting the Automatch
 If you are unhappy with the default settings, you can adjust the automatch by clicking the cog button in the upper right of the Automatch window
 
