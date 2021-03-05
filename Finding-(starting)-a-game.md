@@ -14,7 +14,7 @@ The three available game speeds are:
 
 Notice the scatter plot on the right which shows available challenges. The horizontal line shows the user's rank, and each of the points is an available game (not necessarily eligible according to each user settings)
 
-![Scatterplot](https://imgur.com/nQhzQnw)
+![Scatterplot](https://i.imgur.com/nQhzQnw.png)
 
 and the meaning of the colors is as follows:
 * **blue** for live games.
