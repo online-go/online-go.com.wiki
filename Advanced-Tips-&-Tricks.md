@@ -10,7 +10,7 @@
 
 **ESC** Returns to the current game position, closing analyze mode or estimate score. 
 
-**SHIFT + LEFT MOUSE BUTTON on any stone or intersection (in analyze mode only!)** jumps to a move number in which that coordinate was played
+**SHIFT + LEFT MOUSE BUTTON on any stone or intersection (in analyze mode only or review)** jumps to a move number in which that coordinate was played
 
 **F1-F12** Switches to analyze mode (if not already there) and selects a different tool. (Need to be enabled in your  settings.)
 
