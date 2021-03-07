@@ -65,5 +65,5 @@ This might appear wrong since the difference in displayed ranks is 3; one stone 
 The rating is a decimal number like 1337.7694014045258.  There are a few places where you can find ratings, to different levels of precision:
 
 * Clicking on a player shows current ratings, rounded to a whole number.
-* The game API shows current ratings and the ratings at the end of the game, with full precision ([example](https://online-go.com/api/v1/games/31769259)) ).
+* The game API shows current ratings and the ratings at the end of the game, with full precision ([example](https://online-go.com/api/v1/games/31769259)).
 * The player rating history API shows ratings over time, rounded to two digits after the decimal point ([example](https://online-go.com/termination-api/player/309835/v5-rating-history)).
