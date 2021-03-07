@@ -3,7 +3,7 @@ OGS calculates automatic handicaps based on the players' *ratings* at the start 
 * The weaker player plays black with zero or more handicap stones.
 * The stronger player plays white with a modified komi that depends on the number of stones.
 
-Note that a handicap of 1 affect the starting position or gameplay, since black goes first as usual; it is only used to adjust komi.
+Note that a handicap of 1 does not affect the starting position or gameplay, since black goes first as usual; it is only used to adjust komi.
 
 ## Computation of number of stones
 
