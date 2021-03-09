@@ -19,9 +19,10 @@ Note that a handicap of 1 does not affect the starting position or gameplay, sin
 rank difference | handicap | komi
 --- | --- | ---
 0 | none | normal
-1+ | equal to rank difference | 0.5
+1-9 | equal to rank difference | 0.5
+10+ | 9 | 0.5
 
-*According to [this post](https://forums.online-go.com/t/aga-rules-handicap-and-komi-calculations-incorrect/5853/3) OGS uses the "[Old Japanese Recommendation](https://senseis.xmp.net/?HandicapForSmallerBoardSizes#toc8)" for smaller boards. However, note that komi depends only on the number of handicap stones for a given board size, and OGS adjusts them by 0.5 points presumably to avoid draws. The following is my interpretation of what should be happening. Please fill in details if you know more.*
+*According to [this post](https://forums.online-go.com/t/aga-rules-handicap-and-komi-calculations-incorrect/5853/3) OGS uses the "[Old Japanese Recommendation](https://senseis.xmp.net/?HandicapForSmallerBoardSizes#toc8)" for smaller boards. However, note that komi depends only on the number of handicap stones for a given board size, and OGS adjusts them by 0.5 points presumably to avoid draws. There is also a maximum handicap of 9. The following is my interpretation of what should be happening. Please fill in details if you know more.*
 
 **9x9 games** 
 
@@ -50,9 +51,9 @@ rank difference | handicap | komi
 18-20 | 7 | ?
 21-23 | 8 | ?
 24-26 | 9 | ?
-27-29 | 10 | ?
-30 | 11 |  ?
-\>30 | ? | ?
+27-29 | 9 | ?
+30 | 9 |  ?
+\>30 | 9 | ?
 
 ## Example
 
