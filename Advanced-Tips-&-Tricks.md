@@ -70,7 +70,9 @@ Further chat shortcuts are summarised on the OGS forums post [here](https://foru
 
 **ESC** – resets the puzzle.
 
-**Left arrow key** undo the current move.
+**Left arrow key** – undo the current move.
+
+**ENTER**/**RETURN** – advance to next puzzle in set if the puzzle was answered correctly and the next button appears.
 
 ## In Joseki Explorer
 
