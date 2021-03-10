@@ -20,7 +20,7 @@
 
 **SHIFT + LEFT MOUSE BUTTON on any stone or intersection (in analyze mode only or review)** – jumps to a move number in which that coordinate was played
 
-**CTRL+CLICK on stone or intersection** (**ALT+CLICK** or **CMD+CLICK** on mac) – pastes co-ordinates of clicked stone into game chat. (Co-ordinates such as A20, A0, pass and U5 etc also exist by clicking the expected place)
+**CTRL+CLICK on stone or intersection** (*ALT+CLICK* or *CMD+CLICK* on mac) – pastes co-ordinates of clicked stone into game chat. (Co-ordinates such as A20, A0, pass and U5 etc also exist by clicking the expected place)
 
 **F1-F12** – Switches to analyze mode (if not already there) and selects a different tool. (Need to be enabled in your settings.)
 |key|tool|
@@ -47,7 +47,7 @@
 
 **Any letter or number key** while using the Alphabet or Number label tool changes the label to the pressed key.
 
-**Click Z and click on an intersection** while using the Alphabet or Number label and the labels become a lowercase alphabet. One can remove the `Z` label after an `a` is placed, by clicking again on the position of the `Z` label.
+**Press Z and click on an intersection** while using the Alphabet or Number label and the labels become a lowercase alphabet. One can remove the `Z` label after an `a` is placed, by clicking again on the position of the `Z` label.
 
 **CTRL+C** Copy branch from current node.
 
