@@ -43,7 +43,8 @@ rank difference | handicap | komi
 
 rank difference | handicap | komi
 -- | -- | --
-0-2 | 1 | 0.5
+0 | none? | normal?
+1-2 | 1 | 0.5
 3-5 | 2 | -4.5
 6-8 | 3 | ?
 9-11 | 4 | 0.5
