@@ -3,7 +3,7 @@ Now is the time to actually play a game. We have two ways of getting a random ma
 :exclamation: Once any game has started you have a short window to cancel the game should you notice something is not to your liking (by clicking "cancel"). However once both players have made a move the "cancel" button changes to "resign" and stopping the match now will count as a loss towards your rating.
 
 # Automatch (Quick Match Finder)
-Automatch is arguably the simplest way of finding a game. Just select your board size (you can have multiple selected if you do not mind either) and click a button with your preferred game speed and then wait or chat, while the computer is looking for a match to suit you. If a match is found you will hear "game started" (adjustable in your settings) to let you know (unless you disabled the alert in the settings).
+Automatch is arguably the simplest way of finding a game. Just select your board size (you can have multiple selected if you do not mind either) and click a button with your preferred game speed and then wait or chat, while the computer is looking for a match to suit you. If a match is found you will hear "game started" to let you know (unless you have changed or disabled the alert in your settings).
 
 The three available game speeds are:
 * **Blitz** (very fast game with about 10s per move)
