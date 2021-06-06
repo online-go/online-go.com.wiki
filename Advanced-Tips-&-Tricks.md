@@ -90,3 +90,7 @@ If you don't have a regular account and you will be manually relaying moves for 
 Bot accounts may use the 'Computer' play option to play against other bots and bots may create [Custom Games](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#custom-game) for other users to accept. To minimise the number of game cancellations, it is advisable to choose a "botty" name for your bot and also select a game name that makes it clear to users. eg: "Bot game".  
 Bot accounts are NOT allowed to accept custom games created by other users, use the 'Quick match finder' option or join ladders or tournaments (except where expressly permitted). In short, it is regular users who have the final say about playing a bot or not.  
 Bots may also be set up to receive games from other users through the 'Computer' play option. For more information see: [tutorial](https://github.com/wonderingabout/gtp2ogs-tutorial)
+
+Many people enjoy challenging the various bots on OGS so thankyou for considering running a bot on the site.
+
+You may also be interested in the Alan Turing tournaments available through the [OGS Title Tournaments Group](https://online-go.com/group/515) and [This group for bots](https://online-go.com/group/3661) which has its own ladders.
