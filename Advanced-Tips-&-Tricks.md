@@ -81,5 +81,12 @@ Further chat shortcuts are summarised on the OGS forums post [here](https://foru
 **Left/Right arrow** – go one move back/forward.
 
 # Setting up a Bot for OGS
-Bots on OGS are run by normal users like yourself. 
-If you are interested in running a bot follow this [tutorial](https://github.com/wonderingabout/gtp2ogs-tutorial)
+
+Any user is welcome to run a bot on OGS but the following restrictions need to be observed:
+### Registration of Bots:
+All bots on OGS need to be registered as bot accounts. Regular accounts are prohibited from using AI assistance by the Terms of Service. Every bot account must have a nominated admin account for contact on any issues. If you already have a regular account then simply 'Report' your new bot account and request that it be marked as a bot with you as admin. If you are running multiple bots, please set them up with just one administrator account.
+If you don't have a regular account and you will be manually relaying moves for your bot, then it is possible for your bot to be registered as it's own admin. The key concern here is that the bot owner has an account that is in a position to be aware of communications in relation to the bot.
+### Game Restrictions for Bots:
+Bot accounts may use the 'Computer' play option to play against other bots and bots may create [Custom Games](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#custom-game) for other users to accept. To minimise the number of game cancellations, it is advisable to choose a "botty" name for your bot and also select a game name that makes it clear to users. eg: "Bot game".  
+Bot accounts are NOT allowed to accept custom games created by other users, use the 'Quick match finder' option or join ladders or tournaments (except where expressly permitted). In short, it is regular users who have the final say about playing a bot or not.  
+Bots may also be set up to receive games from other users through the 'Computer' play option. For more information see: [tutorial](https://github.com/wonderingabout/gtp2ogs-tutorial)
