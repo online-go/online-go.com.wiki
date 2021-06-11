@@ -146,7 +146,7 @@ All players are required to either:
 * Press the "resign" button if you have lost, or
 * Press "pass" and accept the correct score (see next section) when the game is over.
 
-:bangbang: It is not OK to just "leave" a game, by closing the browser tab or letting the game time out.
+:bangbang: It is not OK to just "leave" a game, by closing the browser tab or letting the game time out. It is also not OK to stall games in any way such as with pointless moves or endless resumptions of play.
 
 If you do this, it forces your opponent to also wait.  Repeat: that is not OK.
 
