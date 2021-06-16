@@ -86,9 +86,9 @@ For more detailed explanation see here: https://senseis.xmp.net/?TimeSystems
 * Canadian (you have a set period to place X stones. If you play X stones within the period allowed it resets)
 * Absolute (you have a set time to complete the game and no way of getting more. While this is a good setting for certain situations, beware, as it can be exploited)
 
-On the 'Play' page the abbreviated display of time settings looks something like this:
-Fischer: 3m+ 20s up to 5m
-Simple: 1m/move
-Byo-yomi: 20m+5x 30s
-Canadian: 10m+ 3m/10
-Absolute: 15m
+On the 'Play' page the abbreviated display of time settings looks something like this:  
+Fischer: 3m+ 20s up to 5m  
+Simple: 1m/move  
+Byo-yomi: 20m+5x 30s  
+Canadian: 10m+ 3m/10  
+Absolute: 15m  
