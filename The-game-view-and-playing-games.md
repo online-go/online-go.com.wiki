@@ -245,7 +245,9 @@ If you create a review, a copy of this game will be created and linked to this g
 [More about review here.](https://github.com/online-go/online-go.com/wiki/Reviews-&-Demos-&-Puzzles)
 
 ### Estimate score
-Clicking this button gives an estimate (and estimate only) of the current score. The estimate uses partly random playouts so you can click the button again for a possibly slightly different estimate. The estimator always counts under Chinese rules which usually yields the same result to other rulesets, but can differ under special circumstances.
+Clicking this button gives an estimate (**and estimate only**) of the current score. The estimate uses partly random playouts so you can click the button again for a possibly slightly different estimate. The estimator always counts under Chinese rules which usually yields the same result to other rulesets, but can differ under special circumstances.
+
+Especially when the territories are not sealed, you need to carefully look at what it is counting (it shows you on the board) and take into account any areas where you might disagree how they will be scored.
 
 ### Fork game
 Game forking is when you start playing a game from a particular board position. So for instance, if you want to start playing a game starting at a particular move from another game, you can click this button to challenge another player or the computer. When the game begins, you will start at the same position you were looking at when you clicked **Fork game**
