@@ -45,7 +45,7 @@ Below you should find answers to pretty much any question about using OGS servic
 * [About Tournaments](https://github.com/online-go/online-go.com/wiki/Tournaments)
 * [Creating Custom Tournaments](https://github.com/online-go/online-go.com/wiki/Tournaments#creating-custom-tournaments)
 
-### [[Ladders|Ladders]]
+### [[Ladders|OGS Ladders]]
 * [[Ladders-basics|Ladders#ladders-basics]]
 * [[Who can you challenge in a ladder?|Ladders#who-can-you-challenge-in-a-ladder]]
 * [[What happens when you challenge someone in a ladder?|Ladders#what-happens-when-you-challenge-someone-in-a-ladder]]
