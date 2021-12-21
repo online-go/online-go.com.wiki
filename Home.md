@@ -46,11 +46,11 @@ Below you should find answers to pretty much any question about using OGS servic
 * [Creating Custom Tournaments](https://github.com/online-go/online-go.com/wiki/Tournaments#creating-custom-tournaments)
 
 ### [[Ladders|OGS Ladders]]
-* [[Ladders-basics|Ladders#ladders-basics]]
-* [[Who can you challenge in a ladder?|Ladders#who-can-you-challenge-in-a-ladder]]
-* [[What happens when you challenge someone in a ladder?|Ladders#what-happens-when-you-challenge-someone-in-a-ladder]]
-* [[Withdrawing from a Ladder|Ladders#withdrawing-from-a-ladder]]
-* [[Timing out in a Ladder|Ladders#timing-out-in-a-ladder]]
+* [[Ladders-basics|OGS Ladders#ladders-basics]]
+* [[Who can you challenge in a ladder?|OGS Ladders#who-can-you-challenge-in-a-ladder]]
+* [[What happens when you challenge someone in a ladder?|OGS Ladders#what-happens-when-you-challenge-someone-in-a-ladder]]
+* [[Withdrawing from a Ladder|OGS Ladders#withdrawing-from-a-ladder]]
+* [[Timing out in a Ladder|OGS Ladders#timing-out-in-a-ladder]]
 
 ### [Advanced Tips and Tricks](https://github.com/online-go/online-go.com/wiki/Advanced-Tips-&-Tricks)
 * [Keyboard Shortcuts](https://github.com/online-go/online-go.com/wiki/Advanced-Tips-&-Tricks#keyboard-shortcuts)
