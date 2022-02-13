@@ -53,6 +53,20 @@
 
 **CTRL+V** Paste branch onto current node, provided there are no move collisions. Stone colors may swap if pasted when the opposite color is to play a move compared to the start of the copied branch.
 
+**Shift+z** : Toggle "Zen mode"
+
+**Shift+c** : Toggle coordinates
+
+**Shift+i** : Enable/Disable AI review
+
+**Shift+a** : Analyze game
+
+**Shift+r** : Review this game
+
+**Shift+e** : Estimate score
+
+**Shift+p** : Back to Game
+
 ## In Chat
 Typing a user's name makes the message highlighted for him/her
 
