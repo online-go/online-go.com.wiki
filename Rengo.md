@@ -1,0 +1,1 @@
+Rengo is allows you to play go with more than two players. 
