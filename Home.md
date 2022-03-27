@@ -52,6 +52,8 @@ Below you should find answers to pretty much any question about using OGS servic
 * [[Withdrawing from a Ladder|OGS Ladders#withdrawing-from-a-ladder]]
 * [[Timing out in a Ladder|OGS Ladders#timing-out-in-a-ladder]]
 
+### [[Rengo|Rengo]]
+
 ### [Advanced Tips and Tricks](https://github.com/online-go/online-go.com/wiki/Advanced-Tips-&-Tricks)
 * [Keyboard Shortcuts](https://github.com/online-go/online-go.com/wiki/Advanced-Tips-&-Tricks#keyboard-shortcuts)
 * [Setting up Custom AI](https://github.com/online-go/online-go.com/wiki/Advanced-Tips-&-Tricks#setting-up-a-bot-for-ogs)
