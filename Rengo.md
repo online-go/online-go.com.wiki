@@ -46,8 +46,6 @@ To join a game, click on the green button near to the creator's name.
 
 To decide if you want to join a game, you can view the settings of a challenge. 
 
-**The following text is completely unclear to me and appears to belong to the start section, not the join section--CM**    when the game starts: manually (by organiser) or auto-start (by system), which players have joined and to what colour they are assigned, which players have not yet been assigned ( players who have joined can also withdraw from the game).
-
 ### How do you start a Rengo game?
 
 After having assigned 3 or more players, click on the green start button.
