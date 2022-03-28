@@ -1,4 +1,3 @@
-
 # Rengo
 
 ## What is Rengo?
@@ -33,7 +32,7 @@ In casual Rengo, every player has an individual timer. If one player is eliminat
 
 You create a Rengo game like any other game on the [Play](https://online-go.com/play) page: Click on the `Custom Game` `Create` button, uncheck the `Ranked` checkbox and enable the one for `Rengo`. A `Casual` checkbox will appear. Check it for a casual game or leave it unchecked for a strict game.
 
-![Schermafbeelding 2022-03-27 om 07.19.56|690x368](upload://rnLruwiiJ9OXUPebpj59BHSnD3X.png)
+![Screenshot of Rengo settings](https://ogs-forums.s3.dualstack.us-east-1.amazonaws.com/optimized/3X/b/f/bfea6c008620a3e59f8415f7b4a34811c9ec4899_2_1380x736.png)
 
 All the settings that are possible in normal games (including Pause on weekends) can be applied in Rengo games. The Rengo setting can be added to the preferred settings.
 
@@ -42,7 +41,7 @@ All the settings that are possible in normal games (including Pause on weekends)
 You can find open Rengo games in the `Custom Games` section on the [Play](https://online-go.com/play) page.
 
 To join a game, click on the green button near to the creator's name. 
-![immagine|105x32](upload://gaSDC3NgWSSRfnaDfMhKBEtk9SO.png)
+![View and Join Buttons](https://ogs-forums.s3.dualstack.us-east-1.amazonaws.com/original/3X/7/1/715dab3f7c5cd00c575fbd19458bbdc9cc1bdbda.png)
 
 To decide if you want to join a game, you can view the settings of a challenge. 
 
