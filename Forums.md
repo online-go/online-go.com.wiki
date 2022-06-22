@@ -5,9 +5,11 @@
 Forums on OGS are a world apart. They serve as the backbone and heart of the OGS community. On the forum you meet other players, share ideas, say hi and discuss all sorts of subjects. Of course go is the main subject to chat about. However the forum is not limited to go alone; there are also categories with topics that have absolutely nothing to do with go or are only vaguely related to go.
 When you first visit the OGS forum you see an overwhelming variety of categories, topics and more, much more. In the following paragraphs we introduce you into how the forum functions.
 
-_(insert screenshot start page OGS forum)_
+<img width="945" alt="Schermafbeelding 2022-06-22 om 10 56 12" src="https://user-images.githubusercontent.com/69151168/174988149-81143fa2-32b0-4c1b-9390-5cda5b0beb4b.png">
 
 ## Top left ## 
+
+<img width="383" alt="Schermafbeelding 2022-06-22 om 10 58 25" src="https://user-images.githubusercontent.com/69151168/174988643-697478ad-93d2-4901-bff4-848d92a303ce.png">
 
 ### All categories ### 
 Here you find all the categories of the forum, followed by the number of topic in that specific category.
@@ -35,11 +37,13 @@ There are many more categories. It will take some time to find your way in the s
 
 ## Top right ## 
 
+<img width="349" alt="Schermafbeelding 2022-06-22 om 10 59 58" src="https://user-images.githubusercontent.com/69151168/174988958-83966500-cf64-4d1e-86b5-b6c3915f9dc3.png">
+
 ### Search ### 
 Here you can type what you are looking for and automatically topics that deal with your search will appear.
 The OGS search function is not super, but there is a more advanced way of searching by using an external browser (Google, duckduckgo, etc.) and adding **site:forums.online-go.com** at the end of your search request. The search is then limited to the OGS forum.
 
-_(insert icon magnifying glass + 'three lying bars')_
+<img width="103" alt="Schermafbeelding 2022-06-22 om 11 01 08" src="https://user-images.githubusercontent.com/69151168/174989230-d83399fb-df8e-48b3-843a-818aa9b938a5.png">
 
 ### Three lying bars ### 
 The three lying bars include:
@@ -56,7 +60,7 @@ See https://forums.online-go.com/about or https://online-go.com/docs/team.
 - **FAQ**: https://forums.online-go.com/faq deals with forum etiquette.
 - **keyboard shortcuts**: list with keyboard shortcuts.
 
-_(insert screenshot keyboard shortcuts)_
+<img width="460" alt="Schermafbeelding 2022-06-22 om 11 02 29" src="https://user-images.githubusercontent.com/69151168/174989525-2fbe197b-9683-441a-a24d-c9690f9821d9.png">
 
 ### Profile pic ### 
 - **notifications**: responses, likes, mentions or edits.
@@ -81,8 +85,7 @@ From left to right you see:
 - **activity**: shows when the last activity (reply) took place. 
 - **last visit line**: in the topic table there is placed the last visit line. It shows the topics where activity has taken place since you last visited the OGS forum.
 
-_(insert screenshot of last visit line)_
-
+<img width="585" alt="Schermafbeelding 2022-06-22 om 11 05 16" src="https://user-images.githubusercontent.com/69151168/174990191-af18e86d-5354-47c9-be72-94c209a1673a.png">
 
 ## Within the topic ## 
 
@@ -96,11 +99,11 @@ _(insert screenshot of last visit line)_
 - **suggested topics**: shows topics which are more or less related with the topic and/or the category in which the topic is placed.
 
 And just before the suggested topics you will find:
-
-_(insert icon bell alert)_
-
 - **bell alert**: how do you want to follow this topic? There are four options: **watching** (notification of every new reply in a topic, count of new replies are shown), **tracking** (count of new replies are shown, notification if your @name is mentioned or replies),**normal** (notification if your @name is mentioned or replies to you) and **muted** (no notification at all).
 
+<img width="128" alt="Schermafbeelding 2022-06-22 om 11 08 03" src="https://user-images.githubusercontent.com/69151168/174990815-a61cec70-0aed-4b8e-9eb0-0a81a7e6d0d9.png">
+
+<img width="156" alt="Schermafbeelding 2022-06-22 om 11 08 45" src="https://user-images.githubusercontent.com/69151168/174990855-fd15c91f-9df8-42e4-a22c-bcfc7196eb39.png">
 
 ## Badges & trust levels ##
 - **system**: OGS uses the Discourse badge system and trust levels. 
@@ -110,7 +113,6 @@ There are our trust levels: **new, basic, regular & leader**
 - the category badges is divided into four subcategories: getting started, community, posting and trust level.
 To name a few badges: Autobiographer, Editor, First Emoji/Flag/Like/Link, Read Guidelines & Reader (Getting Started); Appreciated, Enthusiast, Nice Share, Thank You, Welcome, Aficionado, Campaigner & Devotee (Community) and Nice Reply/Topic, Popular Link, Good Reply/Topic & Great Reply/Topic (Posting).
 - for more detailed info on _badges and trust levels_: https://meta.discourse.org/t/what-are-badges/32540 and trust levels: https://blog.discourse.org/2018/06/understanding-discourse-trust-levels/
-
 
 ## Miscellaneous ## 
 - **community guideline**: on https://forums.online-go.com/guidelines you will find community guidelines on forum etiquette. Summarised it all boils down to: the OGS forum is a place where you input is appreciated. We love the way you improve in your own words a discussion in a civilised and respectful way. So even when you disagree, do it in your most charming way. If you encounter problems on the forum, don't be shy and flag it. Keep the forum tidy.
