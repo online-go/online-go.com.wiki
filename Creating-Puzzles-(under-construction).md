@@ -1,4 +1,4 @@
-# Creating Puzzles
+# The first steps
 
 Click on "Puzzles" in the command line. you will find it between "Chat" and "Joseki".
 
@@ -30,10 +30,27 @@ If you click Private, your collection will be open for all the OGS players.
 If you want to create a new puzzle, click on "New puzzle". You will come to the pages where you actually create your puzzle.
 That page looks like this.
 
+
 <img width="590" alt="Schermafbeelding 2022-06-22 om 10 32 03" src="https://user-images.githubusercontent.com/69151168/174983049-f594c88b-6e9c-4884-b891-0b0adebb10bc.png">
+
+# Setting up a puzzle
 
 This is the page where you see a goban and where you can click on coordinates to enter the set up of your puzzle.
 First give the puzzle a name (Puzzle 1, etc.). If you don't you are stuck on this page and then you can't proceed to the Moves page, where you enter the solution.
+
+When you want to edit a puzzle you already entered in your collection, you arrive at this page.
+
+<img width="448" alt="Schermafbeelding 2022-06-23 om 14 04 46" src="https://user-images.githubusercontent.com/69151168/175294953-bea19a48-e97a-4fa3-8a16-dc07e101522a.png">
+
+Via the following navigation bar you can edit your puzzle.
+
+<img width="391" alt="Schermafbeelding 2022-06-23 om 14 08 23" src="https://user-images.githubusercontent.com/69151168/175295140-c65de972-c0c2-49cb-b9f7-55b97c303814.png">
+
+If you click on the pencil you will arrive on the next page, where you can alter things.
+
+<img width="430" alt="Schermafbeelding 2022-06-23 om 14 10 55" src="https://user-images.githubusercontent.com/69151168/175295603-c7cb1737-f92e-4b57-9a2e-16a64d58c762.png">
+
+
 
 The next steps are:
 - choose what kind of puzzle it is
@@ -48,6 +65,10 @@ The next steps are:
 
 <img width="103" alt="Schermafbeelding 2022-06-22 om 10 38 58" src="https://user-images.githubusercontent.com/69151168/174984579-956606c9-d38a-4190-92aa-4c8b722cd1a3.png">
 
+
+
+
+# Entering the solution
 
 
 
