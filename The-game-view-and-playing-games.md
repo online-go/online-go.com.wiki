@@ -161,7 +161,7 @@ When both players pass, the game enters the stone removal phase. The OGS system 
 * Clicking on stones marks contiguous groups 
 * Shift-clicking on stones or spaces will mark items one at a time.
 
-:exclamation: **Player are required to promptly select the correct score.**
+:exclamation: **Players are required to promptly select the correct score.**
 
 Please don't be the person who causes trouble by clicking stones alive or dead wrongly to see if you can trick your opponent into accepting a wrong score.  If you see this happening, click the "call moderator" button in the right side panel.
 
