@@ -49,7 +49,7 @@ If a challenge that would fully suit you is not avilable, **create your own** by
 * **Private** (when enabled only your opponent and our moderators will be able to observe the game. Even after the game is over it will remain inaccessible for others, unless you specifically invite them by the access settings from the dock panel)
 * **Ranked** (when disabled the game will not count towards player's rating - just for fun.) Note: Ranked games can't be private.
 * **Board Size** (select one of the "common" board sizes or define your own by selecting custom)
-* **Rules** (select what rule sets you want to play under. Most common is Japanese. For differences check here: https://senseis.xmp.net/?RulesOfGo)
+* **Rules** (select what rule sets you want to play under. Most common is Japanese. For differences check here: https://online-go.com/docs/go-rules-comparison-matrix and https://senseis.xmp.net/?RulesOfGo)
 * **Game Speed** (switch between Blitz, Live, or Correspondence speed.)
 * **Time Control** (for differences between game clocks check [here](#basic-time-controls-explained))
 * **Pause on weekends** _only available for correspondence games_ (the clock will be paused during weekends)
