@@ -79,6 +79,8 @@ Click the upper right avatar picture on any page. It brings up your notification
 # Learning the Rules of Go
 If you need to brush up on the rules of the game (and we encourage you to do so before you start playing) we have a short guide for you. Clicking the upper left OGS logo brings out a menu. Choose Learn to play Go. An interactive guide will walk you through the rest. Or click [here](https://online-go.com/learn-to-play-go).
 
+For more information on differences between rulesets, see [rules comparison matrix](https://online-go.com/docs/go-rules-comparison-matrix).
+
 # Your rating
 To be able to provide equally matched and exciting games, we calculate the players' rank with a system based on Glicko II formula (https://en.wikipedia.org/wiki/Glicko_rating_system, http://www.glicko.net/glicko/glicko2.pdf, [https://forums.online-go.com](https://forums.online-go.com/t/ogs-has-a-new-glicko-2-based-rating-system/13058?u=flovo)). When you start, your rank (next to your name) is displayed as "?" because the system has no information on your actual strength. This will quickly change if you play several ranked matches (usually about 5 are needed).
 
