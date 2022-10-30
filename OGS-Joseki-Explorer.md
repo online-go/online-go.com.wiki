@@ -122,6 +122,10 @@ If you have "Edit permissions" you will see the "Edit" button, which means you c
 
 Currently "Edit permissions" are granted by application - you can ask GreenAsJade or Anoek.   This "permission" step is to help us keep the dictionary well curated.
 
+More info on contributing to OGS Joseki Explorer can be found under 
+[Adding and Editing OGS Joseki](https://github.com/online-go/online-go.com/wiki/Adding-and-Editing-OGS-Joseki).
+
+
 
 
 
