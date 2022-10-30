@@ -3,11 +3,11 @@ Ladders Basics
 
 Ladders are a great way to find competitive matches on the site. They can be thought of as a “King of the Hill” ongoing tournament. Once you join a ladder you start at the very bottom and try to work your way to the top by challenging players above you. There are 3 site-wide ladders, one for each board size: 19x19, 13x13, and 9x9. All ladders are without handicap stones (even games) and have the same correspondence time control settings: [[Fischer|Finding-(starting)-a-game#basic-time-controls-explained]] with 3 day start time, 1 day increment and a max of 3 days. 
 
-To reach the Ladders page, select the link at the top of the screen highlighted in green here.
+Ladders are presented under the Play section:
 
-![Ladder link in top bar](https://files.readme.io/wrJPXRs9RiSzNjdJGH1f_Screen%20Shot%202014-11-15%20at%206.09.46%20PM.png)
+<img width="537" alt="Schermafbeelding 2022-10-30 om 18 54 01" src="https://user-images.githubusercontent.com/69151168/198893644-4704a2ca-a0ff-4504-8e96-34b6d7d68354.png">
 
-On the Ladders page, there is a condensed view of the three ladders.
+When clicking on Ladders a condensed view of the three ladders (19 x 19, 13 x 13 & 9 x 9) are shown.
 
 ![Ladder view](https://files.readme.io/8YPAXreSSQCstvGd3aIg_Screen%20Shot%202014-11-15%20at%206.13.42%20PM.png)
 
