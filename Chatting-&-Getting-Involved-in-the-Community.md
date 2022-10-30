@@ -55,6 +55,7 @@ To converse privately with only one particular player you have the option of pri
 
 # Forums
 Forums is the best place to discuss a particular topic for a longer time, talk about bugs or potential new features. Go to [forums.online-go.com](https://forums.online-go.com) or navigate there via the navbar or menu. You do not have to create a new account, as long as you are logged in on the game site just click log-in in the upper right corner and your account will automatically be linked. 
+For a more detailed information on how the OGS Forum functions, see [Forums](https://github.com/online-go/online-go.com/wiki/Forums) (in the right column).
 
 # Chat Related Problems
 Our website is visited by many users of different habits and from different cultures. Sometimes that can mean that you will not get along with everybody. Please try to be open-minded and tolerant. If you are not getting along with another user often times the best solution is to block them. By clicking on any username and selecting block you can prevent any user from sending you messages and our website will not display any of his/her chats to you. You can also block them from accepting your games. 
