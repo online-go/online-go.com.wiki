@@ -71,6 +71,8 @@ There are two parts to creating a puzzle. First the **Setup**- that is the initi
 6. **Black/white move mode** - Determines whether the player can place a stone anywhere on the board, or is limited only to the pre-programmed variations.
 7. **White/black move mode** - Determines whether the opponent is played by the computer (pre-programmed moves) or whether the player himself is expected to place even the opponent's stones.
 
+More info on creating puzzles can be found [here](https://github.com/online-go/online-go.com/wiki/Creating-Puzzles).
+
 ### Moves
 Create possible variations, just like you would in a review. Remember to mark the last move of a variation as "Correct" or "Wrong".
 Once you are happy with all the variations you click "Save" to publish your puzzle. (You can return later and edit again).
