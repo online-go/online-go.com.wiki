@@ -88,6 +88,8 @@ Further chat shortcuts are summarised on the OGS forums post [here](https://foru
 
 **ENTER**/**RETURN** – advance to next puzzle in set if the puzzle was answered correctly and the next button appears.
 
+**Right mouse click** - places stone of the opposite colour.
+
 ## In Joseki Explorer
 
 **Home** (**fn+left arrow** on mac)– reset explorer to empty board.
