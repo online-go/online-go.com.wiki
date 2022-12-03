@@ -109,6 +109,8 @@ Or if you want to add a variation that doesn't work: **Wrong Answer**.
 - please fill in as much info as possible. Especially Level, text (Black to play), etc. Puzzle solvers do appreciate it. Personally I appreciate it if _Black move mode=Automatic_. So that if you really are stuck you can get some help by pressing  _Hint_.
 - if you have questions about creating puzzles, feel free to PM me.
 
+# **Tips & tricks**
+- merging puzzle collection is not possible, but moving a puzzle to another collection - by (in the edit mode) saving it to the desired other collection - is possible (but only on an individual level).
 
 
 
