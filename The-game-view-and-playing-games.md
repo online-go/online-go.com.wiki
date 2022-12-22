@@ -72,11 +72,23 @@ When the game is paused, both players will see a **Resume** button which they ca
 <a name="chat"></a>Chatting with your opponent and spectators
 =============================================================
 
+There are three modes of chat during a game. You can change modes by clicking on the **Chat** button.
+
+1. Chat (these are visible to everyone - as long as you are one of the players).
+2. Malkovich (these are visible to everyone APART from your opponent, and will be revealed after the game).
+3. Personal (these are just for you, and will not be revealed to anyone).
+
+**Tip**: If you write goban coordinates in chat (for example C5 or d6), they are automatically linked to the corresponding position on the goban. If you hold your cursor over the coordinate in chat a triangle appears on that spot on the goban.
+
+### 1. Chat
+
 To talk to your opponent simply enter the message in the area where it says "**Say hi!**" and hit enter.
 
 Your message will appear in the chat area above.  It can be seen by your opponent and any spectators who may be watching the game.
 
 :exclamation: Note: In-game chat is permanently stored with the game.  This means that you can leave and return to the game without losing comments but please give as much thought to your comments as you do to your moves (perhaps more).
+
+### 2. Malkovich
 
 <a name="malkovich-chat"></a>If you click on the **Chat** button it will change color to green and read **Malkovich**. While in malkovich mode, your messages will be hidden from your opponent until the game ends. After the game ends you can read all malkovich messages your opponent has written and your opponent can read yours. Spectators can see your malkovich messages even in an ongoing game.  This includes any logged out person visiting the site, and includes your opponent if they choose to log out and look at your game.   This feature is intended for entertainment of spectators, not for really private notes.
 
@@ -84,7 +96,9 @@ Your message will appear in the chat area above.  It can be seen by your opponen
 
 If you are a spectator, your messages will be visible to other spectators but hidden from the players until the end of the game (at which point the players will be able to see your messages too). 
 
-**Tip**: If you write goban coordinates in chat (for example C5 or d6), they are automatically linked to the corresponding position on the goban. If you hold your cursor over the coordinate in chat a triangle appears on that spot on the goban.
+### 3. Personal
+
+These chats are just for you, and won't be revealed to anyone. 
 
 Analyze a game
 ==============
