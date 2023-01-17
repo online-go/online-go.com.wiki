@@ -1,7 +1,7 @@
 *This is a list of those little tricks that can help you navigate OGS a little more effectively.*
 # Keyboard Shortcuts
 ## Anywhere on OGS
-**Numpad 0** or **back-tick** (or § on some keyboards) – Open/close hamburger menu and focus search bar (except for in chat where it just types 0 or ` or § respectively).
+**Numpad 0** or **back-tick** (or § on some keyboards) – Focus search bar (except for in chat where it just types 0 or ` or § respectively).
 
 **SHIFT+backtick** or **ALT+backtick**  – Open/close notification menu (except for in chat where it just types eg ~ etc above backtick)
 
