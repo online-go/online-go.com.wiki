@@ -90,6 +90,14 @@ Your overall rank is only based off of the last 15 ranked non-annulled games, an
 
 Some correspondence games that end in a timeout will also be annulled. If you time out of a correspondence game, you will get the "Has recently timed out of a game" marker under your name. If you time out of subsequent correspondence games with the marker, they will be annulled, though they do not show as such. The marker is removed when one of your correspondence games is ended by resignation or scoring. This marker is buggy sometimes, though, so don't worry if it stays on when it shouldn't.
 
+# Deleting an account
+If you want to delete your account for whatever reason, go to **Profile**, **Settings** and choose **Account Settings**.
+You will see a red button at the bottom of the page, where you can delete your account.
+
+<img width="682" alt="Scherm­afbeelding 2023-01-19 om 08 54 38" src="https://user-images.githubusercontent.com/69151168/213385716-3646e603-1f37-4718-a606-66628b69d606.png">
+
+Deletion is permanent and unrecoverable.
+
 # Terms of Service
 For a full version of our ToS visit: https://online-go.com/docs/terms-of-service
 Short version is: Do not be intentionally disruptive of our nice little server. We like it here and do not condone any cheating, racism, vulgarities, threats, spam, and anything potentially harmful or illegal. We cannot guarantee that any records of your games or files will be here forever. 
