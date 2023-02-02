@@ -64,7 +64,7 @@ Click "Create Challenge" when all is set and wait for your game.
 # Challenging a Player (a Friend) Directly
 To issue a direct challenge you have to find the player first. Clicking the upper left OGS logo on any page brings up a menu. There is a search bar right below. Type until the player you are looking for is displayed. Click on his/her name and select challenge. This works anywhere on the site where you can see a player's name (in chat for example).
 
-A familiar challenge box will pop up. Set up your preferences just like before and click "Send Challenge"
+The challenge box will pop up. Set up your preferences and click "Send Challenge"
 
 ![Direct challenge](http://adamruzicka.cz/OGS/direct.gif)
 
