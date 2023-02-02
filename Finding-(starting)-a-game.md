@@ -27,7 +27,7 @@ and the meaning of the colors is as follows:
 
 
 ### Adjusting the Automatch
-If you are unhappy with the default settings, you can adjust the automatch by clicking the cog button in the upper right of the Automatch window
+You can adjust the automatch settings by clicking the cog button in the upper right of the Automatch window
 
 ![Automatch settings](http://adamruzicka.cz/OGS/adjustautomatch.jpg)
 
