@@ -144,18 +144,26 @@ Once you are done, click **Accept conditional moves** to save your changes.
 
 :bangbang: If your opponent makes a move the conditional move planer will close immediately without further notice.  
 
-# How To End A Game
+# How and when to end a game
 
-All players are required to either:
+If there are no sensible moves to play anymore (because the borders of the territories are closed) the moment has arrived to end the game. There are two ways to end a game:
 
 * Press the "resign" button if you have lost, or
 * Press "pass" and accept the correct score (see next section) when the game is over.
 
-:bangbang: It is not OK to just "leave" a game, by closing the browser tab or letting the game time out. It is also not OK to stall games in any way such as with pointless moves or endless resumptions of play.
+:bangbang: It is not OK to just "leave" a game, by closing the browser tab or letting the game time out. It is also not OK to stall games in any way such as with pointless moves or endless resumptions of play. If you do this, it forces your opponent to also wait.  Repeat: that is not OK.
+:bangbang: A player is never required to resign. If you think you have won, you need to pass.  If you can't pass yet, the game is not over yet.
 
-If you do this, it forces your opponent to also wait.  Repeat: that is not OK.
+Sometimes it is not clear to a player that a game is over. Especially unexperienced players have a tendency to go on and on even if they are many points behind. For experienced players it may be clear that the game is already over. Please be patient with those players; you were also a beginner once and no doubt there were games that you played on while there was no chance of winning whatsoever. 😄 
 
-:bangbang: A player is never required to resign.  If you think you have won, you need to pass.  If you can't pass yet, the game is not over.
+Over the years there have been many threads on the forums dealing with the question: **Should I play on or should I resign?**
+Just some points:
+* there is never an obligation to resign. If you are convinced that there is a reasonable chance of winning, you can play on.
+* sometimes there are players who try to convince you that you should resign. They have no right to so so. If it becomes irritating, you can report this to the moderators.
+* if you are in doubt, you can also ask your opponent if they have an objection to pursue the game.
+* in some games you can consult the score estimator to see where you stand. It you are (far) behind and don't see how to catch up, you can resign.
+* in deciding whether to continue or resign: trust your intuition.
+
 
 # Scoring (the stone removal phase)
 
