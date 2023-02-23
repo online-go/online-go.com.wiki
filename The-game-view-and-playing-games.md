@@ -152,18 +152,19 @@ If there are no sensible moves to play anymore (because the borders of the terri
 * Press "pass" and accept the correct score (see next section) when the game is over.
 
 :bangbang: It is not OK to just "leave" a game, by closing the browser tab or letting the game time out. It is also not OK to stall games in any way such as with pointless moves or endless resumptions of play. If you do this, it forces your opponent to also wait.  Repeat: that is not OK.
-:bangbang: A player is never required to resign. If you think you have won, you need to pass.  If you can't pass yet, the game is not over yet.
+A player is never required to resign. If you think you have won, you need to pass.  If you can't pass yet, the game is not over yet.
 
 Sometimes it is not clear to a player that a game is over. Especially unexperienced players have a tendency to go on and on even if they are many points behind. For experienced players it may be clear that the game is already over. Please be patient with those players; you were also a beginner once and no doubt there were games that you played on while there was no chance of winning whatsoever. 😄 
 
 Over the years there have been many threads on the forums dealing with the question: **Should I play on or should I resign?**
+There doesn't seem to be a clear consensus about it.
+
 Just some points:
 * there is never an obligation to resign. If you are convinced that there is a reasonable chance of winning, you can play on.
 * sometimes there are players who try to convince you that you should resign. They have no right to so so. If it becomes irritating, you can report this to the moderators.
 * if you are in doubt, you can also ask your opponent if they have an objection to pursue the game.
 * in some games you can consult the score estimator to see where you stand. It you are (far) behind and don't see how to catch up, you can resign.
 * in deciding whether to continue or resign: trust your intuition.
-
 
 # Scoring (the stone removal phase)
 
@@ -184,7 +185,7 @@ When all stones are marked correctly each player must click the "**Accept remove
 
 Once both players have accepted the result, the game concludes. If one of the players does not accept, nor offer differently marked position the current state is accepted after a period of time (depending on the time settings).
 
-:exclamation: Game scores are final
+:exclamation: Game scores are final.
 
 Once both players have accepted the outcome of a game, there is no way to alter the game state (not even the administrators have this capability), so...
 
@@ -194,7 +195,7 @@ The Auto-score button will reset the state to the original preliminary scoring. 
 
 If you and your opponent cannot agree on the status of some stones, or if you missed something, you can click the Cancel and resume game button to pick up where you left off and continue playing the game. Two consecutive passes will again bring you back to the stone removal phase.
 
-If the game cannot be resolved for whatever reason (e.g., if it is unclear whether a group is in seki), then pause the game by mutual consent and click the *Call moderator*  button on the side panel.
+If the game cannot be resolved for whatever reason (e.g., if it is unclear whether a group is in seki), then pause the game by mutual consent and click the *Call moderator* button on the side panel.
 
 
 # Additional Game Actions
