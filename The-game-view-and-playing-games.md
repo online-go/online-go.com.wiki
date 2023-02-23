@@ -156,7 +156,7 @@ A player is never required to resign. If you think you have won, you need to pas
 
 Sometimes it is not clear to a player that a game is over. Especially unexperienced players have a tendency to go on and on even if they are many points behind. For experienced players it may be clear that the game is already over. Please be patient with those players; you were also a beginner once and no doubt there were games that you played on while there was no chance of winning whatsoever. 😄 
 
-Over the years there have been many threads on the forums dealing with the question: **Should I play on or should I resign?**
+Over the years there have been many [threads](https://forums.online-go.com/t/go-etiquette-resignations/46837) on the forums dealing with the question: **Should I play on or should I resign?**
 There doesn't seem to be a clear consensus about it.
 
 Just some points:
