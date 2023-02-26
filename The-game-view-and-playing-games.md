@@ -164,7 +164,6 @@ Just some guidelines:
 * if you are in doubt, you can also ask your opponent if they have an objection to pursue the game.
 * in some games you can consult the score estimator to see where you stand. It you are (far) behind and don't see how to catch up, you can resign.
 * in deciding whether to continue or resign: trust your common sense and intuition.
-* under the japanese go etiquette, it is considered rude to resign during the yose (endgame moves) or to not resign before when the victory is very clear. Still OGS doesn’t require you to follow it.
 * for more info on resigning see [Sensei's Library](https://senseis.xmp.net/?HowToResign).
 
 # Scoring (the stone removal phase)
