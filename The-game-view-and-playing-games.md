@@ -151,14 +151,14 @@ If there are no sensible moves to play anymore (because the borders of the terri
 * Press the "resign" button if you have lost, or
 * Press "pass" and accept the correct score (see next section) when the game is over.
 
-It is considered rude to just "leave" a game (either by closing the browser tab or letting the game time out). It is also frowned upon to stall games (either with pointless moves or endless resumptions of play). If you do this, you force your opponent to wait.
+It is forbidden and rude to just "leave" a game (either by closing the browser tab or letting the game time out). It is also prohibited under OGS policy to stall games (either with pointless moves - such as infilling one’s own territory, playing a series of self-atari moves - or endless resumptions of play). If you do this, you force your opponent to wait.
 
 A player is never required to resign. If you think you have won, you need to pass.  If you can't pass yet, the game is not over yet. However sometimes it is not clear to a player that a game is over. Especially unexperienced players have a tendency to go on and on even if they are dozens of points behind. For experienced players it may be clear that the game is already over. Please be patient with those players; you were also a beginner once and no doubt there were games that you played on while there was no chance of winning whatsoever. 😄 
 
 Over the years there have been many [threads](https://forums.online-go.com/t/go-etiquette-resignations/46837) on the forums dealing with the question: **Should I play on or should I resign?**
 There doesn't seem to be a clear consensus about it.
 
-Just some points:
+Just some guidelines:
 * there is never an obligation to resign. If you are convinced that there is a reasonable chance of winning, you can play on.
 * sometimes there are players who try to convince you that you should resign. They have no right to so so. If it becomes irritating, you can report this to the moderators.
 * if you are in doubt, you can also ask your opponent if they have an objection to pursue the game.
