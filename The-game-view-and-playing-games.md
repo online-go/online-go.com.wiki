@@ -151,10 +151,9 @@ If there are no sensible moves to play anymore (because the borders of the terri
 * Press the "resign" button if you have lost, or
 * Press "pass" and accept the correct score (see next section) when the game is over.
 
-:bangbang: It is not OK to just "leave" a game, by closing the browser tab or letting the game time out. It is also not OK to stall games in any way such as with pointless moves or endless resumptions of play. If you do this, it forces your opponent to also wait.  Repeat: that is not OK.
-A player is never required to resign. If you think you have won, you need to pass.  If you can't pass yet, the game is not over yet.
+It is considered rude to just "leave" a game (either by closing the browser tab or letting the game time out). It is also frowned upon to stall games (either with pointless moves or endless resumptions of play). If you do this, you force your opponent to wait.
 
-Sometimes it is not clear to a player that a game is over. Especially unexperienced players have a tendency to go on and on even if they are many points behind. For experienced players it may be clear that the game is already over. Please be patient with those players; you were also a beginner once and no doubt there were games that you played on while there was no chance of winning whatsoever. 😄 
+A player is never required to resign. If you think you have won, you need to pass.  If you can't pass yet, the game is not over yet. However sometimes it is not clear to a player that a game is over. Especially unexperienced players have a tendency to go on and on even if they are dozens of points behind. For experienced players it may be clear that the game is already over. Please be patient with those players; you were also a beginner once and no doubt there were games that you played on while there was no chance of winning whatsoever. 😄 
 
 Over the years there have been many [threads](https://forums.online-go.com/t/go-etiquette-resignations/46837) on the forums dealing with the question: **Should I play on or should I resign?**
 There doesn't seem to be a clear consensus about it.
@@ -164,7 +163,9 @@ Just some points:
 * sometimes there are players who try to convince you that you should resign. They have no right to so so. If it becomes irritating, you can report this to the moderators.
 * if you are in doubt, you can also ask your opponent if they have an objection to pursue the game.
 * in some games you can consult the score estimator to see where you stand. It you are (far) behind and don't see how to catch up, you can resign.
-* in deciding whether to continue or resign: trust your intuition.
+* in deciding whether to continue or resign: trust your common sense and intuition.
+* under the japanese go etiquette, it is considered rude to resign during the yose (endgame moves) or to not resign before when the victory is very clear. Still OGS doesn’t require you to follow it.
+* for more info on resigning see [Sensei's Library](https://senseis.xmp.net/?HowToResign).
 
 # Scoring (the stone removal phase)
 
