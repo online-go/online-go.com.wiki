@@ -41,11 +41,15 @@ To share something in the currently selected room, just type into the form at th
 ![#f03c17]( https://via.placeholder.com/15/005500/005500?Text=+) Green is for recognised professional players.<br>
 ![#f03c18]( https://via.placeholder.com/15/A020F0/A020F0?Text=+) Purple is reserved for site moderators and administrators.
 
-The right column lists the users currently connected to the active room. The right column lists the users currently connected to the active room (public chat) or all group members currently online (group chat). Whenever you add chat to group chat, all group members will receive a chat notification at the speech bubble in the taskbar. When you click on the speech bubble, the group chat page will open and the notifications will be cleared.
- 
-If you are a member of more than one group and chat has been added to the chat for more than one of those groups, the cumulative total number of messages will show at the speech bubble and when you click on it, a display will open with a line for each group and the number of chat messages added to each. Clicking on one of the group lines will clear chat notifications for that group and you will be delivered to the relevant group’s chat page.
+The right column lists the users currently connected to the active room (public chat) or all group members currently online (group chat). 
 
-You do not get chat notifications from public chat channels, but when you open the chat for a public channel the display on the left-hand side of the screen will highlight in blue any chat channels to which you are connected** and to which messages have been added since your last visit, together with a number showing how many. (Note:- on mobile, to get this display, you need to tap the small hamburger to the left of the channel name near the top of the screen.)
+Whenever you add chat to group chat, all group members will receive a chat notification at the speech bubble in the taskbar. When you click on the speech bubble, the group chat page will open and the notifications will be cleared.
+ 
+If you are a member of more than one group and chat has been added to the chat for more than one of those groups, the cumulative total number of messages will show at the speech bubble and when you click on it, a display will open with a line for each group and the number of chat messages added to each. 
+
+Clicking on one of the group lines will clear chat notifications for that group and you will be delivered to the relevant group’s chat page.
+
+You do not get chat notifications from public chat channels, but when you open the chat for a public channel the display on the left-hand side of the screen will highlight in blue any chat channels to which you are connected and to which messages have been added since your last visit, together with a number showing how many. (Note:- on mobile, to get this display, you need to tap the small hamburger to the left of the channel name near the top of the screen.)
 
 # Game Chat
 Game chat is a chat that is linked to a specific game and visible only to players playing or watching that particular game. To learn more see the article under playing games. [(here)](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games#chatting-with-your-opponent-and-spectators)
