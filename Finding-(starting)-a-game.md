@@ -53,7 +53,7 @@ If a challenge that would fully suit you is not avilable, **create your own** by
 * **Game Speed** (switch between Blitz, Live, or Correspondence speed.)
 * **Time Control** (for differences between game clocks check [here](#basic-time-controls-explained))
 * **Pause on weekends** _only available for correspondence games_ (the clock will be paused during weekends)
-* **Handicap** (enable automatic or adjust the number of handicap stones)
+* **[Handicap](https://github.com/online-go/online-go.com/wiki/Automatic-handicap-calculations)** (enable automatic or adjust the number of handicap stones)
 * **Komi** (komi is the compensation for white having the second move. You can set custom amount - _only in unranked games_)
 * **Your Color** (random will pick on random, Automatic assigns white to the stronger player or chose black or white directly)
 * **Disable Analysis** (when checked you and your opponent will be unable to test variations with Analysis mode until the game is over. This also disables conditional moves in correspondence games)
@@ -77,6 +77,8 @@ Undoing a move via an undo button usually is not possible (because there is no s
 ![Bot](http://adamruzicka.cz/OGS/Challengeabot.jpg)
 
 :exclamation: Certain bots only accept a limited variety of settings. If your game is getting rejected try looking into the bots profile by searching its name to see what sort of challenges the bot accepts.
+
+:exclamation: Bots (artificial intelligence) are not allowed to participate in tournaments (with the exception of _bot only_ tournaments).
 
 # Basic Time Controls Explained
 For more detailed explanation see here: https://senseis.xmp.net/?TimeSystems
