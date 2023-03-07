@@ -59,7 +59,10 @@ If a challenge that would fully suit you is not avilable, **create your own** by
 * **Disable Analysis** (when checked you and your opponent will be unable to test variations with Analysis mode until the game is over. This also disables conditional moves in correspondence games)
 * **Restrict Rank** (when checked you can choose the range of ranks that may accept your game.  "Minimum Ranking" refers to the weakest allowed rank and "Maximum Ranking", the strongest.)  Note: If you don't restrict rank, a limit of +-9 still applies for ranked games.
 
-Click "Create Challenge" when all is set and wait for your game.
+Click "Create Challenge" when all is set and wait for your game. The following intermediate screen will appear and after that, if your challenge is accepted, a go board will be shown.
+
+<img width="744" alt="Scherm­afbeelding 2023-03-07 om 18 33 45" src="https://user-images.githubusercontent.com/69151168/223503785-ac13ca3a-14ae-4f2d-ae8b-21c73bdf9391.png">
+
 
 # Challenging a Player (a Friend) Directly
 To issue a direct challenge you have to find the player first. Clicking the upper left OGS logo on any page brings up a menu. There is a search bar right below. Type until the player you are looking for is displayed. Click on his/her name and select challenge. This works anywhere on the site where you can see a player's name (in chat for example).
