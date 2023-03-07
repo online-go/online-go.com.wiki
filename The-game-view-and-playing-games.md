@@ -197,17 +197,18 @@ If you and your opponent cannot agree on the status of some stones, or if you mi
 
 If the game cannot be resolved for whatever reason (e.g., if it is unclear whether a group is in seki), then pause the game by mutual consent and click the *Call moderator* button on the side panel.
 
-
 # Additional Game Actions
 On the right of the game view is a column of buttons. If you move the cursor over the dock expands.
 
 ![Dock](http://adamruzicka.cz/OGS/dock.gif)
 
-From top to bottom you can do the actions by clicking the corresponding buttons:
+From top to bottom you can do the actions by clicking the corresponding buttons.
 
 ### Tournament/Ladder 
 _This button is only available if the game is part of a tournament or ladder._ Clicking this button brings you to the tournament/ladder page the game belongs to.
 [More about tournaments here.](https://github.com/online-go/online-go.com/wiki/Tournaments)
+
+<img width="170" alt="Scherm­afbeelding 2023-03-07 om 18 14 14" src="https://user-images.githubusercontent.com/69151168/223498330-733da40d-176a-4537-9641-16ffd4e39661.png">
 
 ### Sound Volume
 Here you can adjust the volume of the sounds (stone tick and countdown voice).
@@ -258,6 +259,8 @@ See also paragraph **Pausing and resuming a game**.
 If you create a review, a copy of this game will be created and linked to this game. A review allows you to store comments and variations along the game tree. 
 [More about review here.](https://github.com/online-go/online-go.com/wiki/Reviews-&-Demos-&-Puzzles)
 
+<img width="178" alt="Scherm­afbeelding 2023-03-07 om 18 14 38" src="https://user-images.githubusercontent.com/69151168/223498627-065e73c5-f245-42ac-8041-44a55fcb59fa.png">
+
 ### Estimate score
 Clicking this button gives an estimate (**and estimate only**) of the current score. The estimate uses partly random playouts so you can click the button again for a possibly slightly different estimate. The estimator always counts under Chinese rules which usually yields the same result to other rulesets, but can differ under special circumstances.
 
@@ -280,3 +283,5 @@ SGF files (smart game files, which many Go programs can use to load a game) can 
 
 The SGF will contain all of the moves made throughout the game along with the chat log.
 For further information on SGF and software, consult https://senseis.xmp.net/?SGF
+
+Sometimes SGFs can not be downloaded. This can be caused by (one of the) players using some weird encoding (which has probably something to do with encoding of Japanese characters). If the weird encodings are removed from the SGF they can often be downloaded after all.
