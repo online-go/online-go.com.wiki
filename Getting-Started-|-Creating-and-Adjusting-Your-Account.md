@@ -118,7 +118,9 @@ In general deviation refers to the departing of a accepted set of behaviour. In 
 **Interpreting this tool's values**
 
 • The higher the rating, the stronger the player. Sofiam's rating is 1655 and Atorrante's is 1423. Sofian is a better player than Atorrante (which is illustrated by their rank: 3.5 kyu versus 7.0 kyu.
+
 •  Sofiam's deviation (249) is almost 4 times as high as Atorrante's (63). Sofiam is more unpredictable in her playing results than Atorrante.
+
 •  Winning and losing games will influence a player's rating. However the amount of the rate change depends on your opponent's strength.
 If you surprisingly win against a much stronger player your rank will rise significantly. But if you as is to be expected lose, your rank decrease will only be marginal.
 
