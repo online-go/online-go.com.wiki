@@ -116,6 +116,7 @@ To be able to comprehend this some explanation of the terms is in order.
 In general deviation refers to the departing of a accepted set of behaviour. In statistics, deviation is a measure of difference between the observed value of a variable and some other value, often that variable's mean. Volatility refers to liability to change rapidly and unpredictably.
 
 **Interpreting this tool's values**
+
 • The higher the rating, the stronger the player. Sofiam's rating is 1655 and Atorrante's is 1423. Sofian is a better player than Atorrante (which is illustrated by their rank: 3.5 kyu versus 7.0 kyu.
 •  Sofiam's deviation (249) is almost 4 times as high as Atorrante's (63). Sofiam is more unpredictable in her playing results than Atorrante.
 •  Winning and losing games will influence a player's rating. However the amount of the rate change depends on your opponent's strength.
