@@ -90,6 +90,38 @@ Your overall rank is only based off of the last 15 ranked non-annulled games, an
 
 Some correspondence games that end in a timeout will also be annulled. If you time out of a correspondence game, you will get the "Has recently timed out of a game" marker under your name. If you time out of subsequent correspondence games with the marker, they will be annulled, though they do not show as such. The marker is removed when one of your correspondence games is ended by resignation or scoring. This marker is buggy sometimes, though, so don't worry if it stays on when it shouldn't.
 
+# Rating calculator
+
+<img width="423" alt="Scherm­afbeelding 2023-03-08 om 12 40 49" src="https://user-images.githubusercontent.com/69151168/223704751-436d79f4-695b-4064-8cc8-d0a9af57b26b.png">
+
+This tool enables you to predict the rating change of players who have played a game together. When you click the link, you will come on a page with a lot of statistical measures and where you actually are playing against yourself.
+
+<img width="735" alt="Scherm­afbeelding 2023-03-08 om 12 45 05" src="https://user-images.githubusercontent.com/69151168/223705810-021ffc92-ef16-4eb0-bc89-3d80a69d1c66.png">
+
+The fields Player, Rating, Deviation, Volatility and Handicap are free fields, where you can enter other data.
+If I consider Atorrante's games against Sofiam this page looks like:
+
+<img width="541" alt="Scherm­afbeelding 2023-03-08 om 12 55 11" src="https://user-images.githubusercontent.com/69151168/223707052-7bd11ade-3c1e-4598-a34b-2fa4d2a61128.png">
+
+To be able to comprehend this some explanation of the terms is in order.
+
+* **Player**:  enter the names of the players that you want to compare
+* **Rating**:  automatically supplied, but it can be changed
+* **Deviation**:  automatically supplied, but it can be changed
+* **Volatility**:  automatically supplied, but it can be changed
+* **Handicap**:  automatically set at zero, but it can be changed
+
+**Deviation & volatility**
+
+In general deviation refers to the departing of a accepted set of behaviour. In statistics, deviation is a measure of difference between the observed value of a variable and some other value, often that variable's mean. Volatility refers to liability to change rapidly and unpredictably.
+
+**Interpreting this tool's values**
+• The higher the rating, the stronger the player. Sofiam's rating is 1655 and Atorrante's is 1423. Sofian is a better player than Atorrante (which is illustrated by their rank: 3.5 kyu versus 7.0 kyu.
+•  Sofiam's deviation (249) is almost 4 times as high as Atorrante's (63). Sofiam is more unpredictable in her playing results than Atorrante.
+•  Winning and losing games will influence a player's rating. However the amount of the rate change depends on your opponent's strength.
+If you surprisingly win against a much stronger player your rank will rise significantly. But if you as is to be expected lose, your rank decrease will only be marginal.
+
+
 # Deleting an account
 If you want to delete your account for whatever reason, go to **Profile**, **Settings** and choose **Account Settings**.
 You will see a red button at the bottom of the page, where you can delete your account.
