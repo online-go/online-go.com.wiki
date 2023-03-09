@@ -29,7 +29,13 @@ A demo board is very similar to review, with the difference that there is no mai
 
 To create a demo board click the upper left OGS logo and press "Demo Board" A window similar to "challenge" will pop up, where you can specify the settings and name the players and chose their rank. After you confirm the settings a new page will open with the very same review tools you already know.
 
-To delete a demo board, click on Game Information. At the bottom of the page there is a delete button.
+To delete a demo board, click on Game Information. At the bottom of the page there is a orange delete button.
+
+<img width="538" alt="Scherm­afbeelding 2023-03-09 om 19 06 20" src="https://user-images.githubusercontent.com/69151168/224116559-f882dc89-21a3-4472-b6b7-1684a9954c0e.png">
+
+To avoid confusion: the Game Information of the Demo Board is NOT identical with the Game Information in the play mode.
+
+
 
 # Puzzles
 _Puzzles are short "self-contained" problems where you solve a given situation usually without the regard for the rest of the board (like life & death of a particular group, tesuji, best endgame...)_
