@@ -52,3 +52,17 @@ Timing out in a Ladder
 If you time out in a ladder game, you will be automatically removed from the ladder. Any other ladder games you are playing will continue as normal games. If you wish to rejoin the ladder, you must do so from the bottom.
 
 However, a reprieve is offered. If you rejoin the ladder and then win a challenge you were previously playing, then you will jump up to the new position.
+
+More about ladders
+==================
+
+- The ladder itself is a bookkeeping tool. The games are separate from the ladder list and located where all the other games are: in Game space, with its own addresses. The results in the ladder also influence your ranking.
+
+- All games in a ladder are correspondence games. 
+
+
+
+
+
+
+
