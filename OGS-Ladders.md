@@ -24,7 +24,7 @@ You can join any of the site ladders by clicking on the "Join" button underneath
 Who can you challenge in a ladder?
 ==================================
 
-Anyone who has a fancy to play correspondence games, with rules and time setting as mentioned above, can join a ladder. If you do, you will start at the bottom of the ladder. You can challenge someone by clicking on their username.
+Anyone who has a fancy to play [correspondence games](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#automatch-quick-match-finder), with rules and time setting as mentioned above, can join a ladder. If you do, you will start at the bottom of the ladder. You can challenge someone by clicking on their username.
 
 You can challenge players higher than you on the ladder, subject to the following limits:
 * 10 positions higher than you: you can challenge anyone up to 10 positions above you.
