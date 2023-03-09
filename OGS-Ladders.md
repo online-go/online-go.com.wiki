@@ -27,8 +27,8 @@ Who can you challenge in a ladder?
 Anyone who has a fancy to play correspondence games, with rules and time setting as mentioned above, can join a ladder. If you do, you will start at the bottom of the ladder. You can challenge someone by clicking on their username.
 
 You can challenge players higher than you on the ladder, subject to the following limits:
-* 10 positions higher than you
-* 40% of the players above your position (e.g. if you are 100th, you could challenge the player in 60th place on the ladder)
+* 10 positions higher than you: you can challenge anyone up to 10 positions above you.
+* 40% of the players above your position (e.g. if you are 100th, you could challenge the player in 60th place on the ladder). Players on positions out of your reach (in faded grey mode) can't be challenged.
 * 5 positions lower than where you would be if the ladder was sorted by rating (e.g. if you are the 7th highest-rated player in the ladder, you could challenge for 12th place, even though you are at the bottom of the ladder.)
 
 Players have a limited number of incoming challenges at a time. You cannot challenge someone if they have already have been challenged by too many other players.
@@ -36,9 +36,8 @@ Players have a limited number of incoming challenges at a time. You cannot chall
 * 6th to 10th place: 4 incoming challenges max
 * 11th place and below: 3 incoming challenges max
 
-You cannot challenge someone again within 7 days of finishing your last game against them.
-
-You may only have one active challenge per opponent.
+In order to keep the ladder dynamic and the competitive spirit alive, you are not allowed to challenge someone again within 7 days of finishing your last game against them. This is to prevent that ladder players "cluster together" ad block the ladder rotation..
+Therefor you also may have only one active challenge per opponent.
 
 
 What happens when you challenge someone in a ladder?
@@ -52,6 +51,7 @@ Withdrawing from a Ladder
 
 Withdrawing from a ladder will not automatically resign you from any ladder games you are playing. If a person you were playing withdraws from the ladder, then your game becomes a normal game and will not count towards ladder position.
 
+If you do want to have a pause in your ladder activities but do not want to withdraw from it, you can consider putting on vacation mode (profile settings).
 
 Timing out in a Ladder
 ======================
