@@ -7,11 +7,13 @@ It is good to realise that the ladder itself is only a bookkeeping tool. The gam
 
 Ladders are presented under the Play section:
 
-<img width="537" alt="Schermafbeelding 2022-10-30 om 18 54 01" src="https://user-images.githubusercontent.com/69151168/198893644-4704a2ca-a0ff-4504-8e96-34b6d7d68354.png">(experimental navigation)
+<img width="537" alt="Schermafbeelding 2022-10-30 om 18 54 01" src="https://user-images.githubusercontent.com/69151168/198893644-4704a2ca-a0ff-4504-8e96-34b6d7d68354.png">
+(experimental navigation)
 
 When clicking on Ladders a condensed view of the three ladders (19 x 19, 13 x 13 & 9 x 9) are shown.
 
-![Ladder view](https://files.readme.io/8YPAXreSSQCstvGd3aIg_Screen%20Shot%202014-11-15%20at%206.13.42%20PM.png)(normal navigation)
+![Ladder view](https://files.readme.io/8YPAXreSSQCstvGd3aIg_Screen%20Shot%202014-11-15%20at%206.13.42%20PM.png)
+(normal navigation)
 
 You can join any of the site ladders by clicking on the "Join" button underneath the ladder you want to join.
 
@@ -19,7 +21,7 @@ You can join any of the site ladders by clicking on the "Join" button underneath
 Who can you challenge in a ladder?
 ==================================
 
-Once you have joined a ladder, you will start at the bottom of the ladder. You can challenge someone by clicking on their username.
+Anyone who has a fancy to play correspondence games, with rules and time setting as mentioned above, can join a ladder. If you do, you will start at the bottom of the ladder. You can challenge someone by clicking on their username.
 
 You can challenge players higher than you on the ladder, subject to the following limits:
 * 10 positions higher than you
