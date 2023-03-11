@@ -15,6 +15,8 @@ There are three main areas where you can tweak your account. **Preferences** (fo
 ## Preferences
 You can manage most of your account behaviour in the preferences. Clicking the upper left OGS logo opens a menu. Scroll down and choose "Settings" (or go to https://online-go.com/user/settings)
 
+<img width="252" alt="Scherm­afbeelding 2023-03-11 om 17 27 24" src="https://user-images.githubusercontent.com/69151168/224496051-3717128c-4b95-4cd3-bf98-a163d5fc5863.png">
+
 In the left column  you can adjust:
 ### General Settings
 * **Language** of the interface (By default your browser language is chosen)
@@ -82,6 +84,7 @@ If you need to brush up on the rules of the game (and we encourage you to do so 
 For more information on differences between rulesets, see [rules comparison matrix](https://online-go.com/docs/go-rules-comparison-matrix).
 
 # Your rating
+
 To be able to provide equally matched and exciting games, we calculate the players' rank with a system based on Glicko II formula (https://en.wikipedia.org/wiki/Glicko_rating_system, http://www.glicko.net/glicko/glicko2.pdf, [https://forums.online-go.com](https://forums.online-go.com/t/ogs-has-a-new-glicko-2-based-rating-system/13058?u=flovo)). When you start, your rank (next to your name) is displayed as "?" because the system has no information on your actual strength. This will quickly change if you play several ranked matches (usually about 5 are needed).
 
 Although we calculate the rating in "Glicko points", for easier orientation the rank next to your name is converted to traditional kyu/dan. Kyu (a student rank) starts on 25k and as you get better you will eventually climb to 1k (which is the highest kyu rank). If you surpass this you will become a Dan (a master rank) and starting from 1d will grow up to a maximum of 9d.
@@ -117,12 +120,14 @@ In general deviation refers to the departing of a accepted set of behaviour. In 
 
 **Interpreting this tool's values**
 
-• The higher the rating, the stronger the player. Sofiam's rating is 1655 and Atorrante's is 1423. Sofian is a better player than Atorrante (which is illustrated by their rank: 3.5 kyu versus 7.0 kyu.
+• The higher the rating, the stronger the player. Sofiam's rating is 1655 and Atorrante's is 1423. 
+The chance that Sofiam will win a game against Atorrante is much bigger than vice versa. This is illustrated by their rank: 3.5 kyu versus 7.0 kyu.
 
-•  Sofiam's deviation (249) is almost 4 times as high as Atorrante's (63). Sofiam is more unpredictable in her playing results than Atorrante.
+•  How much bigger is now the question. Sofiam's deviation (249) is almost 4 times as high as Atorrante's (63). There is four times as much chance that Sofiam is stronger than Atorrante than the other way around.
 
-•  Winning and losing games will influence a player's rating. However the amount of the rate change depends on your opponent's strength.
-If you surprisingly win against a much stronger player your rank will rise significantly. But if you as is to be expected lose, your rank decrease will only be marginal.
+• The rank predicts the strength of a player at a certain moment. The deviation gives how accurate this prediction is. People who are new or do not play consistently at one strength, have high deviation. 
+
+•  Winning and losing games will influence a player's rating. However the amount of the rate change depends on your opponent's strength. If you surprisingly win against a much stronger player your rank will rise significantly. But if you as is to be expected lose, your rank decrease will only be marginal.
 
 
 # Deleting an account
