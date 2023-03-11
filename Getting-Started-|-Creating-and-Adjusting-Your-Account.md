@@ -85,7 +85,14 @@ For more information on differences between rulesets, see [rules comparison matr
 
 # Your rating
 
-To be able to provide equally matched and exciting games, we calculate the players' rank with a system based on Glicko II formula (https://en.wikipedia.org/wiki/Glicko_rating_system, http://www.glicko.net/glicko/glicko2.pdf, [https://forums.online-go.com](https://forums.online-go.com/t/ogs-has-a-new-glicko-2-based-rating-system/13058?u=flovo)). When you start, your rank (next to your name) is displayed as "?" because the system has no information on your actual strength. This will quickly change if you play several ranked matches (usually about 5 are needed).
+To be able to provide equally matched and exciting games, we calculate the players' rank with a system based on Glicko 2 formula. 
+
+For more statistical info on Glicko 2 we refer to:
+* https://en.wikipedia.org/wiki/Glicko_rating_system
+* http://www.glicko.net/glicko/glicko2.pdf
+* https://forums.online-go.com](https://forums.online-go.com/t/ogs-has-a-new-glicko-2-based-rating-system/13058?u=flovo
+
+When you start on OGS, your rank (next to your name) is displayed as "?" because the system has no information on your actual strength. This will quickly change if you play several ranked matches (usually about 5 are needed).
 
 Although we calculate the rating in "Glicko points", for easier orientation the rank next to your name is converted to traditional kyu/dan. Kyu (a student rank) starts on 25k and as you get better you will eventually climb to 1k (which is the highest kyu rank). If you surpass this you will become a Dan (a master rank) and starting from 1d will grow up to a maximum of 9d.
 
