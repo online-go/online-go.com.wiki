@@ -28,7 +28,7 @@ Both live and correspondence can be independently set to 'single click', 'double
 Passing
 -------
 
-There comes a moment in a game when you run out of useful moves. The only option left is either to play a stone in the opponents territory or to play a stone in their own territory. In both cases there is no benefit to the move and it may even lose the player one point. In this situation the the best move is to pass instead of placing a stone. When both players pass, this signals the end of the game and the players enter the [stone removal phase](#stone-removal-phase).
+There comes a moment in a game when you run out of useful moves. The only option left is either to play a stone in the opponents territory or to play a stone in their own territory. In both cases there is no benefit to the move and it may even lose the player one point. In this situation the the best move is to pass instead of placing a stone. When both players pass, this signals the end of the game and the players enter the [stone removal phase](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games#scoring-the-stone-removal-phase).
 
 To pass, click the **Pass** button, as seen on the above.
 
