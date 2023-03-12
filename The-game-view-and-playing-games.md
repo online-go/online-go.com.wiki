@@ -172,14 +172,17 @@ When both players pass, the game enters the stone removal phase. The OGS system 
 
 _Intermezzo: counting_
 
-When you play go in a non digital context (in real life), you will have to do the scoring yourself by counting the territories and the prisoners of both sides. Under Japanese rules, a player’s score can be computed as either:
+When you play go in a non digital context (in real life), you will have to do the scoring yourself by counting the territories and the prisoners of both sides. 
+
+Under **Japanese rules**, a player’s score can be computed as either:
 - their territory plus their opponent’s dead/captured stones, OR
 - their territory minus their own dead/captured stones.
-Under Chinese rules, each player’s score can be computed as either:
+
+Under **Chinese rules**, each player’s score can be computed as either:
 - their territory plus their own living stones, OR
 - their territory minus their own dead/captured stones, if pass stones are used.
 
-Back to the digital scoring on OGS. Sometimes the system marks the status of groups incorrectly.  This can be due to seki or hanging connections. The players should toggle the status of stones/territory by clicking on them. For example, stones and territory that you have captured will be marked as yours, **or if the system has marked some of your stones as dead, when they are really in seki, you can reverse that marking. 
+Back to the digital scoring on OGS. Sometimes the system marks the status of groups incorrectly.  This can be due to seki or hanging connections. The players should toggle the status of stones/territory by clicking on them. For example, stones and territory that you have captured will be marked as yours, or if the system has marked some of your stones as dead, when they are actually in seki, you can reverse that marking. 
 
 * Clicking on stones marks contiguous groups 
 * Shift-clicking on stones or spaces will mark items one at a time.
@@ -196,9 +199,7 @@ Once both players have accepted the result, the game concludes. If one of the pl
 
 :exclamation: Game scores are final.
 
-Once both players have accepted the outcome of a game, there is no way to alter the game state (not even the administrators have this capability), so...
-
-:exclamation: ... double check that everything looks right before you accept!
+Once both players have accepted the outcome of a game, there is no way to alter the game state (not even the administrators have this capability), so **double check that everything looks right before you accept!**
 
 The Auto-score button will reset the state to the original preliminary scoring. It can be used in case a mistake is made during the process of correcting the score.
 
