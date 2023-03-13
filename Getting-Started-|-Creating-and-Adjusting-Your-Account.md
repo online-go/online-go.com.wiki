@@ -59,6 +59,7 @@ You can manage how your account looks in the profile preferences. Clicking the u
 
 ### Profile Details
 You can adjust your picture, name/nickname, flag, and short bio about yourself by clicking "Edit" under the default avatar picture. Do not forget to save your changes by clicking "Save" on the same spot after you are done.
+For even more advanced profile formatting tricks (fonts, embedding, etc.) click [here](https://forums.online-go.com/t/ogs-profile-formatting-some-useful-tips/31336). 
 
 ### Ratings
 Next to your profile avatar you can see your **Rating**. 
