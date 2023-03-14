@@ -54,6 +54,13 @@ When enabled - all your correspondence games will be paused. (You get +1 day of 
 Here you can add or change and e-mail address or re-send a validation e-mail to enable chat. 
 You can also change a password by typing a new one twice. You will then have to re-enter your old password for confirmation.
 
+### Blocked players 
+Sometimes you encounter a player you don't ever want play against anymore. Clicking on their avatar shows you a pop up. Click on Block Player and select the options.
+
+<img width="279" alt="Scherm­afbeelding 2023-03-14 om 13 29 14" src="https://user-images.githubusercontent.com/69151168/225001296-6b6a1b2e-b573-41b7-8662-93868c7c804e.png">
+
+Blocking only protects your open challenges not tournaments.
+
 ## Profile
 You can manage how your account looks in the profile preferences. Clicking the upper left OGS logo opens a menu. Choose "Profile" or use the shortcut from the upmost navbar.
 
