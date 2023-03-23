@@ -63,6 +63,31 @@ Click "Create Challenge" when all is set and wait for your game. The following i
 
 <img width="744" alt="Scherm­afbeelding 2023-03-07 om 18 33 45" src="https://user-images.githubusercontent.com/69151168/223503785-ac13ca3a-14ae-4f2d-ae8b-21c73bdf9391.png">
 
+# Accepting a challenge
+
+You can also accept challenges set by others. If you click `Accept` (see the diagram below), a game will start.
+
+<img width="1019" alt="Scherm­afbeelding 2023-03-23 om 11 59 37" src="https://user-images.githubusercontent.com/69151168/227184445-72ec8d08-842f-4f8c-ad2e-cc7298008668.png">
+
+
+By (un)clicking the boxes in the top rectangular, you can customise the challenges that you want to have shown to you.
+
+Sometimes challenges come with a warning.
+
+<img width="764" alt="Scherm­afbeelding 2023-03-23 om 12 10 01" src="https://user-images.githubusercontent.com/69151168/227185958-333b8c7e-6613-449b-a570-8cc2d284e477.png">
+
+If you hover over the `orange triangle`, the warning is shown to you.
+
+<img width="741" alt="Scherm­afbeelding 2023-03-23 om 12 09 48" src="https://user-images.githubusercontent.com/69151168/227185950-a599aa2c-7646-45b7-a90f-96af1ee8bbc3.png">
+
+The warnings can be:
+- unusual time setting
+- handicap=*
+- unusual komi
+
+If you set a challenge yourself your game will appear at the bottom of the list with a red `Remove` button in front of it. So if you change your mind in time, you can withdraw your challenge.
+
+<img width="1006" alt="Scherm­afbeelding 2023-03-23 om 12 18 37" src="https://user-images.githubusercontent.com/69151168/227188019-b44385b1-39e8-49b1-9ca3-3a0d608c0194.png">
 
 # Challenging a Player (a Friend) Directly
 To issue a direct challenge you have to find the player first. Clicking the upper left OGS logo on any page brings up a menu. There is a search bar right below. Type until the player you are looking for is displayed. Click on his/her name and select challenge. This works anywhere on the site where you can see a player's name (in chat for example).
