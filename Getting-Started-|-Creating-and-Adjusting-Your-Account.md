@@ -61,15 +61,13 @@ Sometimes you encounter a player you don't ever want play against anymore. Click
 
 ## Profile
 Click on your name on the home page to get to your Profile.
-
-### Profile Details
 You can adjust your picture, name/nickname, flag, and short bio about yourself by clicking "Edit" under the default avatar picture. Do not forget to save your changes by clicking "Save" on the same spot after you are done.
 
 ### Ratings
 Next to your profile avatar you can see your **Rating**. 
 
-By default your rating is unknown - called "provisional" - and will only become visible after you have played some ranked games (usually about 5 are needed for a decent estimate). We provide ratings for different board sizes and time-settings, but for the purposes of matchmaking the overall rank is always used. The rating consists of two numbers - the first number is your rating points (the bigger the better) the second number is "give or take" i.e. your possible deviation from the first number (the more confident the system is about your rank the lower this number will be). Your rating will be displayed as "?" if your rating deviation is greater than 160.
-
+By default your rating is unknown (that is called "provisional") and will only become visible after you have played some ranked games (usually about 6 games are needed for a decent estimate). We provide ratings for different board sizes and timesettings, but for the purposes of matchmaking the overall rank is always used. The rating consists of two numbers.
+When the toggle mode is on, the first number is your rating points (the bigger the better) and the second number is "give or take" (i.e. your possible deviation from the first number). The more confident the system is about your rank the lower this number will be). Your rank will be displayed as "?" if your rating deviation is greater than 160.
 Below these numbers is a graph of your past progress (blank until you play some games). You can "zoom-in" by dragging across a desired time period on the timeline.
 
 
@@ -98,26 +96,25 @@ For more statistical info on Glicko 2, please see the following references::
 
 When you start on OGS, your rank (next to your name) is displayed as "?" because the system has no information on your actual strength. This will quickly change if you play several ranked matches (usually about 5 are needed).
 
-Although we calculate the rating in "Glicko points," the rank next to your name is converted to traditional kyu/dan. Kyu (a student rank) starts on 25k and as you get better you will eventually climb to 1k (which is the highest kyu rank). If you surpass this you will become a Dan (a master rank) and starting from 1d will grow up to a maximum of 9d.
+Although we calculate the rating in "Glicko points," the rank next to your name is converted to traditional kyu/dan system. Kyu (a student rank) starts at 25k. As you get better you will eventually climb to 1k (which is the highest kyu rank). If you surpass this you will become a dan (a master rank) and starting from 1d will grow up to a maximum of 9d.
 
-Your overall rank is only based off of the last 15 ranked non-annulled games, and your rank before it. Due to this, your rank can sometimes go down after you win, if another win goes outside of the 15-game window. This may be annoying at first, but it is normal. The other ratings on your Profile page do not affect your overall rating, which is the only one used. Some games may be annulled, if the game ends before move 6, or if a moderator decides so. These will not count towards your rank, and the system will pretend they don't exist.
+The other ratings on your Profile page do not affect your overall rating, which is the only one used. Some games may be annulled, if the game ends before move 6, or if a moderator decides so. These will not count towards your rank, and the system will pretend they don't exist.
 
-Some correspondence games that end in a timeout will also be annulled. If you time out of a correspondence game, you will get the "Has recently timed out of a game" marker under your name. If you time out of subsequent correspondence games with the marker, they will be annulled, though they do not show as such. The marker is removed when one of your correspondence games is ended by resignation or scoring. This marker is buggy sometimes, though, so don't worry if it stays on when it shouldn't.
 
 # Rating calculator
 
 <img width="423" alt="Scherm­afbeelding 2023-03-08 om 12 40 49" src="https://user-images.githubusercontent.com/69151168/223704751-436d79f4-695b-4064-8cc8-d0a9af57b26b.png">
 
-This tool enables you to predict the rating change of players who have played a game together. When you click the link, you will come on a page with a lot of statistical measures and where you actually are playing against yourself.
+The rating calculator enables you to predict the rating change of players who have played a game together. When you click the link, you will come on a page with a lot of statistical measures and where you actually are playing against yourself.
 
 <img width="735" alt="Scherm­afbeelding 2023-03-08 om 12 45 05" src="https://user-images.githubusercontent.com/69151168/223705810-021ffc92-ef16-4eb0-bc89-3d80a69d1c66.png">
 
 The fields Player, Rating, Deviation, Volatility and Handicap are free fields, where you can enter other data.
-If I consider Atorrante's games against Sofiam this page looks like:
+If I consider Atorrante's games against Sofiam this page looks like this:
 
 <img width="541" alt="Scherm­afbeelding 2023-03-08 om 12 55 11" src="https://user-images.githubusercontent.com/69151168/223707052-7bd11ade-3c1e-4598-a34b-2fa4d2a61128.png">
 
-To be able to comprehend this some explanation of the terms is in order.
+To be able to comprehend this, some explanation of the terms is in order.
 
 * **Player**:  enter the names of the players that you want to compare
 * **Rating**:  automatically supplied, but it can be changed
@@ -125,11 +122,12 @@ To be able to comprehend this some explanation of the terms is in order.
 * **Volatility**:  automatically supplied, but it can be changed
 * **Handicap**:  automatically set at zero, but it can be changed
 
-**Deviation & volatility**
+**Deviation & Volatility**
 
-In general deviation refers to the departing of a accepted set of behaviour. In statistics, deviation is a measure of difference between the observed value of a variable and some other value, often that variable's mean. Volatility refers to liability to change rapidly and unpredictably.
+In general, deviation refers to the departure from an accepted set of behaviors. In statistics, deviation is a measure of the difference between the observed value of a variable and some other value, often that variable's mean. Volatility refers to how rapidly and unpredictably a value will change.
 
-**Interpreting this tool's values**
+
+**Interpreting the value**
 
 • The higher the rating, the stronger the player. Sofiam's rating is 1655 and Atorrante's is 1423. 
 The chance that Sofiam will win a game against Atorrante is much bigger than vice versa. This is illustrated by their rank: 3.5 kyu versus 7.0 kyu.
@@ -138,21 +136,21 @@ The chance that Sofiam will win a game against Atorrante is much bigger than vic
 
 • The rank predicts the strength of a player at a certain moment. The deviation gives how accurate this prediction is. People who are new or do not play consistently at one strength, have high deviation. 
 
-•  Winning and losing games will influence a player's rating. However the amount of the rate change depends on your opponent's strength. If you surprisingly win against a much stronger player your rank will rise significantly. But if you as is to be expected lose, your rank decrease will only be marginal.
+•  Winning and losing games will influence a player's rating. However the amount of the rate change depends on your opponent's strength. If you surprisingly win against a much stronger player your rank will rise significantly. But if you lose as expected, your rank decrease will only be marginal.
 
 
-# Deleting an account
+# Deleting an Account
 If you want to delete your account for whatever reason, go to **Profile**, **Settings** and choose **Account Settings**.
 You will see a red button at the bottom of the page, where you can delete your account.
+Deletion is permanent and unrecoverable.
 
 <img width="682" alt="Scherm­afbeelding 2023-01-19 om 08 54 38" src="https://user-images.githubusercontent.com/69151168/213385716-3646e603-1f37-4718-a606-66628b69d606.png">
 
-Deletion is permanent and unrecoverable.
 
-# Terms of Service
-For a full version of our ToS visit: https://online-go.com/docs/terms-of-service
-Short version is: Do not be intentionally disruptive of our nice little server. We like it here and do not condone any cheating, racism, vulgarities, threats, spam, and anything potentially harmful or illegal. We cannot guarantee that any records of your games or files will be here forever. 
+# Terms of Service (ToS)
+For a full version of our ToS, visit https://online-go.com/docs/terms-of-service
+Short version is this: Do not be intentionally disruptive of our nice little server. We like it here and do not condone any cheating, racism, vulgarities, threats, spam, and anything potentially harmful or illegal. We cannot guarantee that any records of your games or files will be here forever. 
 
-If we find you in breach of these ToS, we will try to work on that with you.  However be aware that we may remove chat permissions or ban outright, with or without warning, depending on the seriousness of the issue.  If you feel a mistake has been made, you may lodge a respectful and detailed appeal including your username at appeals@online-go.com.
+If we find you in breach of these ToS, we will try to work on that with you.  However be aware that we may remove chat permissions or ban you outright, with or without warning, depending on the seriousness of the issue.  If you feel a mistake has been made, you may lodge a respectful and detailed appeal including your username at appeals@online-go.com.
 
 Thank you and have fun playing. 
