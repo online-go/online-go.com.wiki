@@ -66,7 +66,7 @@ You can adjust your picture, name/nickname, flag, and short bio about yourself b
 ### Ratings
 Next to your profile avatar you can see your **Rating**. 
 
-By default your rating is unknown (that is called "provisional") and will only become visible after you have played some ranked games (usually about 6 games are needed for a decent estimate). We provide ratings for different board sizes and timesettings, but for the purposes of matchmaking the overall rank is always used. The rating consists of two numbers.
+By default your rank is unknown (that is called "provisional") and will only become visible after you have played some ranked games (usually about 6 games are needed for a decent estimate). We provide ratings for different board sizes and timesettings, but for the purposes of matchmaking the overall rank is always used. The rating consists of two numbers.
 When the toggle mode is on, the first number is your rating points (the bigger the better) and the second number is "give or take" (i.e. your possible deviation from the first number). The more confident the system is about your rank the lower this number will be). Your rank will be displayed as "?" if your rating deviation is greater than 160.
 Below these numbers is a graph of your past progress (blank until you play some games). You can "zoom-in" by dragging across a desired time period on the timeline.
 
