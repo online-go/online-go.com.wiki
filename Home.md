@@ -53,12 +53,11 @@ Below you should find answers to pretty much any question about using OGS servic
 * [[Timing out in a Ladder|OGS Ladders#timing-out-in-a-ladder]]
 
 ### [[Rengo|Rengo]]
-*
-*
-*
-*
-*
-*
+* [Definition](https://github.com/online-go/online-go.com/wiki/Rengo#definition)
+* [Rengo at OGS](https://github.com/online-go/online-go.com/wiki/Rengo#rengo-at-ogs)
+* [Creating, joining & starting a game](https://github.com/online-go/online-go.com/wiki/Rengo#creating-joining-and-starting-a-game)
+* [Ethical requirements](https://github.com/online-go/online-go.com/wiki/Rengo#ethical-requirements)
+* [Discussion](https://github.com/online-go/online-go.com/wiki/Rengo#discussion)
 
 ### [Advanced Tips and Tricks](https://github.com/online-go/online-go.com/wiki/Advanced-Tips-&-Tricks)
 * [Keyboard Shortcuts](https://github.com/online-go/online-go.com/wiki/Advanced-Tips-&-Tricks#keyboard-shortcuts)
