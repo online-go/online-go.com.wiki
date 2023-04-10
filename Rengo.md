@@ -1,6 +1,6 @@
 # Rengo
 
-## Definition
+Definition
 =============
 
 OGS Rengo is a Go variant for playing in teams. These teams can consist of a (gender balanced) pair of a male and a female player, but that is not obligatory. The teams can also be larger than two players. (At the moment it seems that there is no limit to the maximum number of participants.)
@@ -13,12 +13,12 @@ https://en.wikipedia.org/wiki/Go_variants#Pair_Go_(Rengo)
 
 All OGS Rengo games are by definition unranked. 
 
-## Rengo ***at OGS***
+Rengo ***at OGS***
 =====================
 
 On OGS, Rengo is a game between 2 teams of players. At least one of the teams has to have 2 or more players. 
 
-## Categories of Rengo Games
+Categories of Rengo Games
 ============================
 
 Rengo games can be categorised in two ways: **game speed** (correspondence, live, blitz) and **time control** (strict or casual). This results in 6 categories: strict correspondence, strict live, strict blitz, casual correspondence, casual live and casual blitz.
@@ -35,7 +35,7 @@ In casual Rengo, every player has an individual timer. If one player resigns, de
 
 Collective resignation for the team cannot be done. Casual Rengo uses only [simple time](https://senseis.xmp.net/?TimeSystems): each player only has a set time for each move.
 
-## Creating, Joining, and Starting a Game
+Creating, Joining, and Starting a Game
 =========================================
 
 ### Creating a Game
@@ -102,7 +102,7 @@ The number of participants needed to start the actual game can be set by clickin
 
 ![PlayerArrows|100x78](https://ogs-forums.s3.dualstack.us-east-1.amazonaws.com/original/3X/d/0/d0a790f7688b2cb2f86857f070e4bf3be685f1fc.png)
 
-## Ethical Requirements
+Ethical Requirements
 =======================
 
 In addition to OGS's site rules about ethics (e.g., no score cheating, no stalling, no outside help by bots or people), special restrictions apply to Rengo. Players should not discuss the game with one another, directly or indirectly, while it is in progress. This means not suggesting moves or strategies, or commenting on moves made by either side. Players may not participate with two different accounts in the same game. 
@@ -111,7 +111,7 @@ For more info on **how to behave on the site and in the Forums:**
 - [terms of service (site)](https://online-go.com/docs/terms-of-service)
 - [guidelines (forums)](https://forums.online-go.com/guidelines)
 
-## Discussion
+Discussion
 =============
 
 The OGS Rengo variant was created at the end of 2021/beginning of 2022. There is still discussion going on about some aspects of the OGS Rengo variant. A selection of topics dealing with OGS Rengo are:
