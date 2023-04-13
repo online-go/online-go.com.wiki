@@ -39,9 +39,7 @@ If you are confident you have lost, it's not necessary (or even courteous) to pl
 If the game is just getting started but for some reason you are unhappy with your opponent, you can also **Cancel Game** a game prior to playing any stone.  
 This is done in the same way as resign is done, but the result of the game will not be counted against you or your opponent, the game is effectively annulled.
 
-You can cancel the game if the **Cancel Game** button is shown. The **Resign** button replaces the **Cancel Game** button after both players have made a move.
-
-:grey_exclamation: A canceled game will be shown as a lost game in your game history, but it will not change your rating.
+You can cancel the game if the **Cancel Game** button is shown. The **Resign** button replaces the **Cancel Game** button after both players have made a move. A canceled game will be shown as a lost game in your game history, but it will not change your rating. You will see that **White/Blak wins by Cancellation** is striked out and underneath in red **Game Annulled.**
 
 Requesting and granting an undo
 -------------------------------
@@ -56,7 +54,7 @@ If your opponent has made a mistake and clicked the undo button, then you will s
 
 Clicking **Accept Undo** will undo the last move made. If you don't want to accept the undo request you can place a stone or pass as normal. 
 
-:grey_exclamation: **there is no obligation to accept an undo request.**
+There is no obligation to accept an undo request.
 
 Pausing and resuming a game
 ---------------------------
@@ -74,21 +72,23 @@ When the game is paused, both players will see a **Resume** button which they ca
 
 To talk to the other player/players simply enter the message in the textbox and hit enter. Your message will appear in the chat area above. If you are a spectator, your messages will be visible to other spectators but hidden from the players until the end of the game (at which point the players will be able to see your messages too).
 
-:exclamation: Note: In-game chat is permanently stored with the game. This means that you can leave and return to the game without losing comments, but please give as much thought to your comments as you do to your moves (perhaps more).
+Do realise that your in-game chat is permanently stored with the game. This means that you can leave and return to the game without losing comments, but please give as much thought to your comments as you do to your moves (perhaps more).
+In a game chat you can use goban coordinates (for example C5 or d6). They are automatically linked to the corresponding position on the goban. If you hold your cursor over the coordinate in chat a triangle appears on that spot on the goban.
 
-Tip: If you write goban coordinates in chat (for example C5 or d6), they are automatically linked to the corresponding position on the goban. If you hold your cursor over the coordinate in chat a triangle appears on that spot on the goban.
+As a player un a game you can, by clicking the Chat button to the left of the textbox, shuffle through 3 chat modes:
 
-If you are one of the players, by clicking the Chat button to the left of the textbox, you can shuffle through 3 modes:
+**1. Chat**
 
-1. Chat
 These messages can be seen by your opponent and any spectators who may be watching the game.
 
-2. Malkovich
+**2. Malkovich**
+
 While in Malkovich mode, your messages will be hidden from other players until the game ends. Essentially, Malkovich messages behave like spectator messages: after the game ends, you can read all Malkovich messages your opponent has written, and your opponent can read yours. Spectators can see your Malkovich messages even in an ongoing game. This includes any logged-out person visiting the site and includes your opponent if they choose to log out and look at your game. This feature is intended for the entertainment of spectators, not for really private notes.
 
 ![Malkovich](http://adamruzicka.cz/OGS/malkovich.gif)
 
-3. Personal
+**3. Personal**
+
 Only you can see these messages, and they won’t be revealed to anyone. 
 
 Analyze a game
@@ -113,9 +113,10 @@ You can use the arrow keys on your keyboard. The left and right key will navigat
 Explore variations
 ----------------
 
-:grey_exclamation: *In an ongoing game, this feature is only available to the players if **In-game analysis** is not disabled for the game. After the game this feature is always enabled.*
+In an ongoing game, this feature is only available to the players if **In-game analysis** is not disabled for the game. After the game this feature is always enabled.*
 
 Clicking the **Analyze game** button will put you into a game analysis mode where you can freely explore variations of the game. It will also open up the **move tree** which looks something like this
+
 ![move tree](https://files.readme.io/fGGk1QXhSuenTQ603G8R_gametree.png)
 
 This display shows you where you are in the game. You can click on any of the moves in this tree to go to that move and show you what state the game was in when it was made. You can freely "place" stones on the board to explore different variations and see how things play out.
@@ -197,7 +198,7 @@ When all stones are marked correctly each player must click the "**Accept remove
 
 Once both players have accepted the result, the game concludes. If one of the players does not accept, nor offer differently marked position the current state is accepted after a period of time (depending on the time settings).
 
-:exclamation: Game scores are final.
+Game scores are final. Not even moderators can change them, but in some cases they can annul them.
 
 Once both players have accepted the outcome of a game, there is no way to alter the game state (not even the administrators have this capability), so **double check that everything looks right before you accept!**
 
