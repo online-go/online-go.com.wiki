@@ -33,6 +33,12 @@ Below you should find answers to pretty much any question about using OGS servic
 
 ### [Understanding the AI review](https://github.com/online-go/online-go.com/wiki/Understanding-the-AI-review)
 
+* [Understanding the AI Review](https://github.com/online-go/online-go.com/wiki/Understanding-the-AI-review#understanding-the-ai-review)
+* [The Win Ratio Bar](https://github.com/online-go/online-go.com/wiki/Understanding-the-AI-review#the-win-ratio-bar)
+* [The Graph](https://github.com/online-go/online-go.com/wiki/Understanding-the-AI-review#the-graph)
+* [The Board](https://github.com/online-go/online-go.com/wiki/Understanding-the-AI-review#the-board)
+* [For Site Supporters Only](https://github.com/online-go/online-go.com/wiki/Understanding-the-AI-review#for-site-supporters-only)
+
 
 ### [Chatting & Getting Involved in the Community](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community)
 * [Chat Room](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#chat-room)
