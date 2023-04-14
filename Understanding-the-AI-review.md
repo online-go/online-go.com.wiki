@@ -62,7 +62,7 @@ The whole bar is clickable and serves as a drop down menu. Should there be more 
 
 *:exclamation: Keep in mind that even AI still have weaknesses and especially the free review may misjudge complicated positions from time to time.* 
 
-# For site supporters only
+# For Site Supporters Only
 - You can have the AI review even older games (before the current version was implemented) just visit the game and click the big blue "**Full AI review**" button.
 
 - You can have the AI review even games that were played elsewhere or offline. Just upload an .sgf to your library and click the big blue "**Full AI review**" button.
