@@ -8,7 +8,7 @@ Whenever you finish a game on OGS it is automatically queued for a free AI revie
 
 :exclamation: The review is currently supported for 9x9 13x13 or 19x19 games
 
-## The Win Ratio Bar:
+## The Win Ratio Bar
 ![](http://adamruzicka.cz/OGS/thebar.jpg)
  
 The bar below the players' names displays the computer's prediction on who is winning the game at the current move. In the example above black is expected to win with 84,2% probability. 
@@ -17,7 +17,7 @@ As you click through the moves, the estimation will always change to the current
 
 The whole bar is clickable and serves as a drop down menu. Should there be more AI reviews made for the current game (different engine or strength) you can click it and select another one.
 
-## The Graph:
+## The Graph
 ![](http://adamruzicka.cz/OGS/graph.jpg)
 
 **The graph** shows the win ratio progression throughout the whole match - top being 100% estimated chance for Black's victory, bottom being 100% for White's (also intuitively shown by the graph's coloring at any given point). The steep changes in whichever direction are usually the moves you should focus most attention on.
@@ -30,7 +30,7 @@ The whole bar is clickable and serves as a drop down menu. Should there be more 
 
 **Key moves** are a collection of several moves that the AI thinks caused the biggest sway in either player's direction. You can click them to be taken to that move and explore it further.
 
-## The Board:
+## The Board
 ![](http://adamruzicka.cz/OGS/board.jpg)
 
 :exclamation: For site supporters every move is fully explored. Several key moves are explored for every user. **If you click any of the explored moves** a variation will be created showing the AI suggested most likely continuation.
@@ -62,7 +62,7 @@ The whole bar is clickable and serves as a drop down menu. Should there be more 
 
 *:exclamation: Keep in mind that even AI still have weaknesses and especially the free review may misjudge complicated positions from time to time.* 
 
-# For site supporters only:
+# For site supporters only
 - You can have the AI review even older games (before the current version was implemented) just visit the game and click the big blue "**Full AI review**" button.
 
 - You can have the AI review even games that were played elsewhere or offline. Just upload an .sgf to your library and click the big blue "**Full AI review**" button.
