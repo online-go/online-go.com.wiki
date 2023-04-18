@@ -39,7 +39,7 @@ curl --location 'https://beta.online-go.com/api/v1/online_league/matches' \
 --data '{"black_member_id": "crna_01", "white_member_id": "crna_02", "league_match_id": "Inaugral-01", "handicap": "-1"}'
 ```
 
-In the reply, OGS provides these things:
+In the reply, OGS provides these things (and a ton of other information):
 
 ```
     "id": 11016,
