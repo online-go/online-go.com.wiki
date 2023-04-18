@@ -54,21 +54,25 @@ Note that only the actual player should get the invite - no-one else.
 
 4) Use the "id" to ask about the status of the game:
 
+```
 curl --location --request GET 'https://beta.online-go.com/api/v1/online_league/matches/11016' \
 --header 'X-OGS-LEAGUE: COOL Go Players Association' \
 --header 'X-OGS-LEAGUE-AUTH: Ge3Mqrf6JjASYaf9ZcCc64' \
 --header 'Content-Type: application/json' \
 --data '{}'
+```
 
 5) Optionally, arrange for OGS to call you when the match is done:
 
+```
 curl --location --request PUT 'https://beta.online-go.com/api/v1/online_league/callback' \
 --header 'X-OGS-LEAGUE: COOL Go Players Association' \
 --header 'X-OGS-LEAGUE-AUTH: Ge3Mqrf6JjASYaf9ZcCc64' \
 --header 'Content-Type: application/json' \
 --data '{"callback_url_template": "http://www.cool_go_players.com/game_update/{id}"}'
+```
 
-... OGS will GET to http://www.cool_go_players.com/game_update/{id} when each game finishes, with `id` set to the game id.
+... OGS will GET to `http://www.cool_go_players.com/game_update/{id}` when each game finishes, with `id` set to the game id.
 
 Note that your API needs to be available and return a 200 for id 0 at the time that you set this callback, so that OGS can test it.
 
