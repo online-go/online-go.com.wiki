@@ -23,22 +23,26 @@ Using the OGS COOL API:
 
 _Note: the way you get this key is by getting in contact with someone from OGS who can give you one.  This is most likely anoek, maybe also GreenAsJade.   They will want to know something about what you intend to do with it, to make sure it's properly used, that they know who's using it, and that you're properly supported._
 
-2. Tell OGS about your members:
+2. Tell OGS about your members.
+
+Something like:
 
 ```
 curl --location --request PUT 'https://beta.online-go.com/api/v1/online_league/member/crna_01' \
 --header 'X-OGS-LEAGUE: COOL Go Players Association' \
---header 'X-OGS-LEAGUE-AUTH: Ge3Mqrf6JjASYaf9ZcCc64' \
+--header 'X-OGS-LEAGUE-AUTH: API-key-here' \
 --header 'Content-Type: application/json' \
 --data '{"rating": 2500}'
 ```
 
-3) Tell OGS about matches that you want to set up:
+3) Tell OGS about matches that you want to set up
+
+Something like:
 
 ```
 curl --location 'https://beta.online-go.com/api/v1/online_league/matches' \
 --header 'X-OGS-LEAGUE: COOL Go Players Association'' \
---header 'X-OGS-LEAGUE-AUTH: Ge3Mqrf6JjASYaf9ZcCc64' \
+--header 'X-OGS-LEAGUE-AUTH: API-key-here' \
 --header 'Content-Type: application/json' \
 --header 'Cookie: csrftoken=Od0zZQiVhjLJ04Qc69w7jOljEU8TZMaBhyOTOQtVhI8ilaZl1vcGIe8QwYW6iZew' \
 --data '{"black_member_id": "crna_01", "white_member_id": "crna_02", "league_match_id": "Inaugral-01", "handicap": "-1"}'
@@ -59,20 +63,24 @@ Note that only the actual player should get the invite - no-one else.
 
 4) Use the "id" to ask about the status of the game:
 
+Something like:
+
 ```
 curl --location --request GET 'https://beta.online-go.com/api/v1/online_league/matches/11016' \
 --header 'X-OGS-LEAGUE: COOL Go Players Association' \
---header 'X-OGS-LEAGUE-AUTH: Ge3Mqrf6JjASYaf9ZcCc64' \
+--header 'X-OGS-LEAGUE-AUTH: API-key-here' \
 --header 'Content-Type: application/json' \
 --data '{}'
 ```
 
 5) Optionally, arrange for OGS to call you when the match is done:
 
+Something like:
+
 ```
 curl --location --request PUT 'https://beta.online-go.com/api/v1/online_league/callback' \
 --header 'X-OGS-LEAGUE: COOL Go Players Association' \
---header 'X-OGS-LEAGUE-AUTH: Ge3Mqrf6JjASYaf9ZcCc64' \
+--header 'X-OGS-LEAGUE-AUTH: API-key-here' \
 --header 'Content-Type: application/json' \
 --data '{"callback_url_template": "http://www.cool_go_players.com/game_update/{id}"}'
 ```
