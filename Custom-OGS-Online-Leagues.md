@@ -20,6 +20,9 @@ Using the OGS COOL API:
 ## Setting up & Use
 
 1. Get an API key from OGS - you'll need to provide an "identifier" for your League
+
+_Note: the way you get this key is by getting in contact with someone from OGS who can give you one.  This is most likely anoek, maybe also GreenAsjade.   They will want to know something about what you intend to do with it, to make sure it's properly used._
+
 2. Tell OGS about your members:
 
 ```
