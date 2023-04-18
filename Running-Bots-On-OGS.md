@@ -1,4 +1,3 @@
-# Setting up a Bot for OGS
 
 Any user is welcome to run a bot on OGS but the following restrictions need to be observed:
 ### Registration of Bots:
