@@ -4,6 +4,8 @@ It's is driven by an API that the organisation can use to register players and a
 
 ## Overview
 
+Using the OGS COOL API:
+
  * The organisation notifies OGS of league members, providing their "membership id" and their starting league rank.
  * The organisation requests matches between nominated players, providing the player-ids and optionally details of the match.
     * OGS provides a unique link to be given to each of the players, which lets them join their match
