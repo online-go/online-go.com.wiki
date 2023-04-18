@@ -1,6 +1,6 @@
 OGS provide a way for organisations to run their own "league" on OGS, with a separate rank for players in the league, calculated from league games.
 
-It's is driven by an API that the organisation can use to register players and arrange matches.
+It's driven by an API that the organisation can use to register players and arrange matches.
 
 ## Overview
 
