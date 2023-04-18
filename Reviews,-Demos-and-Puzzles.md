@@ -1,7 +1,9 @@
 # Review an Existing Game
-To start a review of any game (your own, or even someone else's) press the "review" button from the right hand side slide out menu.
+To start a review of any game (your own, or even someone else's) press the "review" button from the right hand side slide out menu. After a _Start a review?_ and _OK_, you will come to the screen where you can review the game. This screen also shows you the **review tools** (see next paragraph) that you can use.
 
-This action will immediately be visible in the game chat and your review can be viewed by anyone who visits the game.
+<img width="337" alt="Scherm­afbeelding 2023-04-18 om 10 15 58" src="https://user-images.githubusercontent.com/69151168/232716908-db15c4db-d578-43d4-9fc3-ba63afdb26ae.png">
+
+Your review can be viewed by anyone who visits the game.
 
 ## Review tools
 After creating a review, any other users viewing that review can see everything you do in real-time. This allows you to explore variations together and discuss moves easily.
@@ -24,20 +26,27 @@ When on the review screen you have several tools at your disposal (labelled 1-10
 **If you wish to pass control to another player so he/she can comment on moves and create branches for everyone just click on his/her name anywhere in chat and select "pass control"**
 If you want to go to a specific move in the game, you can do so by appending the move number to the game url, e.g. https://online-go.com/game/game number/move number will skip to the desired move in that game when you open it.
 
-# Create/delete a Demo Board
+# Create & Delete a Demo Board
 A demo board is very similar to review, with the difference that there is no main branch of a played game already created, but you are placing the moves from the start. This is useful to record games you played on a real board or to relay and comment on tournaments and other games not played at OGS.
 
-To create a demo board click the upper left OGS logo and press "Demo Board" A window similar to "challenge" will pop up, where you can specify the settings and name the players and chose their rank. After you confirm the settings a new page will open with the very same review tools you already know.
+To create a demo board, go to Tools and click Demo Board. 
+
+<img width="311" alt="Scherm­afbeelding 2023-04-18 om 10 27 20" src="https://user-images.githubusercontent.com/69151168/232719640-36c9ff1f-e147-4154-94d0-a69bbf80e83b.png">
+
+
+A window similar to "challenge" will pop up, where you can specify the settings and name the players and chose their rank. After you confirm the settings a new page will open with the very same review tools you already know.
+
+<img width="792" alt="Scherm­afbeelding 2023-04-18 om 10 30 40" src="https://user-images.githubusercontent.com/69151168/232720042-09c966bf-7126-41b2-8467-865dc074bf23.png">
+
 
 To delete a demo board, click on Game Information. At the bottom of the page there is a orange delete button.
+To avoid confusion: the Game Information of the Demo Board is NOT identical with the Game Information in the play mode.
 
 <img width="538" alt="Scherm­afbeelding 2023-03-09 om 19 06 20" src="https://user-images.githubusercontent.com/69151168/224116559-f882dc89-21a3-4472-b6b7-1684a9954c0e.png">
 
-To avoid confusion: the Game Information of the Demo Board is NOT identical with the Game Information in the play mode.
-
 
 # Puzzles
-_Puzzles are short "self-contained" problems where you solve a given situation usually without the regard for the rest of the board (like life & death of a particular group, tesuji, best endgame...)_
+_Puzzles are short "self-contained" problems where you solve a given situation usually without the regard for the rest of the board (like life & death of a particular group, tesuji, best endgame.)_
 
 You can get to the puzzles page by the shortcut in the navbar, or by navigating from the main menu. By default all the available puzzle collections are sorted by popularity, but you can choose any other sorting by clicking the arrows below the different categories or search for a particular puzzle by the upper right search bar. Clicking the puzzle name or preview picture will take you to the highlighted puzzle.
 
