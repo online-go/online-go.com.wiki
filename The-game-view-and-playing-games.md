@@ -4,11 +4,12 @@ The game view gives you access to anything needed to actually play a game.
 
 - The **goban** is where you make your [moves](#making-moves)
 - The **play controls** shows whose turn it is and holds buttons for different [move options](#playing-games)
-- **players** shows you who plays which color, how much time each player has left to play and how many stones each player has captured. The komi is shown besides the captures as well.
+- **players** shows you who plays which color, how much time each player has left to play and how many stones each player has captured. The komi is shown beside the captures as well.
 - The **action bar** allows you to [review past moves](#reviewing-past-moves)
-- The [game chat](#chat) where you can talk to your opponents and spectators
+- The [game chat](#chat) is where you can talk to your opponents and spectators
 - On the far right is an [additional action bar](#additional-game-actions)
-- Extra feature: apart from the traditional wooden goban, you can also chose a custom go board when you click the top right avatar and chose Custom. All kind of boards available via the Board Background Library: https://forums.online-go.com/t/board-backgrounds-library/29388
+- Extra feature: apart from the traditional wooden goban, you can also choose a custom go board when you 
+hover over your avatar in the top right and select the “Custom” board among the boards that appear. All kinds of boards are available via the Board Background Library: https://forums.online-go.com/t/board-backgrounds-library/29388
 
 Playing games
 =============
@@ -18,43 +19,42 @@ Making moves
 
 By default all you need to do when playing a normal **live** or **blitz** game is click on the board to make a move.
 
-When playing a **correspondence** game however the default move mode is to place your stone and then confirm your placement by hitting "**Submit Move**"
+When playing a **correspondence** game however, the default move mode is to place your stone and then confirm your placement by hitting "**Submit Move**"
 
 ![Confirmation Button](https://files.readme.io/QqZmVcomS3WQgOIKpwok_submit_move.png)
 
 You can change these behaviors in your [settings](https://online-go.com/settings).
-Both live and correspondence can be independently set to 'single click', 'double click', or 'submit move'. The latter two can be very beneficial if playing on a touch screen. 
+Both live and correspondence can be independently set to "single click", "double click", or "submit move". The latter two can be very beneficial if playing on a touch screen. 
 
 Passing
 -------
 
-There comes a moment in a game when you run out of useful moves. The only option left is either to play a stone in the opponents territory or to play a stone in their own territory. In both cases there is no benefit to the move and it may even lose the player one point. In this situation the the best move is to pass instead of placing a stone. When both players pass, this signals the end of the game and the players enter the [stone removal phase](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games#scoring-the-stone-removal-phase).
+There comes a moment in a game when you run out of useful moves. The only option left is either to play a stone in the opponents territory or to play a stone in your own territory. In both cases there is no benefit to the move, and you may even lose one point, depending on the ruleset. In this situation the the best move, is to pass instead of placing a stone. When both players pass, this signals the end of the game, and the players may enter the [stone removal phase](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games#scoring-the-stone-removal-phase).
 
-To pass, click the **Pass** button, as seen on the above.
+To pass, click the **Pass** button, as seen in the area above the game chat.
 
 Resigning or Canceling a game
 -----------------------------
 
 If you are confident you have lost, it's not necessary (or even courteous) to play out the game until the end. You may resign from a game by clicking the **Resign** icon, which is the last icon located on the right side of the screen.
-If the game is just getting started but for some reason you are unhappy with your opponent, you can also **Cancel Game** a game prior to playing any stone.  
-This is done in the same way as resign is done, but the result of the game will not be counted against you or your opponent, the game is effectively annulled.
+If the game is just getting started but for some reason you are unhappy with your opponent, you can click **Cancel Game** before the sixth move of the game. This is done in the same way as resign is done, but the result of the game will not be counted against you or your opponent, the game is effectively annulled.
 
-You can cancel the game if the **Cancel Game** button is shown. The **Resign** button replaces the **Cancel Game** button after both players have made a move. A canceled game will be shown as a lost game in your game history, but it will not change your rating. You will see that **White/Blak wins by Cancellation** is striked out and underneath in red **Game Annulled.**
+In the game tab, you can cancel the game if the **Cancel Game** button is shown. The **Resign** button replaces the **Cancel Game** button after both players have made a move. A canceled game will be shown as a lost game in your game history, but it will not change your rating. You will see that **White/Black wins by Cancellation** is struck out and underneath in red **Game Annulled.**
 
 Requesting and granting an undo
 -------------------------------
 
-If you've made a mistake, you can request an Undo to your last move. To do this, click the **Undo** button above the chat area (Note, this button will only be visible when it's **not** your turn)
+If you've made a mistake, you can request an Undo to your last move. To do this, click the **Undo** button above the chat area (this button will be visible only when it is **not** your turn).
 
 ![undo button](https://files.readme.io/NXcfm8ESRiGzlJ4TMZhw_undo.png)
 
-If your opponent has made a mistake and clicked the undo button, then you will see the option to accept the undo
+If your opponent has made a mistake and clicked the undo button, then you will see the option to accept the undo.
 
 ![accept undo button](https://files.readme.io/xnDp8kc1TJuoDLgzOtnb_undo_accept.png)
 
 Clicking **Accept Undo** will undo the last move made. If you don't want to accept the undo request you can place a stone or pass as normal. 
 
-There is no obligation to accept an undo request.
+There is no obligation to accept an undo request. If your opponent harasses you over refusing an undo, you should report this to the moderators.
 
 Pausing and resuming a game
 ---------------------------
@@ -72,10 +72,10 @@ When the game is paused, both players will see a **Resume** button which they ca
 
 To talk to the other player/players simply enter the message in the textbox and hit enter. Your message will appear in the chat area above. If you are a spectator, your messages will be visible to other spectators but hidden from the players until the end of the game (at which point the players will be able to see your messages too).
 
-Do realise that your in-game chat is permanently stored with the game. This means that you can leave and return to the game without losing comments, but please give as much thought to your comments as you do to your moves (perhaps more).
-In a game chat you can use goban coordinates (for example C5 or d6). They are automatically linked to the corresponding position on the goban. If you hold your cursor over the coordinate in chat a triangle appears on that spot on the goban.
+Your in-game chat is permanently stored with the game. This means that you can leave and return to the game without losing comments, but please give as much thought to your comments as you do to your moves (perhaps more).
+In a game chat, you can use goban coordinates (for example C5 or d6). They are automatically linked to the corresponding position on the goban. If you hold your cursor over the coordinate in chat, a triangle appears on that spot on the goban.
 
-As a player un a game you can, by clicking the Chat button to the left of the textbox, shuffle through 3 chat modes:
+As a player in a game, you can, you can click the Chat button, on the left of the textbox, to shuffle through three chat modes:
 
 **1. Chat**
 
@@ -97,9 +97,9 @@ Analyze a game
 Reviewing past moves
 --------------------
 
-To see past moves in a game you can use the turn navigation arrows found at the bottom of the board. 
+To see past moves in a game, you can use the turn navigation arrows found at the bottom of the board. 
 
-From left to right the icons perform the following actions <br>
+From left to right the icons perform the following actions: <br>
 <img src="https://github.com/FortAwesome/Font-Awesome/blob/master/svgs/solid/fast-backward.svg" height="16"> Go to the beginning of the game <br>
 <img src="https://github.com/FortAwesome/Font-Awesome/blob/master/svgs/solid/backward.svg" height="16"> Go 10 moves backward <br>
 <img src="https://github.com/FortAwesome/Font-Awesome/blob/master/svgs/solid/step-backward.svg" height="16"> Go to the move before <br>
@@ -113,9 +113,9 @@ You can use the arrow keys on your keyboard. The left and right key will navigat
 Explore variations
 ----------------
 
-In an ongoing game, this feature is only available to the players if **In-game analysis** is not disabled for the game. After the game this feature is always enabled.*
+In an ongoing game, this feature is available to the players only if **In-game analysis** is not disabled for the game. After the game this feature is always enabled.
 
-Clicking the **Analyze game** button will put you into a game analysis mode where you can freely explore variations of the game. It will also open up the **move tree** which looks something like this
+Clicking the **Analyze game** button will put you into a game analysis mode where you can freely explore variations of the game. It will also open up the **move tree** which looks something like this:
 
 ![move tree](https://files.readme.io/fGGk1QXhSuenTQ603G8R_gametree.png)
 
@@ -123,17 +123,17 @@ This display shows you where you are in the game. You can click on any of the mo
 
 You can move between variations by using the up and down keys on your keyboard.
 
-If you want to share a variation (aka board position) with other members in the [chat](#chat), you can name your variation and click "Share". You can hide the variation from your opponent until the games ends my using [malkovich chat](#malkovich-chat).
+If you want to share a variation (aka board position) with other members in the [chat](#chat), you can name your variation and click "Share." If you do not name the variation, the system will consecutively number it (e.g., Variation 7). A variation becomes its own line item in a chat; it cannot be embedded in a larger paragraph. You can hide the variation from your opponent until the game ends my using [malkovich chat](#malkovich-chat).
 ![Variation sharing](http://adamruzicka.cz/OGS/variation.jpg)
 
 Planing conditional moves
 -------------------------
 
-:grey_exclamation: *This feature is only available to the players if **In-game analysis** is not disabled for the game.*
+:grey_exclamation: *This feature is available to the players only if **In-game analysis** is not disabled for the game.*
 
-:grey_exclamation: *This option is only available when it is **not** your turn*
+:grey_exclamation: *This option is available only when it is **not** your turn.*
 
-When you are playing a correspondence game it is often the case that you can anticipate where your opponent might make their next move. You can use the conditional move planner to provide responses to specific moves. If your opponent makes a move you've anticipated, the system will automatically make your next move for you so that your opponent can then make their next move immediately instead of having to wait for you to respond. You can specify as many moves in advance as you like and account for as many possible variations as you can think of.
+When you are playing a correspondence game, it is often the case that you can anticipate where your opponent might make their next move. You can use the conditional move planner to provide responses to specific moves. If your opponent makes a move you've anticipated, the system will automatically make your next move for you so that your opponent can then make their next move immediately instead of having to wait for you to respond. You can specify as many moves in advance as you like and account for as many possible variations as you can think of.
 
 ![Conditional planner](http://adamruzicka.cz/OGS/conditional.jpg)
 
@@ -143,7 +143,7 @@ To remove a variation, click the response move (in this case 'black') to see a r
 
 Once you are done, click **Accept conditional moves** to save your changes.
 
-:bangbang: If your opponent makes a move the conditional move planer will close immediately without further notice.  
+:bangbang: If your opponent makes a move, the conditional move planer will close immediately without further notice.  
 
 # How and when to end a game
 
@@ -152,28 +152,28 @@ If there are no sensible moves to play anymore (because the borders of the terri
 * Press the "resign" button if you have lost, or
 * Press "pass" and accept the correct score (see next section) when the game is over.
 
-It is forbidden and rude to just "leave" a game (either by closing the browser tab or letting the game time out). It is also prohibited under OGS policy to stall games (either with pointless moves - such as infilling one’s own territory, playing a series of self-atari moves - or endless resumptions of play). If you do this, you force your opponent to wait.
+It is forbidden and rude to just "leave" a game (either by closing the browser tab or letting the game time out). It is also prohibited under OGS policy to stall games (either with pointless moves, such as infilling one’s own territory, or playing a series of self-atari moves, or endless resumptions of play). Stalling is prohibited because it forces your opponent to needlessly wait.
 
-A player is never required to resign. If you think you have won, you need to pass.  If you can't pass yet, the game is not over yet. However sometimes it is not clear to a player that a game is over. Especially unexperienced players have a tendency to go on and on even if they are dozens of points behind. For experienced players it may be clear that the game is already over. Please be patient with those players; you were also a beginner once and no doubt there were games that you played on while there was no chance of winning whatsoever. 😄 
+A player is never required to resign. If you think you have won, you need to pass.  If you can't pass yet, the game is not over. However, sometimes it is not clear to a player that a game is over. Inexperienced players in particular have a tendency to go on and on even if they are dozens of points behind. For experienced players it may be clear that the game is already over. Please be patient with those players; you were also a beginner once and no doubt probably continued playing some games when there was no chance of winning whatsoever.
 
-Over the years there have been many [threads](https://forums.online-go.com/t/go-etiquette-resignations/46837) on the forums dealing with the question: **Should I play on or should I resign?**
-There doesn't seem to be a clear consensus about it.
+Over the years, many [threads](https://forums.online-go.com/t/go-etiquette-resignations/46837) in the Forums have dealt with the question: **Should I play on or should I resign?**
+No clear consensus about it has emerged.
 
-Just some guidelines:
-* there is never an obligation to resign. If you are convinced that there is a reasonable chance of winning, you can play on.
-* sometimes there are players who try to convince you that you should resign. They have no right to so so. If it becomes irritating, you can report this to the moderators.
-* if you are in doubt, you can also ask your opponent if they have an objection to pursue the game.
-* in some games you can consult the score estimator to see where you stand. It you are (far) behind and don't see how to catch up, you can resign.
-* in deciding whether to continue or resign: trust your common sense and intuition.
+Some Guidelines:
+* You are never obligated to resign. If you are convinced that there is a reasonable chance of winning, you can play on.
+* some players will try to convince you that you should resign. They have no right to so so. If it becomes irritating, you can report this to the moderators.
+* if you are in doubt, you can also ask your opponent if they object to continuing the game.
+* in some games you can consult the score estimator to see where you stand. If you are (far) behind and don't see how to catch up, you can resign.
+* in deciding whether to continue or resign, trust your common sense and intuition.
 * for more info on resigning see [Sensei's Library](https://senseis.xmp.net/?HowToResign).
 
 # Scoring (the stone removal phase)
 
-When both players pass, the game enters the stone removal phase. The OGS system automatically provides a **preliminary scoring** of the game, so the players don't have to count every point every game. **Check the status of groups**, and if it is correct, both players should click "Accept" to end the game.
+When both players pass consecutively, the game enters the stone removal phase. The OGS system automatically provides a **preliminary scoring** of the game, so the players don't have to count every point every game. **Check the status of groups** and verify that all borders are closed. If the status of the board is marked correctly, both players should click "Accept" to end the game.
 
 _Intermezzo: counting_
 
-When you play go in a non digital context (in real life), you will have to do the scoring yourself by counting the territories and the prisoners of both sides. 
+When you play go in a non-digital context (in real life), you will have to do the scoring yourself by counting the territories and the prisoners of both sides. 
 
 Under **Japanese rules**, a player’s score can be computed as either:
 - their territory plus their opponent’s dead/captured stones, OR
