@@ -1,3 +1,5 @@
+❗ This text is outdated.
+
 # The OGS ranking system
 
 A novice go player who just learned the rules will not be of the same strength compared to a player who has been playing for years. In order to distinguish between different players, ranks are assigned to individual players. This helps players find matches with people of appropriate skill. The strength of a go player is rated according to their results in competition with other ranked players. You would expect that a player's rank increases when they win a game and decreases when they lose a game. However the rating system OGS uses (Glicko 2) that works in a different way.
