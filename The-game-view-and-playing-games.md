@@ -65,12 +65,12 @@ When the game is paused, both players will see a **Resume** button which they ca
 
 ![Resume button](https://files.readme.io/ENnMCHcpQJij8a8ipMfk_resume.png)
 
-:exclamation: Either player can resume the game at any point, so you should always let your opponent know the reason for the pause and let them know how long you intend to pause for, as they may not allow the pause and thus resume the game.
+Either player can resume the game at any point, so you should always let your opponent know the reason for the pause and let them know how long you intend to pause for, as they may not allow the pause and thus resume the game.
 
 <a name="chat"></a>Chatting with your opponent and spectators
 =============================================================
 
-To talk to the other player/players simply enter the message in the textbox and hit enter. Your message will appear in the chat area above. If you are a spectator, your messages will be visible to other spectators but hidden from the players until the end of the game (at which point the players will be able to see your messages too).
+To talk to the other player(s) simply enter the message in the textbox and hit enter. Your message will appear in the chat area above. If you are a spectator, your messages will be visible to other spectators but hidden from the players until the end of the game (at which point the players will be able to see your messages too).
 
 Your in-game chat is permanently stored with the game. This means that you can leave and return to the game without losing comments, but please give as much thought to your comments as you do to your moves (perhaps more).
 In a game chat, you can use goban coordinates (for example C5 or d6). They are automatically linked to the corresponding position on the goban. If you hold your cursor over the coordinate in chat, a triangle appears on that spot on the goban.
@@ -175,30 +175,24 @@ _Intermezzo: counting_
 
 When you play go in a non-digital context (in real life), you will have to do the scoring yourself by counting the territories and the prisoners of both sides. 
 
-Under **Japanese rules**, a player’s score can be computed as either:
-- their territory plus their opponent’s dead/captured stones, OR
-- their territory minus their own dead/captured stones.
-
-Under **Chinese rules**, each player’s score can be computed as either:
-- their territory plus their own living stones, OR
-- their territory minus their own dead/captured stones, if pass stones are used.
+Under **Japanese rules**, a player’s score can be computed as either their territory plus their opponent’s dead/captured stones, or their territory minus their own dead/captured stones. Under **Chinese rules**, each player’s score can be computed as either their territory plus their own living stones, or their territory minus their own dead/captured stones, if pass stones are used.
 
 Back to the digital scoring on OGS. Sometimes the system marks the status of groups incorrectly.  This can be due to seki or hanging connections. The players should toggle the status of stones/territory by clicking on them. For example, stones and territory that you have captured will be marked as yours, or if the system has marked some of your stones as dead, when they are actually in seki, you can reverse that marking. 
 
-* Clicking on stones marks contiguous groups 
+* Clicking on stones or spaces marks contiguous groups or territory
 * Shift-clicking on stones or spaces will mark items one at a time.
 
-:exclamation: **Players are required to promptly select the correct score.**
+**Players are required to promptly select the correct score.**
 
-Please don't be the person who causes trouble by clicking stones alive or dead wrongly to see if you can trick your opponent into accepting a wrong score.  If you see this happening, click the "call moderator" button in the right side panel.
+Please don't be the person who causes trouble by wrongly marking the board to see if you can trick your opponent into accepting a wrong score. If you see this happening, click the "call moderator" button in the right side panel and report it.
 
 Each time the game state is altered by either player, the internal clock for acceptance of the result is reset.
 
-When all stones are marked correctly each player must click the "**Accept removed stones**" button. 
+When all stones are marked correctly, each player must click the "**Accept removed stones**" button. 
 
-Once both players have accepted the result, the game concludes. If one of the players does not accept, nor offer differently marked position the current state is accepted after a period of time (depending on the time settings).
+Once both players have accepted the result, the game concludes. If one of the players does not accept, nor offer a differently marked position, the current state is accepted after a period of time (depending on the time settings).
 
-Game scores are final. Not even moderators can change them, but in some cases they can annul them.
+Game scores are final. Not even moderators can change them, but in some cases they can annul the game.
 
 Once both players have accepted the outcome of a game, there is no way to alter the game state (not even the administrators have this capability), so **double check that everything looks right before you accept!**
 
@@ -209,14 +203,14 @@ If you and your opponent cannot agree on the status of some stones, or if you mi
 If the game cannot be resolved for whatever reason (e.g., if it is unclear whether a group is in seki), then pause the game by mutual consent and click the *Call moderator* button on the side panel.
 
 # Additional Game Actions
-On the right of the game view is a column of buttons. If you move the cursor over the dock expands.
+On the right of the game view is a column of buttons. If you move the cursor over the column, the dock expands.
 
 ![Dock](http://adamruzicka.cz/OGS/dock.gif)
 
 From top to bottom you can do the actions by clicking the corresponding buttons.
 
 ### Tournament/Ladder 
-_This button is only available if the game is part of a tournament or ladder._ Clicking this button brings you to the tournament/ladder page the game belongs to.
+_This button is available only if the game is part of a tournament or ladder._ Clicking this button brings you to the tournament/ladder page the game belongs to.
 [More about tournaments here.](https://github.com/online-go/online-go.com/wiki/Tournaments)
 
 <img width="170" alt="Scherm­afbeelding 2023-03-07 om 18 14 14" src="https://user-images.githubusercontent.com/69151168/223498330-733da40d-176a-4537-9641-16ffd4e39661.png">
@@ -263,7 +257,7 @@ Opens the *move tree*
 Opens the *conditional move tree*
 
 ### [Pause game](#pausing-and-resuming-a-game)
-Every player has four opportunities to pause a game. Discussing a pause (reason, length) with your opponent is advisable, for the other player does not have to accept a pause and can unpause the game. During a pause you can proceed playing.
+Every player has five opportunities to pause a game. Discussing a pause (reason, length) with your opponent is advisable, for the other player does not have to accept a pause and can unpause the game. During a pause you can proceed playing.
 See also paragraph **Pausing and resuming a game**.
 
 ### Review this game 
@@ -273,18 +267,18 @@ If you create a review, a copy of this game will be created and linked to this g
 <img width="178" alt="Scherm­afbeelding 2023-03-07 om 18 14 38" src="https://user-images.githubusercontent.com/69151168/223498627-065e73c5-f245-42ac-8041-44a55fcb59fa.png">
 
 ### Estimate score
-Clicking this button gives an estimate (**and estimate only**) of the current score. The estimate uses partly random playouts so you can click the button again for a possibly slightly different estimate. The estimator always counts under Chinese rules which usually yields the same result to other rulesets, but can differ under special circumstances.
+Clicking this button gives an estimate (**and estimate only**) of the current score. The estimate uses partly random playouts so you can click the button again for a possibly slightly different estimate. The estimator always counts under Chinese rules which usually yields the same result as other rulesets, but can differ under special circumstances.
 
 Especially when the territories are not sealed, you need to carefully look at what it is counting (it shows you on the board) and take into account any areas where you might disagree how they will be scored.
 
 ### Fork game
 Game forking is when you start playing a game from a particular board position. So for instance, if you want to start playing a game starting at a particular move from another game, you can click this button to challenge another player or the computer. When the game begins, you will start at the same position you were looking at when you clicked **Fork game**
-:grey_exclamation: Forked games are never ranked
+Forked games are never ranked.
 
 ### [Call moderator](#call-moderator)
 If there is a problem with the game that you cannot solve on your own, you can send a message to call a moderator for help. 
 
-The moderator team is run by volunteers and there is not someone present 24/7. Please do not spam the button several times. It will in fact make the reaction time slower for us. If no-one is showing up immediately and you are getting frustrated, just resign the game and play with someone nicer in the meantime. We will get to you eventually, annul the game, and punish the culprit where applicable. 
+The moderator team consists of volunteers and there is not someone present 24/7. Please do not spam the button several time, it will in fact make the reaction time slower for us. If no one responds quickly, and you are getting frustrated, just resign the game and play with someone nicer in the meantime. A moderator will handle the report eventually.
 
 ### Link the game
 If you wish to share a link to this game with another person, you can either copy and paste the URL from your browser to your friend, or you can click here to open up a dialog box that contains the link to copy and paste to your friend. 
@@ -295,4 +289,4 @@ SGF files (smart game files, which many Go programs can use to load a game) can 
 The SGF will contain all of the moves made throughout the game along with the chat log.
 For further information on SGF and software, consult https://senseis.xmp.net/?SGF
 
-Sometimes SGFs can not be downloaded. This can be caused by (one of the) players using some weird encoding (which has probably something to do with encoding of Japanese characters). If the weird encodings are removed from the SGF they can often be downloaded after all.
+Sometimes SGFs cannot be downloaded. This can be caused by (one of the) players using some weird encoding (which probably has something to do with encoding of Japanese characters). If the weird encodings are removed from the SGF they can often be downloaded after all.
