@@ -96,3 +96,13 @@ Further chat shortcuts are summarised on the OGS forums post [here](https://foru
 
 **Left/Right arrow** – go one move back/forward.
 
+## And there is more
+
+Here you find more info on Keyboard Shortcuts:
+
+<img width="285" alt="Scherm­afbeelding 2023-04-23 om 18 16 38" src="https://user-images.githubusercontent.com/69151168/233851601-6eb9e443-078c-41f6-a013-55b2c269169d.png">
+
+<img width="833" alt="Scherm­afbeelding 2023-04-23 om 18 15 03" src="https://user-images.githubusercontent.com/69151168/233851571-b81efeb6-969c-4eec-a477-a1e704d7f231.png">
+
+<img width="829" alt="Scherm­afbeelding 2023-04-23 om 18 15 27" src="https://user-images.githubusercontent.com/69151168/233851576-ba7ec00c-3f08-4a67-b544-41c2828c30b9.png">
+
