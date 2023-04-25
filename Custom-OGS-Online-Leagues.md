@@ -40,11 +40,10 @@ curl --location --request PUT 'https://beta.online-go.com/api/v1/online_league/m
 Something like:
 
 ```
-curl --location 'https://beta.online-go.com/api/v1/online_league/matches' \
+curl --location --request POST 'https://beta.online-go.com/api/v1/online_league/matches' \
 --header 'X-OGS-LEAGUE: COOL Go Players Association'' \
 --header 'X-OGS-LEAGUE-AUTH: API-key-here' \
 --header 'Content-Type: application/json' \
---header 'Cookie: csrftoken=Od0zZQiVhjLJ04Qc69w7jOljEU8TZMaBhyOTOQtVhI8ilaZl1vcGIe8QwYW6iZew' \
 --data '{"black_member_id": "crna_01", "white_member_id": "crna_02", "league_match_id": "Inaugral-01", "handicap": "-1"}'
 ```
 
