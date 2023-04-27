@@ -11,12 +11,12 @@ Below you should find answers to pretty much any question about using OGS servic
 * [Understanding Your Rank](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#your-rating)
 * [Our Terms of Service](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#terms-of-service)
 
-### [Finding a Game](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game)
-* [By Automatch](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#automatch-quick-match-finder)
-* [Custom Challenges](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#custom-game)
-* [Challenging a Player Directly](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#challenging-a-player-a-friend-directly)
-* [Challenging a Bot (Computer/AI)](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#play-with-a-bot-ai)
-* [Basic Differences Between Time Settings](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#basic-time-controls-explained)
+### [Finding a Game](https://github.com/online-go/online-go.com/wiki/Finding-&-Starting-a-Game)
+* [By Automatch](https://github.com/online-go/online-go.com/wiki/Finding-&-Starting-a-Game#automatch-quick-match-finder)
+* [Custom Challenges](https://github.com/online-go/online-go.com/wiki/Finding-&-Starting-a-Game#custom-game)
+* [Challenging a Player Directly](https://github.com/online-go/online-go.com/wiki/Finding-&-Starting-a-Game#challenging-a-player-a-friend-directly)
+* [Challenging a Bot (Computer/AI)](https://github.com/online-go/online-go.com/wiki/Finding-&-Starting-a-Game#play-with-a-bot-ai)
+* [Basic Differences Between Time Settings](https://github.com/online-go/online-go.com/wiki/Finding-&-Starting-a-Game#basic-time-controls-explained)
 
 ### [Actually Playing a Game](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games)
 * [Basic Controls](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games#playing-games)
