@@ -5,6 +5,10 @@ Any user is welcome to run a bot on OGS but the following restrictions need to b
 
 All bots on OGS need to be registered as bot accounts. Regular accounts are prohibited from using AI assistance by the [Terms of Service](https://online-go.com/docs/terms-of-service). Every bot account must have a nominated admin account for contact on any issues. If you already have a regular account then simply 'Report' your new bot account and request that it be marked as a bot with you as admin. If you are running multiple bots, please set them up with just one administrator account.  The key concern here is that the bot owner has an account that is in a position to be aware of communications in relation to the bot.
 
+Bot accounts are be reserved for programs that connect and allow players to play against them automatically.
+
+They are not to be used for a person transcribing AI moves into a game.
+
 ### Game Restrictions for Bots
 
 Bot accounts may use the 'Computer' play option to play against other bots, or you may create [Custom Games](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#custom-game) for other users to accept. To minimise the number of game cancellations, it is advisable to choose a "botty" name for your bot and also select a game name that makes it clear to users. eg: "Bot game".
