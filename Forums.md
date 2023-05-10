@@ -2,8 +2,8 @@
 
 ## Intro ## 
 
-Forums on OGS are a world apart. They serve as the backbone and heart of the OGS community. On the forum you meet other players, share ideas, say hi and discuss all sorts of subjects. Of course go is the main subject to chat about. However the forum is not limited to go alone; there are also categories with topics that have absolutely nothing to do with go or are only vaguely related to go.
-When you first visit the OGS forum you see an overwhelming variety of categories, topics and more, much more. In the following paragraphs we introduce you into how the forum functions.
+Forums on OGS are a world apart. They serve as the backbone and heart of the OGS community. On the forums you meet other players, share ideas, say hi and discuss all sorts of subjects. Of course go is the main subject to chat about. However the forum is not limited to go alone. There are also categories with topics that have absolutely nothing to do with go or are only vaguely related to go.
+When you first visit the OGS forums, you see an overwhelming variety of categories, topics and more, much more. In the following paragraphs we introduce you into how the forum functions.
 
 <img width="945" alt="Schermafbeelding 2022-06-22 om 10 56 12" src="https://user-images.githubusercontent.com/69151168/174988149-81143fa2-32b0-4c1b-9390-5cda5b0beb4b.png">
 
@@ -16,14 +16,14 @@ Here you find all the categories of the forum, followed by the number of topic i
 With the 'magnifying glass' you can also search for a particular category.
 
 ### Latest ### 
-Under this heading you will find the topics chronologically ordered (from new to old) according to the activity that took place in this topic. 
+Under this heading you will find the topics chronologically ordered (from new to old), according to the activity that took place in this topic. 
 
 ### New (x) ###
-If there is a new topic this category will show. New (6) means that there are six new topics since you last visited the forum.
+If there is a new topic, this category will show. New (6) means that there are six new topics, since you last visited the forums.
 When there is nothing new this category is absent. So there is no New (0).
 
 ### Unread (x) ###
-If there is an unread item in an already existing topic (a reply) this category will show. Unread (6) means that there are six topic where one or more new replies have been made. 
+If there is an unread item in an already existing topic (a reply), this category will show. Unread (6) means that there are six topic where one or more new replies have been made. 
 
 ### Categories ###
 OGS forum has a lot of categories and subcategories. To name just a few of the categories:
