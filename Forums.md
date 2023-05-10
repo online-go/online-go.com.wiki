@@ -7,6 +7,11 @@ When you first visit the OGS forums, you see an overwhelming variety of categori
 
 <img width="945" alt="Schermafbeelding 2022-06-22 om 10 56 12" src="https://user-images.githubusercontent.com/69151168/174988149-81143fa2-32b0-4c1b-9390-5cda5b0beb4b.png">
 
+In the experimental navbar Forums is placed under Community.
+
+<img width="467" alt="Scherm­afbeelding 2023-05-10 om 08 19 24" src="https://github.com/online-go/online-go.com/assets/69151168/d0a138f6-4137-4617-85a1-2265d1969e71">
+
+
 ## Top left ## 
 
 <img width="383" alt="Schermafbeelding 2022-06-22 om 10 58 25" src="https://user-images.githubusercontent.com/69151168/174988643-697478ad-93d2-4901-bff4-848d92a303ce.png">
