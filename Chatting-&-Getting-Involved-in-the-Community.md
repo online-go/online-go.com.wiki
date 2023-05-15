@@ -1,20 +1,7 @@
 _We are happy to say that we have a lot of not only good but also very friendly and helpful players who are glad to help with any questions or issues._ 
 
-There are several ways to communicate with other players at OGS:
-
-**Chatting**
-* [Chat Room](#chat-room) 
-* [Game Chat](#game-chat) 
-* [Personal Messages](#personal-messages) 
-* [Forums](#forums)
-* [Chat related problems](#chat-related-problems)
-* [Contacting a Moderator](#contacting-a-moderator)
-
-**Groups**
-* [Being Part of a Group](#being-part-of-a-group)
-
 # Preface
-
+There are several ways to communicate with other players at OGS. You can either chat (in the chat room, game chat, via personal messages or the forums) or join a group.
 OGS offers chat alongside games for the purpose of polite and enjoyable conversation between willing participants. Nobody is obliged to chat. Some people feel it is an imposition to do so, they would prefer to play in silence. If you prefer extreme silence, the Zen mode is the option for you. You will find the Zen mode in the right hand menu. Leaving Zen mode by clicking (z) again.
 
 <img width="205" alt="Scherm­afbeelding 2023-04-25 om 13 53 24" src="https://user-images.githubusercontent.com/69151168/234268559-2523e05f-73d9-4540-9a08-ef2383dce996.png">
@@ -22,7 +9,7 @@ OGS offers chat alongside games for the purpose of polite and enjoyable conversa
 The ability to chat on OGS is a privilege. If you abuse it, typically by abusing your opponent, you will lose that privilege. You will not necessarily be told about this. The moderators have no obligation whatsoever to tell you about this. Typically people, who are abusive to their opponents, are also abusive to moderators. If you have been particularly abusive, you will not be told, you will just be silenced.
 
 # Chat Room
-Chat is probably the fastest way to interact with many new players at once. Using the navbar you can navigate to Chat. 
+Chat is probably the fastest way to interact with many players at once. Using the navbar, you can navigate to Chat. 
 
 ![Navbar position](http://adamruzicka.cz/OGS/chat.jpg)
 
@@ -32,7 +19,7 @@ The chat page is divided into three columns. In the first column, you can see al
 
 To share something in the currently selected room, just type into the form at the bottom of the second column and hit enter. Be careful. Once sent, what you said cannot be taken back or deleted. The chat only loads a handful of past lines and you cannot load more history. It is intended only for casual chat or asking for a game. If you want to discuss a topic in more detail or need troubleshooting, using the [forums](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#forums) might be better suited. 
 
-* If you type a full username into your message the message will be highlighted red for that user. To make it easier just hit "tab" after typing several of the first letters and the page will auto-fill the rest.
+* If you type a full username into your message, the message will be highlighted red for that user. To make it easier, just hit "tab" after typing several of the first letters and the page will auto-fill the rest.
 
 * There are five colors users can have:<br> 
 ![#f03c14]( https://via.placeholder.com/15/000000/000000?Text=+) Black is a regular user.<br> 
