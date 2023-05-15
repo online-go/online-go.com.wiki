@@ -6,19 +6,39 @@ Whenever you finish a game on OGS, it is automatically queued for a free AI revi
 
 If you cannot see the graph in your finished games, it is possible you have disabled the AI review. You can enable it again by clicking "**Enable AI review**" in the right side "slide out" menu. The review is currently supported only for 9x9, 13x13, or 19x19 games.
 
-## The Win Ratio Bar
+## The Win Ratio Bar / Score Difference Bar
 
 ![](http://adamruzicka.cz/OGS/thebar.jpg)
  
-The bar below the players' names displays the computer's prediction of who is winning the game at the current move. In the example above, black is expected to win with 84,2% probability. 
+The bar below the players' names displays the computer's prediction of who is winning the game at the current move. In the example above, black is expected to win with 84.2% probability. 
 
-As you click through the moves, the estimation will always change to the current displayed move. The whole bar is clickable, and serves as a "drop down" menu. Should there be more AI reviews be desired for the current game (different engine or strength), you can click it and select another one.
+The Win Ratio Bar can be toggled to a Score Difference Bar by flipping the switch located below the display of key moves. This bar shows the estimated difference in score at the current move.
+
+As you click through the moves, the estimation will always change to the current displayed move. The whole bar is clickable, and serves as a "drop down" menu. Should more AI reviews be desired for the current game (different engine or strength), you can click it and select another one.
 
 ## The Graph
 
 ![](http://adamruzicka.cz/OGS/graph.jpg)
 
-**The graph** shows the win ratio progression throughout the whole match. The top is 100% estimated chance for Black's victory, bottom  100% for White's (also intuitively shown by the graph's colouring at any given point). The steep changes in either direction are usually the moves, you should focus the most attention on.
+**The graph** shows the win ratio progression throughout the whole match. In this example, the top is 100% estimated chance for Black's victory, bottom 100% for White's (also intuitively shown by the graph's colouring at any given point). The steep changes in either direction are usually the moves you should focus the most attention on. When the toggle switch is set to “Score,” the vertical axis will be expressed in points.
+
+----
+<img width="402" alt="Scherm­afbeelding 2023-05-15 om 11 47 36" src="https://github.com/online-go/online-go.com/assets/69151168/fc6bf104-5b2d-480c-b9d3-eb4df43bb1b3">
+
+The Win Ratio Bar: percentage showed of chance of winning.In this example: Black has won this game.
+
+---
+<img width="371" alt="Scherm­afbeelding 2023-05-15 om 11 47 54" src="https://github.com/online-go/online-go.com/assets/69151168/c8453805-1fb9-45fa-b14d-8d61853d71cb">
+
+The Score Difference Bar: instead of a percentage the points score is shown.
+
+---
+<img width="373" alt="Scherm­afbeelding 2023-05-15 om 11 51 55" src="https://github.com/online-go/online-go.com/assets/69151168/e883aa6c-dbf4-4a62-b2ff-fef50b75cf75">
+
+The orange button gives info on the AI that performed the game analysis.
+If the analysis is not yet performed or you want to start it at a certain move, you can start it by clicking the +.
+
+---
 
 **The vertical bar** is the current displayed move.
 
