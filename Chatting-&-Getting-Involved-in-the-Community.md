@@ -13,7 +13,7 @@ Chat is probably the fastest way to interact with many players at once. Using th
 
 ![Navbar position](http://adamruzicka.cz/OGS/chat.jpg)
 
-In the experimental navigation bar, you will find the Chat under Community.
+In the [experimental navigation bar](https://forums.online-go.com/t/new-experimental-nav-bar-available/44180), you will find the Chat under Community tab.
 
 <img width="554" alt="Scherm­afbeelding 2023-05-17 om 11 13 06" src="https://github.com/online-go/online-go.com/assets/69151168/4781e334-8c89-46e5-9654-f9af187466c0">
 
