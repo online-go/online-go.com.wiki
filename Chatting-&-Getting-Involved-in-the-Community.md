@@ -13,6 +13,11 @@ Chat is probably the fastest way to interact with many players at once. Using th
 
 ![Navbar position](http://adamruzicka.cz/OGS/chat.jpg)
 
+In the experimental navigation bar, you will find the Chat under Community.
+
+<img width="554" alt="Scherm­afbeelding 2023-05-17 om 11 13 06" src="https://github.com/online-go/online-go.com/assets/69151168/4781e334-8c89-46e5-9654-f9af187466c0">
+
+
 The chat page is divided into three columns. In the first column, you can see all the available rooms to chat in. There is a room for every language, but the English channel is usually the most active. There is also a separate room for any group you are subscribed to, and a "help" channel for asking for help.
 
 ![General chat](http://adamruzicka.cz/OGS/generalchat.jpg)
