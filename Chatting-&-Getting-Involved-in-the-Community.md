@@ -1,9 +1,9 @@
-_We are happy to say that we have a lot of not only good but also very friendly and helpful players, who are glad to help with any questions or issues._ 
+_We are happy to say that we have a lot of not only good but also very friendly and helpful players, who are glad to help with any question or issue._ 
 
 # Preface
 
 There are several ways to communicate with other players at OGS. You can either chat (in the chat room, game chat, via personal messages or the forums) or join a group.
-OGS offers chat alongside games for the purpose of polite and enjoyable conversation between willing participants. Nobody is obliged to chat. Some people feel it is an imposition to do so, they would prefer to play in silence. If you prefer extreme silence, the Zen mode is the option for you. You will find the Zen mode in the right hand menu. Leaving Zen mode by clicking (z) again.
+OGS offers chat alongside games for the purpose of polite and enjoyable conversation between willing participants. Nobody is obliged to chat. Some people feel it is an imposition to do so, they would prefer to play in silence. If you prefer extreme 'silence', the Zen mode is the option for you. You will find the Zen mode in the right hand menu. Leaving Zen mode by clicking (z) again.
 
 <img width="205" alt="Scherm­afbeelding 2023-04-25 om 13 53 24" src="https://user-images.githubusercontent.com/69151168/234268559-2523e05f-73d9-4540-9a08-ef2383dce996.png">
 
@@ -15,11 +15,11 @@ Chat is probably the fastest way to interact with many players at once. Using th
 
 ![Navbar position](http://adamruzicka.cz/OGS/chat.jpg)
 
-In the [experimental navigation bar](https://forums.online-go.com/t/new-experimental-nav-bar-available/44180), you will find the Chat under Community tab.
+In the [experimental navigation bar](https://forums.online-go.com/t/new-experimental-nav-bar-available/44180), you will find the Chat under the Community tab.
 
 <img width="554" alt="Scherm­afbeelding 2023-05-17 om 11 13 06" src="https://github.com/online-go/online-go.com/assets/69151168/4781e334-8c89-46e5-9654-f9af187466c0">
 
-The chat page is divided into three columns. In the _first column_, you can see all the available rooms to chat in. There is a room for every language, but the English channel is usually the most active. There is also a separate room for any group you are subscribed to, and a "help" channel for asking for help.
+The chat page is divided into three columns. In the _first column_, you can see all the available rooms to chat in. There is a room for a lot of languages, but the English channel is usually the most active. There is also a separate room for any group you are subscribed to, and a "help" channel for asking for help.
 
 ![General chat](http://adamruzicka.cz/OGS/generalchat.jpg)
 
@@ -37,15 +37,15 @@ The _third column_ show which players are available in the chat.
 
 The right column lists the users currently connected to the active room (public chat) or all group members currently online (group chat). Whenever you add chat to group chat, all group members will receive a chat notification at the speech bubble in the taskbar. When you click on the speech bubble, the group chat page will open and the notifications will be cleared.
  
-If you are a member of more than one group, and chat has been added to the chat for more than one of those groups, the cumulative total number of messages will show at the speech bubble and when you click on it, a display will open with a line for each group and the number of chat messages added to each. 
+If you are a member of more than one group, and chat has been added to the chat for more than one of those groups, the cumulative total number of messages will show at the speech bubble. When you click on it, a display will open with a line for each group and the number of chat messages added to each. 
 
-Clicking on one of the group lines will clear chat notifications for that group and you will be delivered to the relevant group’s chat page.
+Clicking on one of the group lines will clear chat notifications for that group, and you will be delivered to the relevant group’s chat page.
 
 You do not get chat notifications from public chat channels, but when you open the chat for a public channel, the display on the left-hand side of the screen will highlight in blue any chat channels to which you are connected and to which messages have been added since your last visit, together with a number showing how many. On mobile, to get this display, you need to tap the small hamburger to the left of the channel name near the top of the screen.
 
 # Game Chat
 
-Game chat is a chat that is linked to a specific game and visible only to players playing or watching that particular game. To learn more see the article under [playing games](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games#chatting-with-your-opponent-and-spectators).
+Game chat is a chat that is linked to a specific game, and is visible only to players playing or watching that particular game. To learn more; see the article under [playing games](https://github.com/online-go/online-go.com/wiki/The-game-view-and-playing-games#chatting-with-your-opponent-and-spectators).
 
 You can type a text in the Message box and then hit enter. The text will appear in the chat field above the Message box. The number of move will appear above the text in the chat field.
 
@@ -87,14 +87,15 @@ Please clearly state what your problem is. It makes the moderator's work easier 
 
 # Groups 
 
-Groups are a way for players to organize themselves for a specific purpose They can run their own tournaments, send members announcements, and have their own Ladders. Anyone can create a group but you can't create more than 2 groups.
+Groups are a way for players to organize themselves for a specific purpose. They can run their own tournaments, send members announcements, and have their own Ladders. Anyone can create a group, but you can't create more than 2 groups.
 You can navigate to the list of groups by visiting the Groups link on the top navbar or from the menu.
 From here you'll see a list of groups on the server sorted by popularity or search for a particular group using the search bar in the upper right.
+In the experimental navbar Groups can be found under the Community tab.
 
 From here you can navigate to the group of your choice by selecting the group itself.
 On each group page is a list of members (including admins), group news, Ladders, and Tournaments run by that group.
 
-# Group Privacy: Joining and Visibility
+## Group Privacy: Joining and Visibility
 
 Groups can have several different privacy settings. These settings allow the group administrator(s) to control who can join the group and who can see the details of the group. If anyone can join a group, the group is public. If only invites are allowed to join a group, the group is private.
 The content of a group can be visible (anyone, including non-group members can see all details), or hidden (only group members and moderators can see the group details).
