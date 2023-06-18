@@ -92,6 +92,33 @@ From left to right you see:
 
 <img width="585" alt="Schermafbeelding 2022-06-22 om 11 05 16" src="https://user-images.githubusercontent.com/69151168/174990191-af18e86d-5354-47c9-be72-94c209a1673a.png">
 
+## Extra info in Topic Table ##
+
+If you hover with your cursor over Replies, Views and Activity, some extra info is provided.
+
+---
+Activity: First / last post
+
+<img width="365" alt="Scherm­afbeelding 2023-06-18 om 07 54 34" src="https://github.com/online-go/online-go.com/assets/69151168/eaf24476-3e3d-469a-85b9-0eb0be0d9ac6">
+
+---
+Replies
+
+<img width="207" alt="Scherm­afbeelding 2023-06-18 om 07 53 22" src="https://github.com/online-go/online-go.com/assets/69151168/28b4e560-1d47-4d38-b075-6de33905a1ec">
+
+---
+Views
+
+<img width="334" alt="Scherm­afbeelding 2023-06-18 om 07 53 38" src="https://github.com/online-go/online-go.com/assets/69151168/10917c56-817e-4ded-8253-1464a6858f83">
+
+---
+**Clicking** on Replies
+
+<img width="244" alt="Scherm­afbeelding 2023-06-18 om 07 54 05" src="https://github.com/online-go/online-go.com/assets/69151168/cf281bc5-df89-4567-907e-5fb4b97fe6a2">
+
+---
+
+
 ## Within the topic ## 
 
 - **title**: title of topic.
