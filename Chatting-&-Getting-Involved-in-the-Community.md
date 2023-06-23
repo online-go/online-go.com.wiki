@@ -59,6 +59,7 @@ To converse privately with only one particular player, you have the option of ex
 
 :exclamation: Note that these messages are stored only for a couple of days and up to several lines. So make sure to save any important info elsewhere.
 
+
 # Forums
 
 Forums is the best place to discuss a particular topic for a longer time, talk about bugs or potential new features. Go to [forums.online-go.com](https://forums.online-go.com) or navigate there via the navbar or menu. You do not have to create a new account, as long as you are logged in on the game site. You just click log-in in the upper right corner and your account will automatically be linked. 
@@ -94,6 +95,8 @@ In the experimental navbar Groups can be found under the Community tab.
 
 From here you can navigate to the group of your choice by selecting the group itself.
 On each group page is a list of members (including admins), group news, Ladders, and Tournaments run by that group.
+
+:exclamation: If a admin of a group is no longer active, a group member can approach a moderator requesting they be made admins. For the sake of the continuity of a group, it is smart to have more admins!
 
 ## Group Privacy: Joining and Visibility
 
