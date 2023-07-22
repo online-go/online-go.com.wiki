@@ -1,16 +1,12 @@
-Tournaments
+Introduction
 ===========
 
 Tournaments are a nice place where you can play with others in a competitive environment. The first, second and third place winner get a trophy added to their Trophies section on their Profile page. If you want to know how one performs in the tournaments you can take a look there.
 
-Trophies | 1st | 2nd | 3rd
-----|-----|----|----
-9x9 | ![gold trophy](https://cdn.online-go.com/5.0/img/trophies/gold_tourn_9.png) | ![silver trophy](https://cdn.online-go.com/5.0/img/trophies/silver_tourn_9.png)| ![bronze trophy](https://cdn.online-go.com/5.0/img/trophies/bronze_tourn_9.png)
-13x13 | ![gold trophy](https://cdn.online-go.com/5.0/img/trophies/gold_tourn_13.png) | ![silver trophy](https://cdn.online-go.com/5.0/img/trophies/silver_tourn_13.png)| ![bronze trophy](https://cdn.online-go.com/5.0/img/trophies/bronze_tourn_13.png)
-19x19 | ![gold trophy](https://cdn.online-go.com/5.0/img/trophies/gold_tourn_19.png) | ![silver trophy](https://cdn.online-go.com/5.0/img/trophies/silver_tourn_19.png)| ![bronze trophy](https://cdn.online-go.com/5.0/img/trophies/bronze_tourn_19.png)
+This chapter is divided into four parts. The first deals with **playing in tournaments.**  The second part is about what **types of tournaments** there are. The third part is about **how to set up a tournament**. The second part is about what types of tournaments there are. Anything that doesn't fit into the first three parts, is dealt with in the last part: **Miscellaneous & Conclusion**.
 
-Tournament Overview
--------------------
+1   Playing in tournaments
+===========
 
 You can access the tournament overview page via the top bar
 ![Navbar](http://adamruzicka.cz/OGS/tournaments.jpg)
@@ -65,44 +61,20 @@ OGS hosts 9 tournaments which are held on a regular schedule. 5 correspondence, 
 
 You can join an AST by clicking the trophy in the top right corner of the screen. If an AST does not reach the required number of participants, it will not start and after 5 minutes will will automatically cease to exist. Within the 5 minutes period you still can join the tournament (so that it does reach the required number of participants). This can be done via [tournaments page](https://online-go.com/tournaments), select Live and then the tournament you wish to join.
 
-You can also watch the games of other players in the AST by clicking the "little goban" (cross with a black and a white stone) left of the profile pic/name player of the game you wish to watch. Clicking on the name of the player brings you to the players profile (with statistics), where you can also watch a game of that player. This is not only restricted to ASTs, but with all tournaments and games a player is participating in.  
+You can also watch the games of other players in the AST by clicking the "little goban" (cross with a black and a white stone) left of the profile pic/name player of the game you wish to watch. Clicking on the name of the player brings you to the players profile (with statistics), where you can also watch a game of that player. This is not only restricted to ASTs, but with all tournaments and games a player is participating in. 
 
-OGS Title Tournaments
----------------------
 
-OGS hosts 13 Title Tournaments with their own set of trophies and an additional trophy for the current title holder.
+2   Types of tournaments
+===========
 
-Title Trophies | 1st | 2nd | 3rd
----------------|-----|-----|-----
-9x9 | ![](https://cdn.online-go.com/5.0/img/trophies/gold_title_9.png) | ![](https://cdn.online-go.com/5.0/img/trophies/silver_title_9.png) | ![](https://cdn.online-go.com/5.0/img/trophies/bronze_title_9.png)
-13x13 | ![](https://cdn.online-go.com/5.0/img/trophies/gold_title_13.png) | ![](https://cdn.online-go.com/5.0/img/trophies/silver_title_13.png) | ![](https://cdn.online-go.com/5.0/img/trophies/bronze_title_13.png)
-19x19 | ![](https://cdn.online-go.com/5.0/img/trophies/gold_title_19.png) | ![](https://cdn.online-go.com/5.0/img/trophies/silver_title_19.png) | ![](https://cdn.online-go.com/5.0/img/trophies/bronze_title_19.png)
+blitz, live, correspondence, ast
 
-There is also a separate trophy for the current title holder.
+swiss, round robin, etc
 
-Title | Trophy 
-------|--------
-Honibo 19x19 | ![](https://cdn.online-go.com/5.0/img/trophies/honinbo_19.png)
-Meijin 19x19 | ![](https://cdn.online-go.com/5.0/img/trophies/meijin_19.png)
-Mingren 19x19 | ![](https://cdn.online-go.com/5.0/img/trophies/mingren_19.png)
-Tianyuan 19x19 | ![](https://cdn.online-go.com/5.0/img/trophies/tianyuan_19.png)
-Alan Turing 19x19| ![](https://cdn.online-go.com/5.0/img/trophies/alan_turing_19.png)
-Kuksu 19x19 | ![](https://cdn.online-go.com/5.0/img/trophies/kuksu_19.png)
-Oza 13x13 | ![](https://cdn.online-go.com/5.0/img/trophies/oza_13.png)
-Honibo 9x9 | ![](https://cdn.online-go.com/5.0/img/trophies/honinbo_9.png)
-Meijin 9x9 | ![](https://cdn.online-go.com/5.0/img/trophies/meijin_9.png)
-Mingren 9x9 | ![](https://cdn.online-go.com/5.0/img/trophies/mingren_9.png)
-Tianyuan 9x9 | ![](https://cdn.online-go.com/5.0/img/trophies/tianyuan_9.png)
-Alan Turing 9x9| ![](https://cdn.online-go.com/5.0/img/trophies/alan_turing_9.png)
-Kuksu 9x9 | ![](https://cdn.online-go.com/5.0/img/trophies/kuksu_9.png)
 
-The current Title holders are listed on the page of the [OGS Title Tournaments](https://online-go.com/group/515) Group. 
+3   Creating Tournaments
+===============
 
-Each title tournament is announced a week in advance. If you want to participate in any of the title tournaments, you can wait until they are announced or you can go to the [OGS Title Tournaments](https://online-go.com/group/515) Group and join them there.
-
-# Creating Custom Tournaments
-
-### Introduction
 In regular games, [OGS](https://online-go.com) has a wide range of options for everything from rules to clock types and board sizes.  OGS also supports a large number of languages and groups, which allows our diverse community to come together in a variety of different ways. 
 
 These factors can be brought together to create all sorts of interesting **Custom Tournaments**.
@@ -189,12 +161,54 @@ Lastly, there is a check box to decide whether or not to allow provisional playe
 :exclamation: Remember to SAVE your tournament  
 After you have saved your tournament, three new options appear under the tournament name: 'Edit Tournament', 'Start Tournament Now' and 'Delete Tournament'.
 
-### A Final Note
+4 Miscellaneous & Conclusion
+========
 
-The [OGS Forums](https://forums.online-go.com/) is a great place to raise any questions you might still have or to just share your confusion with others.  Have fun creating and participating in OGS tournaments.  It is a great feature of the site.
+**Trophies**
 
-If you have created a tournament, don't forget to advertise it. It would be a pity after you put time and energy in creating a tournament and nobody showed up. You can announce your tournament on the OGS forum (category Announcements), or via social media, other go servers and private messages when you play others. Be careful not to spam!
+- Trophies: if you do well in a tournament, you can win a trophy. In the following tables, you see what kind of trophy you can win. If win, or come in second or third, you get a trophy that will be shown on your profile page.
 
-The OGS forum announcements is not restricted to OGS tournaments. It is also open for non OGS go tournaments.
+Trophies | 1st | 2nd | 3rd
+----|-----|----|----
+9x9 | ![gold trophy](http****s://cdn.online-go.com/5.0/img/trophies/gold_tourn_9.png) | ![silver trophy](https://cdn.online-go.com/5.0/img/trophies/silver_tourn_9.png)| ![bronze trophy](https://cdn.online-go.com/5.0/img/trophies/bronze_tourn_9.png)
+13x13 | ![gold trophy](https://cdn.online-go.com/5.0/img/trophies/gold_tourn_13.png) | ![silver trophy](https://cdn.online-go.com/5.0/img/trophies/silver_tourn_13.png)| ![bronze trophy](https://cdn.online-go.com/5.0/img/trophies/bronze_tourn_13.png)
+19x19 | ![gold trophy](https://cdn.online-go.com/5.0/img/trophies/gold_tourn_19.png) | ![silver trophy](https://cdn.online-go.com/5.0/img/trophies/silver_tourn_19.png)| ![bronze trophy](https://cdn.online-go.com/5.0/img/trophies/bronze_tourn_19.png)
+
+OGS hosts 13 Title Tournaments with their own set of trophies and an additional trophy for the current title holder. In the following table the trophies for the OGS Title Tournaments are shown.
+
+Title Trophies | 1st | 2nd | 3rd
+---------------|-----|-----|-----
+9x9 | ![](https://cdn.online-go.com/5.0/img/trophies/gold_title_9.png) | ![](https://cdn.online-go.com/5.0/img/trophies/silver_title_9.png) | ![](https://cdn.online-go.com/5.0/img/trophies/bronze_title_9.png)
+13x13 | ![](https://cdn.online-go.com/5.0/img/trophies/gold_title_13.png) | ![](https://cdn.online-go.com/5.0/img/trophies/silver_title_13.png) | ![](https://cdn.online-go.com/5.0/img/trophies/bronze_title_13.png)
+19x19 | ![](https://cdn.online-go.com/5.0/img/trophies/gold_title_19.png) | ![](https://cdn.online-go.com/5.0/img/trophies/silver_title_19.png) | ![](https://cdn.online-go.com/5.0/img/trophies/bronze_title_19.png)
+
+There is also a separate trophy for the current title holder.
+
+Title | Trophy 
+------|--------
+Honibo 19x19 | ![](https://cdn.online-go.com/5.0/img/trophies/honinbo_19.png)
+Meijin 19x19 | ![](https://cdn.online-go.com/5.0/img/trophies/meijin_19.png)
+Mingren 19x19 | ![](https://cdn.online-go.com/5.0/img/trophies/mingren_19.png)
+Tianyuan 19x19 | ![](https://cdn.online-go.com/5.0/img/trophies/tianyuan_19.png)
+Alan Turing 19x19| ![](https://cdn.online-go.com/5.0/img/trophies/alan_turing_19.png)
+Kuksu 19x19 | ![](https://cdn.online-go.com/5.0/img/trophies/kuksu_19.png)
+Oza 13x13 | ![](https://cdn.online-go.com/5.0/img/trophies/oza_13.png)
+Honibo 9x9 | ![](https://cdn.online-go.com/5.0/img/trophies/honinbo_9.png)
+Meijin 9x9 | ![](https://cdn.online-go.com/5.0/img/trophies/meijin_9.png)
+Mingren 9x9 | ![](https://cdn.online-go.com/5.0/img/trophies/mingren_9.png)
+Tianyuan 9x9 | ![](https://cdn.online-go.com/5.0/img/trophies/tianyuan_9.png)
+Alan Turing 9x9| ![](https://cdn.online-go.com/5.0/img/trophies/alan_turing_9.png)
+Kuksu 9x9 | ![](https://cdn.online-go.com/5.0/img/trophies/kuksu_9.png)
+
+The current Title holders are listed on the page of the [OGS Title Tournaments](https://online-go.com/group/515) Group. 
+
+Each title tournament is announced a week in advance. If you want to participate in any of the title tournaments, you can wait until they are announced or you can go to the [OGS Title Tournaments](https://online-go.com/group/515) Group and join them there.
+
+**Other info**
+- The [OGS Forums](https://forums.online-go.com/) is a great place to raise any questions you might still have or to just share your confusion with others.  Have fun creating and participating in OGS tournaments.  It is a great feature of the site.
+
+- If you have created a tournament, don't forget to advertise it. It would be a pity after you put time and energy in creating a tournament and nobody showed up. You can announce your tournament on the OGS forum (category Announcements), or via social media, other go servers and private messages when you play others. Be careful not to spam!
+
+- The OGS forum announcements is not restricted to OGS tournaments. It is also open for non OGS go tournaments.
 
 
