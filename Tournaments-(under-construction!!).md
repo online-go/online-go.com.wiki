@@ -9,28 +9,36 @@ This chapter is divided into four parts. The first deals with **playing in tourn
 ===========
 
 You can access the tournament overview page via the top bar
+
 ![Navbar](http://adamruzicka.cz/OGS/tournaments.jpg)
 
-The Tournament overview page consists of 4 subpages: Schedule, Live, Correspondence and Archive.
+Or if you use the new experimental navbar
 
-![Tournaments](http://adamruzicka.cz/OGS/tournament.jpg)
+<img width="528" alt="Scherm­afbeelding 2023-07-24 om 10 26 28" src="https://github.com/online-go/online-go.com/assets/69151168/0c7ff510-0ab0-45d8-af45-61a33edb3ab2">
 
-On the **Schedule** section you can see when the next [Automatic Sitewide Tournament](#automatic-sitewide-tournament) starts.
+The Tournament overview page consists of 5 subpages: My Tournaments, Schedule, Live, Correspondence and Archive.
 
-The **Archive** section contains all tournaments which have already ended.
+<img width="1016" alt="Scherm­afbeelding 2023-07-24 om 10 27 53" src="https://github.com/online-go/online-go.com/assets/69151168/efc5645d-52d4-4a61-9f78-40dd4145c55a">
 
-The **Live** section shows all *live* and *blitz* tournaments which are open for registration or running at the moment. Similarly for the **Correspondence** section.
-
-The tournaments list
--------------------
+- **My Tournaments:** the tournaments you have participated in and also your ongoing tournaments.
+- **Schedule** when the next [Automatic Sitewide Tournament](#automatic-sitewide-tournament) starts.
+- **Live**: shows all *live* and *blitz* tournaments which are open for registration or running at the moment.  
+- **Correspondence:** shows all *correspondence* tournaments which are open for registration or running at the moment.
+- **Archive** contains all tournaments which have already ended.
 
 The tournaments list shows an icon for the play speed, the icon of the group it belongs to and the name of the tournament. 
-In the **When** column you can see the scheduled start time of the tournament.
-The **Time Control** column shows you the used time control in a compact writing.
-**Size** lists the size of the board the tournament is played on and the **Players** column shows how many players already registered for the tournament.
-Under **Ranks** you can see the rank restriction of the tournament. Only players within the listed ranks are allowed to register for that tournament.
 
-If you see an open tournament that you wish to join select it to be taken to the [Tournament overview page](#tournament-overview-page).
+- **When**: scheduled start time of the tournament.
+- **Time Control** used time control in a compact writing.
+- **Size** size of the board the tournament is played on.
+- **Players** number of players already registered for the tournament.
+- **Ranks** rank restriction of the tournament. Only players within the listed ranks are allowed to register.
+
+=====
+
+If you see an open tournament, that you wish to join select it to be taken to the [Tournament overview page](#tournament-overview-page).
+
+
 
 Tournament overview page
 ------------------------
