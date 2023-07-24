@@ -79,6 +79,21 @@ blitz, live, correspondence, ast
 
 swiss, round robin, etc
 
+https://en.wikipedia.org/wiki/Round-robin_tournament
+
+https://senseis.xmp.net/?RoundRobin
+
+https://en.wikipedia.org/wiki/Tournament#Knockout
+
+https://senseis.xmp.net/?SingleKnockoutTournamentFormat
+(variant: https://senseis.xmp.net/?OpenGotha)
+
+https://senseis.xmp.net/?DoubleKnockoutTournamentFormat
+
+https://en.wikipedia.org/wiki/Swiss-system_tournament
+
+https://senseis.xmp.net/?Swiss
+
 
 3   Creating Tournaments
 ===============
@@ -172,9 +187,15 @@ After you have saved your tournament, three new options appear under the tournam
 4 Miscellaneous & Conclusion
 ========
 
-**Trophies**
+- The [OGS Forums](https://forums.online-go.com/) is a great place to raise any questions you might still have or to just share your confusion with others.  Have fun creating and participating in OGS tournaments.  It is a great feature of the site.
 
-- Trophies: if you do well in a tournament, you can win a trophy. In the following tables, you see what kind of trophy you can win. If win, or come in second or third, you get a trophy that will be shown on your profile page.
+- If you have created a tournament, don't forget to advertise it. It would be a pity after you put time and energy in creating a tournament and nobody showed up. You can announce your tournament on the OGS forum (category Announcements), or via social media, other go servers and private messages when you play others. Be careful not to spam!
+
+- The OGS forum announcements is not restricted to OGS tournaments. It is also open for non OGS go tournaments.
+
+- **Trophies**
+
+- if you do well in a tournament, you can win a trophy. In the following tables, you see what kind of trophy you can win. If win, or come in second or third, you get a trophy that will be shown on your profile page.
 
 Trophies | 1st | 2nd | 3rd
 ----|-----|----|----
@@ -211,12 +232,3 @@ Kuksu 9x9 | ![](https://cdn.online-go.com/5.0/img/trophies/kuksu_9.png)
 The current Title holders are listed on the page of the [OGS Title Tournaments](https://online-go.com/group/515) Group. 
 
 Each title tournament is announced a week in advance. If you want to participate in any of the title tournaments, you can wait until they are announced or you can go to the [OGS Title Tournaments](https://online-go.com/group/515) Group and join them there.
-
-**Other info**
-- The [OGS Forums](https://forums.online-go.com/) is a great place to raise any questions you might still have or to just share your confusion with others.  Have fun creating and participating in OGS tournaments.  It is a great feature of the site.
-
-- If you have created a tournament, don't forget to advertise it. It would be a pity after you put time and energy in creating a tournament and nobody showed up. You can announce your tournament on the OGS forum (category Announcements), or via social media, other go servers and private messages when you play others. Be careful not to spam!
-
-- The OGS forum announcements is not restricted to OGS tournaments. It is also open for non OGS go tournaments.
-
-
