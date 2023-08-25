@@ -126,7 +126,7 @@ You can move between variations by using the up and down keys on your keyboard.
 If you want to share a variation (aka board position) with other members in the [chat](#chat), you can name your variation and click "Share." If you do not name the variation, the system will consecutively number it (e.g., Variation 7). A variation becomes its own line item in a chat; it cannot be embedded in a larger paragraph. You can hide the variation from your opponent until the game ends my using [malkovich chat](#malkovich-chat).
 ![Variation sharing](http://adamruzicka.cz/OGS/variation.jpg)
 
-Planing conditional moves
+Planning conditional moves
 -------------------------
 
 :grey_exclamation: *This feature is available to the players only if **In-game analysis** is not disabled for the game.*
@@ -137,13 +137,13 @@ When you are playing a correspondence game, it is often the case that you can an
 
 ![Conditional planner](http://adamruzicka.cz/OGS/conditional.jpg)
 
-After entering the conditional move planner you can start your planning by simply making moves on the board. You'll see your "conditional move tree" (shown above) grow as you plan out your moves. To make plans for different responses from your opponent, simply click the move in the conditional move planer and continue making moves.
+After entering the conditional move planner you can start your planning by simply making moves on the board. You'll see your "conditional move tree" (shown above) grow as you plan out your moves. To make plans for different responses from your opponent, simply click the move in the conditional move planner and continue making moves.
 
 To remove a variation, click the response move (in this case 'black') to see a red :x: appear. Clicking the red :x: will remove that conditional move branch.
 
 Once you are done, click **Accept conditional moves** to save your changes.
 
-:bangbang: If your opponent makes a move, the conditional move planer will close immediately without further notice.  
+:bangbang: If your opponent makes a move, the conditional move planner will close immediately without further notice.  
 
 # How and when to end a game
 
@@ -253,7 +253,7 @@ This opens a window with details of the **game settings**:
 ### [Analyze game](#explore-variations)
 Opens the *move tree*
 
-### [Plan conditional moves](#planing-conditional-moves)
+### [Plan conditional moves](#planning-conditional-moves)
 Opens the *conditional move tree*
 
 ### [Pause game](#pausing-and-resuming-a-game)
