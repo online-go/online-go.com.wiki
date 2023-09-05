@@ -96,9 +96,9 @@ Further chat shortcuts are summarised on the OGS forums post [here](https://foru
 
 **Left/Right arrow** – go one move back/forward.
 
-## And there is more
+## Forum Shortcuts
 
-Here you find more info on Keyboard Shortcuts:
+Here you find more info on Keyboard Shortcuts in the forum (based on Discourse):
 
 <img width="285" alt="Scherm­afbeelding 2023-04-23 om 18 16 38" src="https://user-images.githubusercontent.com/69151168/233851601-6eb9e443-078c-41f6-a013-55b2c269169d.png">
 
