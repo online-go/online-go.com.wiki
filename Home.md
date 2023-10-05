@@ -48,8 +48,10 @@ Below you should find answers to pretty much any question about using OGS servic
 * [Groups and Being a Part of Them](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#being-a-part-of-a-group)
 
 ### [Tournaments](https://github.com/online-go/online-go.com/wiki/Tournaments)
-* [About Tournaments](https://github.com/online-go/online-go.com/wiki/Tournaments)
-* [Creating Custom Tournaments](https://github.com/online-go/online-go.com/wiki/Tournaments#creating-custom-tournaments)
+* [Playing in  Tournaments](https://github.com/online-go/online-go.com/wiki/Tournaments#1---playing-in-tournaments)
+* [Types of tournaments](https://github.com/online-go/online-go.com/wiki/Tournaments#2---types-of-tournaments)
+* [Creating Custom Tournaments](https://github.com/online-go/online-go.com/wiki/Tournaments#3---creating-tournaments)
+* [Miscellaneous &amp; Conclusion](https://github.com/online-go/online-go.com/wiki/Tournaments#4---miscellaneous--conclusion)
 
 ### [[Ladders|OGS Ladders]]
 * [[Ladders-basics|OGS Ladders#ladders-basics]]
