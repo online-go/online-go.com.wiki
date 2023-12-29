@@ -4,7 +4,7 @@ _This concept is currently in the early stages of a trial_
 
 Traditionally OGS was moderated by a small group of hand-picked long-standing members.   
 
-It had to be a small group, because the types of "powers" that these moderators have are extensive.
+It had to be a small group, because the types of "powers" that these moderators have are extensive, and the burden is high (full moderators have received death threat and other nastiness from outraged or trollish users).
 
 This approach does not scale, so OGS is moving to enable more of the community to be involved in moderation by putting place tools to give the wider group of people the ability to act on most routine types of report.
 
