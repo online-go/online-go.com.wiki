@@ -1,0 +1,44 @@
+_This concept is currently in the early stages of a trial_
+
+# Community Moderation - what's it all about?
+
+Traditionally OGS was moderated by a small group of hand-picked long-standing members.   
+
+It had to be a small group, because the types of "powers" that these moderators have are extensive.
+
+This approach does not scale, so OGS is moving to enable more of the community to be involved in moderation by putting place tools to give the wider group of people the ability to act on most routine types of report.
+
+# What will I be able to do?
+
+A Community Moderator can vote on specific outcomes for reports.
+
+For example, you may be offered voting options like
+
+ - Cheated game: Annul the game and warn the cheater.
+ - Attempted cheating: warn the cheater.
+ - No cheating: inform the reporter.
+
+When a consensus is reached (typically 3 votes) the voted action happens.
+
+No further moderation or other human involvement is needed - suitable canned messages are sent as needed.
+
+The "canned messages" take into account whether the reported person is a beginner or not.
+
+You will also be able to vote to "escalate the issue".   This is an action that will happen immediately if you chose it: the report will go to the "full moderator" queue for their attention..
+
+# What won't I be able to do?
+
+ - Suspend user's accounts.   This is a decision that is taken by full moderators in the case of repeat or very serious offenders.
+
+ - Talk to the users about their reports.
+
+Technically, you could approach the users, but the system doesn't provide a mechanism, and it's not really intended.   If the users need to be talked to, it's best to escalate this to a full moderator - as much for your sanity as the users'.
+
+The intent is the Community Moderation should not be a burden on community members, and should not get you involved in "heated discussions" or "difficult decisions".
+
+# When should I escalate.
+
+That's easy:
+
+ - “Vote on reports that are clear, escalate ones that are not”
+
