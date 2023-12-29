@@ -10,6 +10,8 @@ This approach does not scale, so OGS is moving to enable more of the community t
 
 # What will I be able to do?
 
+You will get access to a page that shows you reports from users.
+
 A Community Moderator can vote on specific outcomes for reports.
 
 For example, you may be offered voting options like
