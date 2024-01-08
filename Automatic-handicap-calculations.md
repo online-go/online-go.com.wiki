@@ -59,7 +59,7 @@ rank difference | handicap | komi
 24-26 | 9 | 5.5
 27-29 | 10 | 0.5
 30 | 11? | -4.5
-\>30 | ?? | 5.5
+\>30 | ?? | ??
 
 ## Example
 
