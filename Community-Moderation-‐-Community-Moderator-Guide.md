@@ -52,7 +52,9 @@ That's easy:
 
 ... BUT
 
-we encourage you to err on the side of "vote if you can", because there is no harm.  If your vote turns out to be not really the best thing, others will vote differently and it gets escalated anyhow :)
+we encourage you to err on the side of "vote if you can", because there is no harm.  
+
+If your vote turns out to be not really the best thing, others will vote differently and it gets escalated anyhow :)
 
 On the other hand, if you're actually right, and you vote, and everyone agrees, then that's one less report that needs more attention.
 
