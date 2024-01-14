@@ -44,7 +44,7 @@ Technically, you could approach the users, but the system doesn't provide a mech
 
 The intent is the Community Moderation should not be a burden on community members.  So it should not get you involved in "heated discussions" or "difficult decisions".
 
-# When should I escalate.
+# When should I escalate?
 
 That's easy:
 
