@@ -26,7 +26,11 @@ No further moderation or other human involvement is needed - suitable canned mes
 
 The "canned messages" take into account whether the reported person is a beginner or not.
 
-You will also be able to vote to "escalate the issue".   This is an action that will happen immediately if you chose it: the report will go to the "full moderator" queue for their attention..
+You will also be able to vote to "escalate the issue".   This is an action that will happen immediately if you chose it: the report will go to the "full moderator" queue for their attention.
+
+## Disputed votes
+
+As soon as an issue has differing votes, it is automatically escalated.
 
 # What won't I be able to do?
 
