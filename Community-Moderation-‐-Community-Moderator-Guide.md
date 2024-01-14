@@ -42,7 +42,7 @@ As soon as an issue has differing votes, it is automatically escalated.
 
 Technically, you could approach the users, but the system doesn't provide a mechanism, and it's not really intended.   If the users need to be talked to, it's best to escalate this to a full moderator - as much for your sanity as the users'.
 
-The intent is the Community Moderation should not be a burden on community members, and should not get you involved in "heated discussions" or "difficult decisions".
+The intent is the Community Moderation should not be a burden on community members.  So it should not get you involved in "heated discussions" or "difficult decisions".
 
 # When should I escalate.
 
