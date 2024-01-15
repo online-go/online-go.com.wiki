@@ -24,7 +24,7 @@ When on the review screen you have several tools at your disposal:
 - **Variations and chat**: With these tools observers can chat and ask questions or share their own variations.
 
 **If you wish to pass control to another player so he/she can comment on moves and create branches for everyone, just click on his/her name anywhere in chat and select "pass control."**
-If you want to go to a specific move in the game, you can do so by appending the move number to the game url, e.g. https://online-go.com/game/game number/move number will skip to the desired move in that game when you open it.
+If you want to go to a specific move in the game, you can do so by appending the move number to the game url, e.g. https://online-go.com/game/game-number/move-number will skip to the desired move in that game when you open it.
 
 # Create & Delete a Demo Board
 A demo board is very similar to a review, with the difference that there is no main branch of a played game already created, but you are placing the moves from the start. This is useful to record games you played on a real board or to relay and comment on tournaments and other games not played at OGS.
