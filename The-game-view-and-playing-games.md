@@ -169,7 +169,14 @@ Some Guidelines:
 
 # Scoring (the stone removal phase)
 
-When both players pass consecutively, the game enters the stone removal phase. The OGS system automatically provides a **preliminary scoring** of the game, so the players don't have to count every point every game. **Check the status of groups** and verify that all borders are closed. If the status of the board is marked correctly, both players should click "Accept" to end the game.
+When both players pass consecutively, the game enters the stone removal phase. 
+
+The OGS system automatically provides a **preliminary scoring** of the game, so the players don't have to count every point every game. 
+
+** The preliminary scoring is not the final score.   Players have to agree on life and death status of stones.
+ 
+
+**Check the status of groups** and verify that all borders are closed. If the status of the board is marked correctly, both players should click "Accept" to end the game.
 
 _Intermezzo: counting_
 
@@ -177,7 +184,7 @@ When you play go in a non-digital context (in real life), you will have to do th
 
 Under **Japanese rules**, a player’s score can be computed as either their territory plus their opponent’s dead/captured stones, or their territory minus their own dead/captured stones. Under **Chinese rules**, each player’s score can be computed as either their territory plus their own living stones, or their territory minus their own dead/captured stones, if pass stones are used.
 
-Back to the digital scoring on OGS. Sometimes the system marks the status of groups incorrectly.  This can be due to seki or hanging connections. The players should toggle the status of stones/territory by clicking on them. For example, stones and territory that you have captured will be marked as yours, or if the system has marked some of your stones as dead, when they are actually in seki, you can reverse that marking. 
+Back to the digital scoring on OGS. Sometimes the preliminary score has the status of groups incorrect.  This can be due to seki or hanging connections. The players should toggle the status of stones/territory by clicking on them. For example, stones and territory that you have captured will be marked as yours, or if the system has marked some of your stones as dead, when they are actually in seki, you can reverse that marking. 
 
 * Clicking on stones or spaces marks contiguous groups or territory
 * Shift-clicking on stones or spaces will mark items one at a time.
