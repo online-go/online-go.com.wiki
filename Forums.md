@@ -50,8 +50,8 @@ The OGS search function is not super, but there is a more advanced way of search
 
 <img width="103" alt="Schermafbeelding 2022-06-22 om 11 01 08" src="https://user-images.githubusercontent.com/69151168/174989230-d83399fb-df8e-48b3-843a-818aa9b938a5.png">
 
-### Three lying bars ### 
-The three lying bars include:
+### “Burger Menu” (three stacked horizontal lines) ### 
+The “Burger Menu” include:
 - **latest**: a chronological list (from newest till older) of topics where recently activity took place.
 - **new**: new topics appear here.
 - **unread**: new post at already existing topics.
