@@ -1,7 +1,7 @@
 OGS calculates automatic handicaps based on the players' *ratings* at the start of a game.
 
-* The weaker player plays black with zero or more handicap stones.
-* The stronger player plays white with a modified komi that depends on the number of stones.
+* If the ranks are within 1 (at least for direct challenges - not tournaments?? - [more info](https://forums.online-go.com/t/game-settings-handicap/49163/13?u=feijoa)), colors are assigned randomly.
+* Otherwise, the weaker player plays black with "one" or more handicap stones, and the stronger player plays white with a modified komi.
 
 Note that a handicap of 1 does not affect the starting position or gameplay, since black goes first as usual; it is only used to adjust komi.
 
@@ -18,6 +18,8 @@ In rengo games, the ranks of players on each side are averaged, with certain lim
 
 ## Handicap and komi tables
 
+See [this post](https://forums.online-go.com/t/draws-handicap-komi-changes-and-ranking-limits-lifted/50489) for the latest update.
+
 **19x19 games**
 
 rank difference | handicap | komi
@@ -26,9 +28,45 @@ rank difference | handicap | komi
 1-9 | equal to rank difference | 0.5
 10+ | 9 | 0.5
 
+**13x13 games**
+
+Rank Difference | Handicap Stones | AGA | Chinese | Ing | Japanese | Korean | New Zealand
+-- | -- | -- | -- | -- | -- | -- | --
+0 | 0 | 7.5 | 7.5 | 7.5 | 6.5 | 6.5 | 7
+1 | 1 | 3.5 | 3.5 | 3.5 | 2.5 | 2.5 | 3
+2 | 1 | -0.5 | -0.5 | -0.5 | -1.5 | -1.5 | -1
+3 | 2 | 7.5 | 7.5 | 7.5 | 6.5 | 6.5 | 7
+4 | 2 | 3.5 | 3.5 | 3.5 | 2.5 | 2.5 | 3
+5 | 2 | -0.5 | -0.5 | -0.5 | -1.5 | -1.5 | -1
+6 | 3 | 7.5 | 7.5 | 7.5 | 6.5 | 6.5 | 7
+7 | 3 | 3.5 | 3.5 | 3.5 | 2.5 | 2.5 | 3
+8 | 3 | -0.5 | -0.5 | -0.5 | -1.5 | -1.5 | -1
+9 | 4 | 7.5 | 7.5 | 7.5 | 6.5 | 6.5 | 7
+
+The pattern continues for higher rank differences.
+
+**9x9 games**
+
+Rank Difference | Handicap Stones | AGA | Chinese | Ing | Japanese | Korean | New Zealand
+-- | -- | -- | -- | -- | -- | -- | --
+0 | 0 | 7.5 | 7.5 | 7.5 | 6.5 | 6.5 | 7
+1 | 1 | 5.5 | 5.5 | 5.5 | 4.5 | 4.5 | 5
+2 | 1 | 3.5 | 3.5 | 3.5 | 2.5 | 2.5 | 3
+3 | 1 | 1.5 | 1.5 | 1.5 | 0.5 | 0.5 | 1
+4 | 1 | -0.5 | -0.5 | -0.5 | -1.5 | -1.5 | -1
+5 | 1 | -2.5 | -2.5 | -2.5 | -3.5 | -3.5 | -3
+6 | 2 | 7.5 | 7.5 | 7.5 | 6.5 | 6.5 | 7
+7 | 2 | 5.5 | 5.5 | 5.5 | 4.5 | 4.5 | 5
+8 | 2 | 3.5 | 3.5 | 3.5 | 2.5 | 2.5 | 3
+9 | 2 | 1.5 | 1.5 | 1.5 | 0.5 | 0.5 | 1
+
+The pattern continues for higher rank differences.
+
+## OLD METHOD
+
 *According to [this post](https://forums.online-go.com/t/aga-rules-handicap-and-komi-calculations-incorrect/5853/3) OGS uses the "[Old Japanese Recommendation](https://senseis.xmp.net/?HandicapForSmallerBoardSizes#toc8)" for smaller boards. However, note that komi depends only on the number of handicap stones for a given board size, and OGS adjusts them by 0.5 points presumably to avoid draws. There is also a maximum handicap of 9. The following is my interpretation of what should be happening. Please fill in details if you know more.*
 
-**9x9 games** 
+**9x9 games, OLD METHOD** 
 
 rank difference | handicap | komi
 -- | -- | --
@@ -43,7 +81,7 @@ rank difference | handicap | komi
 29-30 | 8 | -5.5
 \>30 | ? | ?
 
-**13x13 games**
+**13x13 games, OLD METHOD**
 
 rank difference | handicap | komi
 -- | -- | --
