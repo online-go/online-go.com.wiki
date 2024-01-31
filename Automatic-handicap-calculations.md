@@ -8,7 +8,9 @@ Note that a handicap of 1 does not affect the starting position or gameplay, sin
 ## Computation of number of stones
 
 1. Convert ratings to ranks using the [new (2021) formula](https://forums.online-go.com/t/2021-rating-and-rank-adjustments/33389) `ln(rating / 525) * 23.15`.  A value of 30, for example, is 1 dan, 29 is 1 kyu, and so on.
-2. Take the difference between the ranks.
+2. Take the difference between the ranks, with the following modifications:
+   1. If either player's deviation is >160, use a difference of zero.
+   2. If either player's deviation is >140, divide the difference by two.
 3. Round down to a whole number (or zero).
 4. See the following tables for handicap and komi values.
 
