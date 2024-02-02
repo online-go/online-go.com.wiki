@@ -14,7 +14,7 @@ You will get access to a page that shows you reports from users.
 
 A Community Moderator can vote on specific outcomes for reports.
 
-For example, you may be offered voting options like
+For example, you may be offered voting options on a "Cheating Report" like
 
  - Cheated game: Annul the game and warn the cheater.
  - Attempted cheating: warn the cheater.
