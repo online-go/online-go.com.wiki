@@ -123,3 +123,12 @@ Simple: 1m/move
 Byo-yomi: 20m+5x 30s  
 Canadian: 10m+ 3m/10  
 Absolute: 15m  
+
+# Automatch Time controls
+
+| Blitz  | Japanese Byo-yomi | Fischer | Canadian Byo-yomi|
+| ------------- | ------------- | ------------- | ------------- |
+| **9x9**  | 1m+3x10s  | 20s+10s up to 30s   | 1m+5m/30 |
+| **13x13**  | 3m+4x10s  | 20s+10s up to 30s   | 3m+5m/30 |
+| **19x19**  | 5m+5x10s  | 30s+10s up to 1m   | 5m+5m/30 |
+
