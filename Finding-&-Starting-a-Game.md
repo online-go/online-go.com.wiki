@@ -132,3 +132,8 @@ Absolute: 15m
 | **13x13**  | 3m+4x10s  | 20s+10s up to 30s   | 3m+5m/30 |
 | **19x19**  | 5m+5x10s  | 30s+10s up to 1m   | 5m+5m/30 |
 
+| Normal  | Japanese Byo-yomi | Fischer | Canadian Byo-yomi|
+| ------------- | ------------- | ------------- | ------------- |
+| **9x9**  | 5m+5x30s  | 3m+30s up to 5m   | 5m+5m/10 |
+| **13x13**  | 10m+4x30s  | 3m+30s up to 5m   | 10m+5m/10 |
+| **19x19**  | 20m+5x30s  | 3m+30s up to 5m   | 20m+5m/10 |
