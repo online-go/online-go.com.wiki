@@ -137,3 +137,11 @@ Absolute: 15m
 | **9x9**  | 5m+5x30s  | 3m+30s up to 5m   | 5m+5m/10 |
 | **13x13**  | 10m+4x30s  | 3m+30s up to 5m   | 10m+5m/10 |
 | **19x19**  | 20m+5x30s  | 3m+30s up to 5m   | 20m+5m/10 |
+
+| Correspondence  | Japanese Byo-yomi | Fischer | Canadian Byo-yomi|
+| ------------- | ------------- | ------------- | ------------- |
+| **9x9**  | 3d+3x1d  | 3d+1d up to 1w   | 3d+3d/3 |
+| **13x13**  | 5d+5x1d  | 3d+1d up to 1w   | 5d+5d/5 |
+| **19x19**  | 1w+5x1d  | 3d+1d up to 1w | 1w+5d/5 |
+
+Correspondence games pause on weekends.
