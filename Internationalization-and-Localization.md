@@ -4,7 +4,7 @@ OGS is available in 32 languages and counting.  This is an effort that is suppor
 
 ### `gettext`
 
-Any time you display a string in the UI, it should be wrapped in one of the functions from [translate.ts](https://github.com/online-go/online-go.com/blob/devel/src/lib/translate.ts).  These functions replicate the 
+Any time you display a string in the UI, it should be wrapped in one of the functions from [translate.ts](https://github.com/online-go/online-go.com/blob/devel/src/lib/translate.ts).  These functions replicate the API of [GNU gettext](https://en.wikipedia.org/wiki/Gettext).
 
 The simplest function in translate.ts is `gettext(msgid:string)`, but it is often used under the alias `_` for brevity.  At runtime, this function translates an English string to the user's language.
 
