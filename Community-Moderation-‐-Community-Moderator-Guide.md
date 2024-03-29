@@ -31,7 +31,7 @@ No further moderation or other human involvement is needed - suitable canned mes
 
 The "canned messages" take into account whether the reported person is a beginner or not.
 
-You can see the content of the canned messages that are sent for each situation [here](src/components/AccountWarning/CannedMessages.ts)
+You can see the content of the canned messages that are sent for each situation [here](https://github.com/online-go/online-go.com/blob/devel/src/components/AccountWarning/CannedMessages.ts).
 
 ## Escalation
 
