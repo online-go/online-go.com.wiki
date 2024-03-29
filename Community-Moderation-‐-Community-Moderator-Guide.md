@@ -23,11 +23,11 @@ For example, you may be offered voting options on a "Cheating Report" like
  - Call the game for the winner, and warn the cheater (*)
  - No cheating: inform the reporter.
 
-  ( * ) : note - votes to "call the game" are only available while the game is still in progress.
+   *   note - votes to "call the game" are only available while the game is still in progress.
 
-When a consensus is reached (typically 3 votes) the voted action happens.
+When a consensus is reached  (3 identical votes) the voted action happens.
 
-No further moderation or other human involvement is needed - suitable canned messages are sent as needed.
+No further moderation or other human involvement is needed - suitable canned messages are automatically sent as needed.
 
 The "canned messages" take into account whether the reported person is a beginner or not.
 
