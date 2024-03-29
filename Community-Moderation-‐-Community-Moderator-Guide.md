@@ -31,6 +31,8 @@ No further moderation or other human involvement is needed - suitable canned mes
 
 The "canned messages" take into account whether the reported person is a beginner or not.
 
+You can see the content of the canned messages that are sent for each situation [here](src/components/AccountWarning/CannedMessages.ts)
+
 ## Escalation
 
 You will also be able to vote to "escalate the issue".   This is an action that will happen immediately if you chose it: the report will go to the "full moderator" queue for their attention.
