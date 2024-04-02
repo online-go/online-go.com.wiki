@@ -36,8 +36,8 @@ Players have a limited number of incoming challenges at a time. You cannot chall
 * 6th to 10th place: 4 incoming challenges max
 * 11th place and below: 3 incoming challenges max
 
-In order to keep the ladder dynamic and the competitive spirit alive, you are not allowed to challenge someone again within 7 days of finishing your last game against them. This is to prevent that ladder players "cluster together" ad block the ladder rotation..
-Therefor you also may have only one active challenge per opponent.
+In order to keep the ladder dynamic and the competitive spirit alive, you are not allowed to challenge someone again within 7 days of finishing your last game against them. This is to prevent that ladder players "cluster together" and block the ladder rotation.
+Therefore, you also may have only one active challenge per opponent.
 
 
 What happens when you challenge someone in a ladder?
