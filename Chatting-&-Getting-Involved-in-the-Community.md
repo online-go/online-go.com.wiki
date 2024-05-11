@@ -96,6 +96,14 @@ In the experimental navbar Groups can be found under the Community tab.
 From here you can navigate to the group of your choice by selecting the group itself.
 On each group page is a list of members (including admins), group news, Ladders, and Tournaments run by that group.
 
+If you want to leave a group, click the **Leave Group button.**
+
+<img width="744" alt="Scherm­afbeelding 2024-05-11 om 07 59 14" src="https://github.com/online-go/online-go.com/assets/69151168/a42b1800-be76-462c-9d5d-fce0f6ed7d28">
+
+When you are an Admin and want to leave the group you first have to un-admin yourself via clicking your username. As a normal group member you can leave the group.
+
+<img width="242" alt="Scherm­afbeelding 2024-05-11 om 08 14 35" src="https://github.com/online-go/online-go.com/assets/69151168/49936792-f90e-4255-870a-77a970cdbea4">
+
 :exclamation: If a admin of a group is no longer active, a group member can approach a moderator requesting they be made admins. For the sake of the continuity of a group, it is smart to have more admins!
 
 ## Group Privacy: Joining and Visibility
