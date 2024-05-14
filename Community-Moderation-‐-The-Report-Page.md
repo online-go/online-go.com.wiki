@@ -8,6 +8,10 @@ _We should document stuff about what's on the report page_  :)
 
 * The "Game Log" contains many mysterious things that aren't necessarily intended for this purpose
    * We're working on improving this
+   * Discussion in the forum is welcome
+
+
+
 
 
 
