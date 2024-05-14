@@ -126,6 +126,8 @@ You can move between variations by using the up and down keys on your keyboard.
 If you want to share a variation (aka board position) with other members in the [chat](#chat), you can name your variation and click "Share." If you do not name the variation, the system will consecutively number it (e.g., Variation 7). A variation becomes its own line item in a chat; it cannot be embedded in a larger paragraph. You can hide the variation from your opponent until the game ends my using [malkovich chat](#malkovich-chat).
 ![Variation sharing](http://adamruzicka.cz/OGS/variation.jpg)
 
+When you "share" or "name" the variation in this way, the sequence is saved up to the point that you are currently "at"... make sure that you are at the "end" of the variation that you want to save.
+
 Planning conditional moves
 -------------------------
 
