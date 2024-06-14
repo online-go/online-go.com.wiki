@@ -1,4 +1,4 @@
-_This concept is currently in the early stages of a trial_
+_This concept is currently under trial with a small set of volunteer community moderators_
 
 # Community Moderation - what's it all about?
 
