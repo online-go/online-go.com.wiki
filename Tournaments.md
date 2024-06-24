@@ -131,7 +131,7 @@ Before attempting to create a tournament, it is a good idea to be familiar with 
 
 ### Selecting a Group to Sponsor the Tournament, Tournament Name
 
-To create a tournament, you need to be a member of a [group](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#being-a-part-of-a-group).  That group and it's logo will then appear in connection with your tournament.  Once created & saved, your tournament will appear on the [tournaments](https://online-go.com/tournaments) page.
+To create a tournament, you need to be a member of a [group](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#being-a-part-of-a-group).  That group and its logo will then appear in connection with your tournament.  Once created & saved, your tournament will appear on the [tournaments](https://online-go.com/tournaments) page.
 
 The first thing people will see is the group, the name and a few basic details, so it is a good idea to choose a group and name that helps people find the right tournament for them.  For example, if your tournament will be fast correspondence, then it's a good idea to use that group.  Many users will recognise the logo.  Similarly, if you wish to run a tournament for French speaking players then use the French group.  When it comes to naming your tournament the same idea applies.  If your tournament is intended for beginners then including that in the title will help attract participants.
 
