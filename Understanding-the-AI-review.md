@@ -87,5 +87,3 @@ Keep in mind that even AI still have weaknesses. Especially the free review may 
 - The AI can also review older games (before the current version was implemented). You just visit the game, and click the big blue "**Full AI review**" button.
 
 - The AI can review even games that were played elsewhere or offline. Just upload an .sgf to your library, and click the big blue "**Full AI review**" button.
-
-- You can choose either **Leela zero** or **Katago** for your reviews, but keep in mind that Leela supports only even 19x19 games with komi (6.5 for territory scoring or 7.5 for area scoring.)
