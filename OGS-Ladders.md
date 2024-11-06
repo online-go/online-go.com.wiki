@@ -29,7 +29,6 @@ Anyone who has a fancy to play [correspondence games](https://github.com/online-
 You can challenge players higher than you on the ladder, subject to the following limits:
 * 10 positions higher than you: you can challenge anyone up to 10 positions above you.
 * 40% of the players above your position (e.g. if you are 100th, you could challenge the player in 60th place on the ladder). Players on positions out of your reach (in faded grey mode) can't be challenged.
-* 5 positions lower than where you would be if the ladder was sorted by rating (e.g. if you are the 7th highest-rated player in the ladder, you could challenge for 12th place, even though you are at the bottom of the ladder.)
 
 Players have a limited number of incoming challenges at a time. You cannot challenge someone if they have already have been challenged by too many other players.
 * 1st to 5th place: 5 incoming challenges max
