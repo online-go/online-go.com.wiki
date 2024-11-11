@@ -35,34 +35,22 @@ You can see the content of the canned messages that are sent for each situation 
 
 ## Escalation
 
-You will also be able to vote to "escalate the issue".   This is an action that will happen immediately if you chose it: the report will go to the "full moderator" queue for their attention.
+Escalation is used where "more serious" or unusual action is needed - actions that typically need an explanation.
+
+You will be able to vote to "escalate the issue".   This is an action that will happen immediately if you chose it.  You will explain what you think needs to happen and why.
+
+Currently the types of thing that can happen are 
+ - A final warning
+ - Suspend the user
+ - Annul the game without warning anyone.
+
+The decision about this will also be put to Community Moderator vote.
 
 ## Disputed votes
 
-As soon as an issue has differing votes, it is automatically escalated.
+If a report gets split votes, it will be escalated.
 
-# What won't I be able to do?
+## What if I don't want to handle a report
 
- - Suspend user's accounts.   This is a decision that is taken by full moderators in the case of repeat or very serious offenders.
-
- - Talk to the users about their reports.
-
-Technically, you could approach the users, but the system doesn't provide a mechanism, and it's not really intended.   If the users need to be talked to, it's best to escalate this to a full moderator - as much for your sanity as the users'.
-
-The intent is the Community Moderation should not be a burden on community members.  So it should not get you involved in "heated discussions" or "difficult decisions".
-
-# When should I escalate?
-
-That's easy:
-
- - “Vote on reports that are clear, escalate ones that are not”
-
-... BUT
-
-we encourage you to err on the side of "vote if you can", because there is no harm.  
-
-If your vote turns out to be not really the best thing, others will vote differently and it gets escalated anyhow :)
-
-On the other hand, if you're actually right, and you vote, and everyone agrees, then that's one less report that needs more attention.
-
+Hit "Ignore".  Someone else can do it :)
 
