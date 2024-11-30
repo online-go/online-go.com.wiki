@@ -37,7 +37,7 @@ You can see the content of the canned messages that are sent for each situation 
 
 Escalation is used where "more serious" or unusual action is needed - actions that typically need an explanation.
 
-You will be able to vote to "escalate the issue".   This is an action that will happen immediately if you chose it.  You will explain what you think needs to happen and why.
+You will be able to vote to "escalate the issue".   Escalation is an action that will happen immediately if you chose it.  You will explain what you think needs to happen and why.
 
 Currently the types of thing that can happen are 
  - A final warning
