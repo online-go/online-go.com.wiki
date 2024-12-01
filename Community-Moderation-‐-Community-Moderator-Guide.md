@@ -33,6 +33,14 @@ The "canned messages" take into account whether the reported person is a beginne
 
 You can see the content of the canned messages that are sent for each situation [here](https://github.com/online-go/online-go.com/blob/devel/src/components/AccountWarning/CannedMessages.ts).
 
+## Community Moderation 'Report Types'
+
+Community Moderation is currently set up to handle "Stopped Playing" (aka Escaping), "Score Cheating" and "Stalling" reports.
+
+The other kinds of reports go straight to full moderators.
+
+When you first start as a Community Moderator you will be allocated one type of report.   Depending on your enthusiasm you may get additional report types offered to handle.
+
 ## Escalation
 
 Escalation is used where "more serious" or unusual action is needed - actions that typically need an explanation.
