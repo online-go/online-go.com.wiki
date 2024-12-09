@@ -6,7 +6,7 @@ Traditionally OGS was moderated by a small group of hand-picked long-standing me
 
 It had to be a small group, because the types of "powers" that these moderators have are extensive, and the burden is high (full moderators have received death threats and other nastiness from outraged or trollish users).
 
-This approach does not scale, so OGS is moving to enable more of the community to be involved in moderation by putting in place tools to give the wider group of people the ability to act on most routine types of report.
+That old approach does not scale, so OGS is moving to enable more of the community to be involved in moderation by putting in place tools to give the wider group of people the ability to act on most routine types of report.
 
 With more people involved there's less for each person to do - we hope that "being a Community Moderator" can be a "light" responsibility, rather than "burdensome".   A Community Moderator can look at reports as often or as rarely as they choose.
  
