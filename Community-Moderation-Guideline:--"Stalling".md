@@ -1,4 +1,10 @@
-The Guidelines
+Preface: these guidelines have been developed collaboratively by the Community Moderator volunteers.
+
+They're open for discussion and update, via the OGS forums.
+
+Although you can, please don't edit these unless your edits have been endorsed in a suitable way.
+
+# The Guidelines
 
 1. **Stalling definition.** Stalling usually takes three forms:
 
