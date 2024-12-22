@@ -54,9 +54,6 @@ Currently the types of thing that can happen are
 
 The decision about this will also be put to Community Moderator vote.
 
-## Disputed votes
-
-If a report gets split votes, it will be escalated.
 
 ## What if I don't want to handle a report
 
