@@ -1,6 +1,6 @@
-The Guidelines
+# The Guidelines
 
-NOTE: The Report Category is now called “Stopped Playing,” where before it was “Escaping.” This change was made to clarify for reporters how escaping differs from Stalling, and it has greatly reduced miscategorized reports. However, “escaping” is still used in this document as the common term, while “Stopped Playing” is used for the formal category.
+_NOTE: The Report Category is now called “Stopped Playing,” where before it was “Escaping.” This change was made to clarify for reporters how escaping differs from Stalling, and it has greatly reduced miscategorized reports. However, “escaping” is still used in this document as the common term, while “Stopped Playing” is used for the formal category._
 
 1. **Definition of Escaping.** The difference between escaping and stalling:
 
