@@ -29,7 +29,8 @@ _NOTE: The Report Category is now called “Stopped Playing,” where before it 
 10. **The expected winner escapes.** Generally speaking, this occurs in two different ways:
 
    Early in the game (but after the cancellation window has closed): The escaper thinks the opponent is too weak, or has some other personal reason for leaving. Usually, the game should not be annulled unless the escaper has an overwhelming lead.
-Late in the game: Usually, this is a won game that needs to be annulled. However, sandbagging is a possibility. If time allows, the CM can check the player’s recent history for signs of sandbagging (won games that were timed out or resigned). If none are found, then the vote should be annul and warn. If some are found or if there is no time to investigate, then simply change the category to Sandbagging, so a mod can handle it.
+
+   Late in the game: Usually, this is a won game that needs to be annulled. However, sandbagging is a possibility. If time allows, the CM can check the player’s recent history for signs of sandbagging (won games that were timed out or resigned). If none are found, then the vote should be annul and warn. If some are found or if there is no time to investigate, then simply change the category to Sandbagging, so a mod can handle it.
 
 11. **If you’re unsure, it’s okay to press the “Ignore” button and move on.** Let other CMs worry about reports that don’t seem clear to you.
 
