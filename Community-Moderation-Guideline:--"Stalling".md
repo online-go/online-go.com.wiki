@@ -39,6 +39,6 @@ Although you can, please don't edit these unless your edits have been endorsed i
 
 12. **Annulment.** “Frustration wins” (a term coined by mark5000) should be voted “Annul and warn.” These bogus wins occur because the legitimate winner tires of the opponent’s stalling and chooses to resign or escape. Such “wins” are less common now, because of the Server Decision process. However, they still occur among beginners who, for example, continue capturing the opponent’s self-atari moves. Frustration wins also occur because a player stalls by repeatedly rejecting the correct score.
 
-13.** Dissenter’s note.** When a CM clicks a choice that differs from an existing vote, a box appears where an explanation can be given. This can be used to point out a mistake in the earlier vote or a mitigating factor. Its use is optional and should be anonymous.
+13. ** Dissenter’s note.** When a CM clicks a choice that differs from an existing vote, a box appears where an explanation can be given. This can be used to point out a mistake in the earlier vote or a mitigating factor. Its use is optional and should be anonymous.
 
 14. **If you’re unsure, it’s okay to press the “Ignore” button and move on.** Let other CMs worry about reports that don’t seem clear to you.
