@@ -1,3 +1,9 @@
+Preface: these guidelines have been developed collaboratively by the Community Moderator volunteers.
+
+They're open for discussion and update, via the OGS forums.
+
+Although you can, please don't edit these unless your edits have been endorsed in a suitable way.
+
 # The Guidelines
 
 _NOTE: The Report Category is now called “Stopped Playing,” where before it was “Escaping.” This change was made to clarify for reporters how escaping differs from Stalling, and it has greatly reduced miscategorized reports. However, “escaping” is still used in this document as the common term, while “Stopped Playing” is used for the formal category._
