@@ -4,8 +4,8 @@ _NOTE: The Report Category is now called “Stopped Playing,” where before it 
 
 1. **Definition of Escaping.** The difference between escaping and stalling:
 
-Escaping: leaving the opponent [permanently] waiting and wondering
-Stalling: playing moves or taking actions to delay the outcome
+ - Escaping: leaving the opponent [permanently] waiting and wondering
+ - Stalling: playing moves or taking actions to delay the outcome
 
 2. **Almost all losses by disconnection are escaping**. The exception is when someone accepts the correct score and leaves the game before the opponent has accepted. If the score is correct, the player is entitled to leave after accepting, so there is no escape in such cases. If the game went to scoring, check the end of the Game Log.
 
