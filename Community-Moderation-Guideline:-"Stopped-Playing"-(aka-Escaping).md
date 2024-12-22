@@ -9,7 +9,7 @@ _NOTE: The Report Category is now called “Stopped Playing,” where before it 
 
 2. **Almost all losses by disconnection are escaping**. The exception is when someone accepts the correct score and leaves the game before the opponent has accepted. If the score is correct, the player is entitled to leave after accepting, so there is no escape in such cases. If the game went to scoring, check the end of the Game Log.
 
-If a player claims an unstable connection, that can be adjudicated separately.
+   If a player claims an unstable connection, that can be adjudicated separately.
 
 3. **Losses by timeout are usually escaping, but never in Blitz games, which are expected to timeout often**. On the other hand, 30 sec. is certainly enough time to resign, if the players are experienced and the position is simple. But where does one draw the line? Currently, this is a judgment call. The “Final action” line in the report shows the time between the last move and (1) the escape (before stone removal), or (2) the start of stone removal (if the escape occurred during stone removal).
 
@@ -28,7 +28,7 @@ If a player claims an unstable connection, that can be adjudicated separately.
 
 10. **The expected winner escapes.** Generally speaking, this occurs in two different ways:
 
-Early in the game (but after the cancellation window has closed): The escaper thinks the opponent is too weak, or has some other personal reason for leaving. Usually, the game should not be annulled unless the escaper has an overwhelming lead.
+   Early in the game (but after the cancellation window has closed): The escaper thinks the opponent is too weak, or has some other personal reason for leaving. Usually, the game should not be annulled unless the escaper has an overwhelming lead.
 Late in the game: Usually, this is a won game that needs to be annulled. However, sandbagging is a possibility. If time allows, the CM can check the player’s recent history for signs of sandbagging (won games that were timed out or resigned). If none are found, then the vote should be annul and warn. If some are found or if there is no time to investigate, then simply change the category to Sandbagging, so a mod can handle it.
 
 11. **If you’re unsure, it’s okay to press the “Ignore” button and move on.** Let other CMs worry about reports that don’t seem clear to you.
@@ -41,5 +41,5 @@ Late in the game: Usually, this is a won game that needs to be annulled. However
 
 15. **Additional cautions:**
 
-Check the move number. If the accused did not escape at that time, but did escape later, then go ahead and warn them for escaping.
+   Check the move number. If the accused did not escape at that time, but did escape later, then go ahead and warn them for escaping.
 Make sure the accused is the person who escaped.
