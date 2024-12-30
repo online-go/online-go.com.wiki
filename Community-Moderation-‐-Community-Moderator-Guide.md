@@ -56,10 +56,12 @@ The decision about this will also be put to Community Moderator vote.
 
 ## How do I decide how to vote?  What are the "rules"?
 
- - [Stopped Playing (aka Escaping)](https://github.com/online-go/online-go.com/wiki/Community-Moderation-Guideline:-%22Stopped-Playing%22-(aka-Escaping))
- - [Stalling](https://github.com/online-go/online-go.com/wiki/Community-Moderation-Guideline:--%22Stalling%22)
- - [Score Cheating](https://github.com/online-go/online-go.com/wiki/Community-Moderation-Guideline:-%22Score-Cheating%22)
- - [Escalation](https://github.com/online-go/online-go.com/wiki/Community-Moderation-Guideline:-%22Escalation%22)
+We have these guidelines for voting.  Please note that there are inevitably grey areas, and it is inevitable that there will be cases where there is disagreement.   Vote in line with the guidelines to the best of your ability, let the voting take care of dissent.
+
+ - [Guidelines: Stopped Playing (aka Escaping)](https://github.com/online-go/online-go.com/wiki/Community-Moderation-Guideline:-%22Stopped-Playing%22-(aka-Escaping))
+ - [Guidelines: Stalling](https://github.com/online-go/online-go.com/wiki/Community-Moderation-Guideline:--%22Stalling%22)
+ - [Guidelines: Score Cheating](https://github.com/online-go/online-go.com/wiki/Community-Moderation-Guideline:-%22Score-Cheating%22)
+ - [Guidelines: Escalation](https://github.com/online-go/online-go.com/wiki/Community-Moderation-Guideline:-%22Escalation%22)
 
 ## What if I don't want to handle a report
 
