@@ -54,6 +54,12 @@ Currently the types of thing that can happen are
 
 The decision about this will also be put to Community Moderator vote.
 
+## How do I decide how to vote?  What are the "rules"?
+
+ - [Stopped Playing (aka Escaping)](https://github.com/online-go/online-go.com/wiki/Community-Moderation-Guideline:-%22Stopped-Playing%22-(aka-Escaping))
+ - [Stalling](https://github.com/online-go/online-go.com/wiki/Community-Moderation-Guideline:--%22Stalling%22)
+ - [Score Cheating](https://github.com/online-go/online-go.com/wiki/Community-Moderation-Guideline:-%22Score-Cheating%22)
+ - [Escalation](https://github.com/online-go/online-go.com/wiki/Community-Moderation-Guideline:-%22Escalation%22)
 
 ## What if I don't want to handle a report
 
