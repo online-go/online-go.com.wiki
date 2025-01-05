@@ -3,7 +3,9 @@ Any user is welcome to run a bot on OGS but the following restrictions need to b
 
 ### Registration of Bots
 
-All bots on OGS need to be registered as bot accounts. Regular accounts are prohibited from using AI assistance by the [Terms of Service](https://online-go.com/docs/terms-of-service). Every bot account must have a nominated admin account for contact on any issues. If you already have a regular account then simply 'Report' your new bot account and request that it be marked as a bot with you as admin. If you are running multiple bots, please set them up with just one administrator account.  The key concern here is that the bot owner has an account that is in a position to be aware of communications in relation to the bot.
+All bots on OGS need to be registered as bot accounts. Regular accounts are prohibited from using AI assistance by the [Terms of Service](https://online-go.com/docs/terms-of-service). 
+
+Every bot account must have a nominated admin account for contact on any issues. If you already have a regular account then simply 'Report' your new bot account and request that it be marked as a bot with you as admin. If you are running multiple bots, please set them up with just one administrator account.  The key concern here is that the bot owner has an account that is in a position to be aware of communications in relation to the bot.
 
 Bot accounts are be reserved for programs that connect and allow players to play against them automatically.
 
