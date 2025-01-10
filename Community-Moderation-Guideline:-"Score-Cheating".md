@@ -35,8 +35,8 @@ Although you can, please don't edit these unless your edits have been endorsed i
 
 14. **If you’re unsure, it’s okay to press the “Ignore” button and move on.** Let other CMs worry about reports that don’t seem clear to you.
 
-15. **Explanations to players.** In limited circumstances, a CM may send a PM of explanation to a player or players if the CM wishes, or may list the need in this thread: [Reports Needing Follow-up](https://forums.online-go.com/t/reports-needing-follow-up/53674). Neither action is required. The circumstances include honest misunderstanding of the rules or system errors. The message should be a simple informative statement. For example, in the case of a seki dispute, the template would include the following:
+15. **Explanations to players.** In limited circumstances, a CM may send a PM of explanation to a player or players if the CM wishes, or may list the need in this thread: [Reports Needing Follow-up](https://forums.online-go.com/t/reports-needing-follow-up/53674). Neither action is required. The circumstances include honest misunderstanding of the rules or system errors. The message should be a simple informative statement. For example, in the case of a seki dispute, the message would include the following:
 
-Introduce yourself as a participant in the OGS Community Moderator program (but not a full moderator) who just voted on their report about [insert game URL]. State that the disputed position was a seki and reference Sensei’s Library.
+  - Introduce yourself as a participant in the OGS Community Moderator program (but not a full moderator) who just voted on their report about [insert game URL]. State that the disputed position was a seki and reference Sensei’s Library.
 
-Do not get drawn into a debate. We have never had a negative response, but if abuse occurs, block and report harassment.
+ - Do not get drawn into a debate. We have never had a negative response, but if abuse occurs, block and report harassment.
