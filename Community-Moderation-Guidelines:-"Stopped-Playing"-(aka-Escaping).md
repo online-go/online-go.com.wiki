@@ -1,3 +1,5 @@
+
+***
 Preface: these guidelines have been developed collaboratively by the Community Moderator volunteers.
 
 They're open for discussion and update, via the OGS forums.
@@ -48,5 +50,7 @@ _NOTE: The Report Category is now called “Stopped Playing,” where before it 
 
 15. **Additional cautions:**
 
-   Check the move number. If the accused did not escape at that time, but did escape later, then go ahead and warn them for escaping.
-Make sure the accused is the person who escaped.
+ * Check the move number. If the accused did not escape at that time, but did escape later, then go ahead and warn them for escaping.
+
+ * Make sure the accused is the person who escaped.
+
