@@ -25,7 +25,7 @@ Although you can, please don't edit these unless your edits have been endorsed i
 
 5. **Playing slowly is not stalling.** One rare exception is if a player announces in the chat an intention to do this as a form of retaliation/trolling. Another exception (seen recently) was a player who played his last 50 moves in 29+ seconds each in a 30-sec byo-yomi, contrary to all his previous moves.
 
-6. **Winners can stall.** Although comparatively rare, sometimes the winner will stall to force the opponent to resign (this is a fact, based on talks with a couple players who did this).   No-one is obliged to resign.   The correct way to indicate that a game is over is to pass.
+6. **Winners can stall.** Although comparatively rare, sometimes the winner will stall to force the opponent to resign (this is a fact, based on talks with a couple players who did this).   No one is obliged to resign.   The correct way to indicate that a game is over is to pass.
 
 7. **Stalling plus score cheating.** Many players who fail to win by stalling, will then attempt to score cheat. If the reporter has not reported both in separate reports, then recategorize the stalling report as score cheating.
 
