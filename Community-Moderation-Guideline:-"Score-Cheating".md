@@ -29,7 +29,7 @@ Although you can, please don't edit these unless your edits have been endorsed i
 
 11. **Dissenter’s note.** When a CM clicks a choice that differs from an existing vote, a box appears where an explanation can be given. This can be used to point out a mistake in the earlier vote or a mitigating factor. Its use is optional and should be anonymous.
 
-12. **Deleted accounts. **If a game was successfully cheated by a deleted account, you can and should still vote to “Annul and warn.” The warning message will be meaningless, but the annulment will still work.
+12. **Deleted accounts**. If a game was successfully cheated by a deleted account, you can and should still vote to “Annul and warn.” The warning message will be meaningless, but the annulment will still work.
 
 13. **Reading the Game Log.** Normally, clicking autoscore creates four thumbnails in the Game Log, two for each player. These are identified as “auto-scorer update,” meaning that the autoscore, not the players, marked those boards. Typically, these follow an order of no dead stones marked, dead stones marked, dead stones marked restored (or unmarked), dead stones marked dead. (The gray screen behind auto-scorer thumbnails helps to highlight that these were marked by the system.) Thumbnails that the players mark for scoring alterations or for acceptance are identified with the player. Additional clicking of the autoscore button will produce four more thumbnails (or sometimes only two). Sometimes the four autoscore thumbnails will be out of order, a meaningless random event.
 
