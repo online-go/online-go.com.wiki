@@ -46,6 +46,7 @@ Below you should find answers to pretty much any question about using OGS servic
 * [Forums](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#forums)
 * [Solving Problems / Contacting Moderators](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#chat-related-problems)
 * [Groups and Being a Part of Them](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#being-a-part-of-a-group)
+* [Translation - contributing to community translation of OGS](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#translation)
 
 ### [Tournaments](https://github.com/online-go/online-go.com/wiki/Tournaments)
 * [Playing in  Tournaments](https://github.com/online-go/online-go.com/wiki/Tournaments#1---playing-in-tournaments)
