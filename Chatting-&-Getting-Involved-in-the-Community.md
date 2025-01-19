@@ -111,3 +111,13 @@ When you are an Admin and want to leave the group you first have to un-admin you
 Groups can have several different privacy settings. These settings allow the group administrator(s) to control who can join the group and who can see the details of the group. If anyone can join a group, the group is public. If only invites are allowed to join a group, the group is private.
 The content of a group can be visible (anyone, including non-group members can see all details), or hidden (only group members and moderators can see the group details).
 Thus a total control, over who can participate in group activities, is guaranteed.
+
+# Translation
+
+Most of the translation of OGS is done by community volunteers.
+
+We use this site:  https://translate.online-go.com/projects/ogs/
+
+_We need instructions how to use that site! Anyone???_
+
+Where we don't have human translations, we substitute AI translations.  We're working on improving those.
