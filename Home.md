@@ -8,7 +8,7 @@ Below you should find answers to pretty much any question about using OGS servic
 * [Your Account Preferences](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#adjust-everything-to-your-preference)
 * [Your Profile](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#profile)
 * [Learning the Rules of Go](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#learning-the-rules-of-go)
-* [Understanding Your Rank](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#your-rating)
+* [Understanding Your Rank](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#your-rank)
 * [Our Terms of Service](https://github.com/online-go/online-go.com/wiki/Getting-Started-%7C-Creating-and-Adjusting-Your-Account#terms-of-service)
 
 ### [Finding a Game](https://github.com/online-go/online-go.com/wiki/Finding-&-Starting-a-Game)
