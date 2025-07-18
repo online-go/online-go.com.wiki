@@ -60,10 +60,10 @@ We have these guidelines for voting.  Please note that there are inevitably grey
 
 Vote in line with the guidelines to the best of your ability, let the voting take care of dissent.
 
- - [Guidelines: Stopped Playing (aka Escaping)](https://github.com/online-go/online-go.com/wiki/Community-Moderation-Guideline:-%22Stopped-Playing%22-(aka-Escaping))
+ - [Guidelines: Stopped Playing (aka Escaping)](https://github.com/online-go/online-go.com/wiki/Community-Moderation-Guidelines:-%22Stopped-Playing%22-(aka-Escaping))
  - [Guidelines: Stalling](https://github.com/online-go/online-go.com/wiki/Community-Moderation-Guideline:--%22Stalling%22)
  - [Guidelines: Score Cheating](https://github.com/online-go/online-go.com/wiki/Community-Moderation-Guideline:-%22Score-Cheating%22)
- - [Guidelines: Escalation](https://github.com/online-go/online-go.com/wiki/Community-Moderation-Guideline:-%22Escalation%22)
+ - [Guidelines: Escalation](https://github.com/online-go/online-go.com/wiki/Community-Moderation-Guidelines:-%22Escalation%22)
 
 ## What if I don't want to handle a report
 
