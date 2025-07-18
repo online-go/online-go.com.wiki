@@ -1,4 +1,4 @@
-_This concept is currently nearing the end of a successful trial with a small set of volunteer community moderators_
+
 
 # Community Moderation - what's it all about?
 
