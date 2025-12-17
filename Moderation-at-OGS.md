@@ -12,7 +12,7 @@ We have a range of moderation mechanisms in place:
 
 The main thing they can't do is change the result of a game (for example, no-one can change "who won").
 
-The members of this panel are selected by the panel from time to time as needed.   Addition of new "full" moderators is not done frequently.
+The members of this panel are selected by the panel from time to time as needed - it's an "invitation only" panel.   Addition of new "full" moderators is not done frequently.
 
  - A larger panel of "Community Moderators" (CMs).
 
@@ -20,7 +20,43 @@ The members of this panel are selected by the panel from time to time as needed.
 
  - A small "AI Detection" team.
 
-The members of this team focus on the problem of "minimizing AI cheating" at OGS>
+The members of this team focus on the problem of "minimizing AI cheating" at OGS.
+
+## Minimizing AI Cheating
+
+OGS is committed to minimizing the occurrence of cheating by using AI assistance.
+
+We have a dedicated team of people working on this challenge.   
+
+Regrettably, there are always people who can't resist the temptation of winning by using AI assistance.   Preventing this can be likened to a "war": as detection gets better, cheaters work out how it is done and evade the new technique.
+
+For this reason it should be obvious: we don't share how AI detection is done at OGS.
+
+We can share that we have a range of techniques that we are continually improving.    These involve tools that look at all the data we have available on this topic - all the data about suspected players' play, and all the data about what normal and cheated play looks like from our huge database of games, and elsewhere.
+
+Every game played at OGS has at least a cursory pass of tool inspection for likelihood of cheating.
+
+Human AI detectors proactively review this flow of information, and also automated tools look at it.
+
+It should also be obvious that we can never be 100% sure that AI assistance was used.   Maybe that person played exactly the same as KataGo for the whole game who can tell :)
+
+Because this is clearly true, and yet we have to decide ... we do decide.  We have levels of indications about what AI looks like where we simply have to trust that this is "definitely AI".    "Definitely" means "likely enough that we must act".
+
+When we find games that are "definitely" AI assisted, we take steps to remedy the damage done by this cheating.
+
+ - We annul games that are "definitely" AI assisted.
+ - We _also_ annul games that looked likely, and now that we know there is a cheat, they also were probably cheating and trying to hide it
+ - We _also_ annul enough games to correct any rating damage done by the cheater with their cheated rank/
+
+It should be obvious that we will not answer the question "Why was this game chosen", other than "it fell in one of those categories".
+
+If we were more specific, this would tell the cheaters how we are detecting, and help them to evade detection.
+
+
+
+ 
+
+
 
 
 
