@@ -40,7 +40,7 @@ Every game played at OGS has at least a cursory pass of tool inspection for like
 
 Human AI detectors proactively review this flow of information, and also automated tools look at it.
 
-It should also be obvious that we can never be 100% sure that AI assistance was used.   Maybe that person played exactly the same as KataGo for the whole game who can tell :)
+It should also be obvious that we can never be 100% sure that AI assistance was used.   Maybe "that person" played exactly the same as KataGo for the whole game just by luck, who can tell for sure :)
 
 Because this is clearly true, and yet we have to decide ... we do decide.  We have levels of indications about what AI looks like where we simply have to trust that this is "definitely AI".    "Definitely" means "likely enough that we must act".
 
