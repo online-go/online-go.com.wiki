@@ -58,8 +58,7 @@ Because this is clearly true, and yet we have to decide ... we do decide.  We ha
 When we find games that are "definitely" AI assisted, we take steps to remedy the damage done by this cheating.
 
  - We annul games that are "definitely" AI assisted.
- - We _also_ annul games that looked likely, and now that we know there is a cheat, they also were probably cheating and trying to hide it
- - We _also_ annul enough games to correct any rating damage done by the cheater with their cheated rank/
+ - We _also_ annul enough games to correct any rating damage done by the cheater with their cheated rank.
 
 It should be obvious that we will not answer the question "Why was this game chosen", other than "it fell in one of those categories".
 
@@ -71,7 +70,7 @@ If we were more specific, this would tell the cheaters how we are detecting, and
 
 "This game was annulled as part of AI cheating remediation"
 
-That message is as much as we will ever say.   You can read above the three likely reasons why any game was chosen for annulment during AI cheating remediation.
+That message is as much as we will ever say.   You can read above the likely reasons why any game was chosen for annulment during AI cheating remediation.
 
 We won't say more because that just helps the cheaters
 
