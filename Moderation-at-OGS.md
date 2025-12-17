@@ -18,4 +18,9 @@ The members of this panel are selected by the panel from time to time as needed.
 
 [Community Moderators](Community-Moderation-‐-Community-Moderator-Guide) handle the more straightforward types of reports - reports that are about game-play, rather than the more "nasty" behaviour we sometimes regrettably see.
 
+ - A small "AI Detection" team.
+
+The members of this team focus on the problem of "minimizing AI cheating" at OGS>
+
+
 
