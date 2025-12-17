@@ -52,9 +52,28 @@ It should be obvious that we will not answer the question "Why was this game cho
 
 If we were more specific, this would tell the cheaters how we are detecting, and help them to evade detection.
 
+### AI Cheat Detection FAQ
 
+ - Why was this game annulled?
 
- 
+"This game was annulled as part of AI cheating remediation"
+
+That message is as much as we will ever say.   You can read above the three likely reasons why any game was chosen for annulment during AI cheating remediation.
+
+We won't say more because that just helps the cheaters
+
+ - Why was my AI Cheating report rejected, it's obviously AI cheating!
+
+The most common answer to this question is "because you didn't explain why it is obvious to you".
+
+We can't "convict" someone of AI cheating just because they beat you.   The evidence of actual AI assistance needs to be clear.
+
+We get hundreds of these reports, so we rely on the tools to tell us initially if they agree with you.   
+
+If you have spotted some AI-like moves, maybe the tools didn't spot it.  
+
+So tell us.   If you describe in detail what the evidence is, then the AI detector who is processing the report will look at that.
+
 
 
 
