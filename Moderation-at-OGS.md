@@ -18,9 +18,11 @@ The members of this panel are selected by the panel from time to time as needed 
 
 [Community Moderators](Community-Moderation-‐-Community-Moderator-Guide) handle the more straightforward types of reports - reports that are about game-play, rather than the more "nasty" behaviour we sometimes regrettably see.
 
+Community Moderators have the power to act on the reports that they handle.  They can warn or suspend based on these reports.  All Community Moderator action is by concensus - 3 CMs have to agree for the action to take place.
+
  - A small "AI Detection" team.
 
-The members of this team focus on the problem of "minimizing AI cheating" at OGS.
+The members of this team focus on the problem of "minimizing AI cheating" at OGS.   Along with full moderators, they handle AI Use reports.
 
 ## Minimizing AI Cheating
 
