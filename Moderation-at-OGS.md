@@ -24,6 +24,17 @@ Community Moderators have the power to act on the reports that they handle.  The
 
 The members of this team focus on the problem of "minimizing AI cheating" at OGS.   Along with full moderators, they handle AI Use reports.
 
+## Reports and The Report System
+
+"Reports" are the main way that you can alert us that moderation is needed.
+
+You "file a report" by clicking on a player's name, then pressing the "Report" button.
+
+It's important to tell us as much as you can about what you are reporting, and why you think it needs attention.
+
+It is probably obvious to you, but the person handling the report sees hundreds of these - it may not be obvious to them and its time consuming to try to work it out!
+
+
 ## Minimizing AI Cheating
 
 OGS is committed to minimizing the occurrence of cheating by using AI assistance.
