@@ -1,6 +1,6 @@
 # Moderation at OGS
 
-As with any large open community, from time to time there will be users who's behaviour doesn't meet our vision for a friendly and respectful to play Go.
+As with any large open community, from time to time there will be users who's behaviour doesn't meet our vision for a friendly and respectful place to play Go.
 
 "Moderation" is used to prevent this sort of thing from becoming unpleasant, and fix any issues that arise.
 
