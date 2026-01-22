@@ -41,6 +41,8 @@ OGS is committed to minimizing the occurrence of cheating by using AI assistance
 
 We have a dedicated team of people working on this challenge.   
 
+### How do you detect AI cheating?
+
 Regrettably, there are always people who can't resist the temptation of winning by using AI assistance.   Preventing this can be likened to a "war": as detection gets better, cheaters work out how it is done and evade the new technique.
 
 For this reason it should be obvious: we don't share how AI detection is done at OGS.
