@@ -59,6 +59,18 @@ It should also be obvious that we can never be 100% sure that AI assistance was 
 
 Because this is clearly true, and yet we have to decide ... we do decide.  We have levels of indications about what AI looks like where we simply have to trust that this is "definitely AI".    "Definitely" means "likely enough that we must act".
 
+### What do you do about AI cheating when you find it?
+
+First, we may issue a warning to the cheater. 
+
+A person who has played at OGS for some time without cheating will get a warning.  
+
+A newcomer who cheats straight away will probably not.
+
+After a warning, there is suspension of the account.
+
+### Why was this game annulled?
+  
 When we find games that are "definitely" AI assisted, we take steps to remedy the damage done by this cheating.
 
  - We annul games that are "definitely" AI assisted.
