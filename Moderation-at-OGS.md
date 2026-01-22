@@ -71,7 +71,7 @@ A newcomer who cheats straight away will probably not.
 
 After a warning, there is suspension of the account.
 
-#### Fixing the damage.
+#### Fixing the damage to ranks
   
 When we find games that are "definitely" AI assisted, we take steps to remedy the damage done by this cheating.
 
