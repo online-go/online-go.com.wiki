@@ -46,7 +46,7 @@ _NOTE: The Report Category is now called “Stopped Playing,” where before it 
 
 13. **Repeat offenders.** If someone has already received two warnings for Stopped Playing, then a third report should be escalated (if the offense is verified) for final warning, and a fourth report should be escalated for possible suspension.
 
-14. **Dissenter’s note.** When a CM clicks a choice that differs from an existing vote, a box appears where an explanation can be given. This can be used to point out a mistake in the earlier vote or a mitigating factor. Its use is optional and should be anonymous.
+14. **Observations.** You can add a brief note about anything in the affected game or actions that you've noticed that would affect the decision - the intent is to help make sure another CM doesn't miss something noteable.
 
 15. **Additional cautions:**
 
