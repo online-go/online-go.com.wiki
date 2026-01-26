@@ -19,7 +19,7 @@ _NOTE: The Report Category is now called “Stopped Playing,” where before it 
 
    If a player claims an unstable connection, that can be adjudicated separately.
 
-3. **Losses by timeout are usually escaping, but never in Blitz games, which are expected to timeout often**. On the other hand, 30 sec. is certainly enough time to resign, if the players are experienced and the position is simple. But where does one draw the line? Currently, this is a judgment call. The “Final action” line in the report shows the time between the last move and (1) the escape (before stone removal), or (2) the start of stone removal (if the escape occurred during stone removal).
+3. **Losses by timeout are usually escaping, but never in Blitz games, which are expected to timeout often**. On the other hand, 30 sec. is typically enough time to resign, if the players are experienced and the position is simple. But where does one draw the line? Currently, this is a judgment call.   Recent CM discussions have drawn the line at about am inute.  The “Final action” line in the report shows the time between the last move and (1) the escape (before stone removal), or (2) the start of stone removal (if the escape occurred during stone removal).
 
 4. **First-move escapes**. These also require disconnection or timeout.
 
