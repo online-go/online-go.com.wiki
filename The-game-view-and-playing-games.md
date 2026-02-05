@@ -77,13 +77,11 @@ In a game chat, you can use goban coordinates (for example C5 or d6). They are a
 
 As a player in a game, you can, you can click the Chat button, on the left of the textbox, to shuffle through three chat modes:
 
-
+![OGS Game Chat](https://github.com/user-attachments/assets/9a9f6cd2-b4aa-4899-b596-0966cf304886)
 
 **1. Chat**
 
 These messages can be seen by your opponent and any spectators who may be watching the game.
-
-![OGS Game Chat](https://github.com/user-attachments/assets/9a9f6cd2-b4aa-4899-b596-0966cf304886)
 
 **2. Malkovich**
 
