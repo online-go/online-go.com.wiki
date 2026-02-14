@@ -149,6 +149,19 @@ Once you are done, click **Accept conditional moves** to save your changes.
 
 :bangbang: If your opponent makes a move, the conditional move planner will close immediately without further notice.  
 
+Estimating the score
+--------------------
+
+If it's enabled, you can press the "Estimate Score" button and the in-game score estimator will show you a count of territory that can be assigned to each player.
+
+:bangbang:  Note that this is a very approximate estimate of the likely final score.
+
+:bangbang: It is not intended to be like an "AI score estimate".   
+
+The function this provides is a quick way of doing what you would do yourself: eyeballing the territories and adding up the counts.
+
+It is totally up to you to decide if the totals make sense for the game and how you plan to play.
+
 # How and when to end a game
 
 If there are no sensible moves to play anymore (because the borders of the territories are closed) the moment has arrived to end the game. There are two ways to end a game:
