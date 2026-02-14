@@ -158,7 +158,9 @@ If it's enabled, you can press the "Estimate Score" button and the in-game score
 
 :bangbang: It is not intended to be like an "AI score estimate".   
 
-The function this provides is a quick way of doing what you would do yourself: eyeballing the territories and adding up the counts.
+The function this provides is a quick way of doing what you would do yourself: eyeballing the territories, deciding which stones may be dead, and adding up the counts.
+
+The "In game score estimator" shows you which stones it thinks might be alive or dead, and which territory it has counted.
 
 It is totally up to you to decide if the totals make sense for the game and how you plan to play.
 
