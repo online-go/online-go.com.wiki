@@ -92,6 +92,10 @@ That message is as much as we will ever say.   You can read above the likely rea
 
 We won't say more because that just helps the cheaters
 
+ - Which game of mine did you detect cheating in?
+
+See above.  For obvious reasons, we do not answer this question: answering that helps cheaters.
+
  - Why was my AI Cheating report rejected, it's obviously AI cheating!
 
 The most common answer to this question is "because you didn't explain why it is obvious to you".
