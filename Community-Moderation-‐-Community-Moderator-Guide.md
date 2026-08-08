@@ -64,6 +64,7 @@ Vote in line with the guidelines to the best of your ability, let the voting tak
  - [Guidelines: Stalling](https://github.com/online-go/online-go.com/wiki/CM-Guideline---Stalling)
  - [Guidelines: Score Cheating](https://github.com/online-go/online-go.com/wiki/CM-Guideline---Score-Cheating)
  - [Guidelines: Escalation](https://github.com/online-go/online-go.com/wiki/CM-Guideline---Escalation)
+ - [Guidelines: The Reports Center(https://github.com/online-go/online-go.com/wiki/Community-Moderation-%E2%80%90-The-Report-Page)
 
 ## What if I don't want to handle a report
 
