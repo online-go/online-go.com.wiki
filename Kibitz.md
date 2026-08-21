@@ -80,8 +80,8 @@ To create one:
 
 The variation is then added to the room chat with the notification that you shared a variation. Others can open it by clicking it from the chat. Likewise, when others post variations in the chat, you can open those. The list of opened variations is in the bottom right of the screen, so you can quickly change between variations posted by you and others. A maximum of 7 variations can be loaded; if you have 7 variations loaded, you need to remove some to make place. You can remove variations by clicking the eye icon next to the variations. 
 
-<img width="2876" height="1463" alt="create-variation1" src="https://github.com/user-attachments/assets/02c2a17d-1293-4ff5-86c6-a106d187f937" />
-<img width="2873" height="1547" alt="create-variation2" src="https://github.com/user-attachments/assets/ac45bb84-b827-4e72-b24f-7b70c6d4410d" />
+<img alt="create-variation1" src="https://github.com/user-attachments/assets/02c2a17d-1293-4ff5-86c6-a106d187f937" />
+<img alt="create-variation2" src="https://github.com/user-attachments/assets/ac45bb84-b827-4e72-b24f-7b70c6d4410d" />
 
 Posting a variation never changes the actual game on the main board.
 
