@@ -26,7 +26,7 @@ You need to be signed in to create a room.
 
 ## Kibitz on desktop
 
-<img width="1920" height="1080" alt="kibitz-desktop-overview-annotated" src="https://github.com/user-attachments/assets/69071162-d507-41ce-be43-bb7a65a08199" />
+<img alt="kibitz-desktop-overview-annotated" src="https://github.com/user-attachments/assets/69071162-d507-41ce-be43-bb7a65a08199" />
 
 On desktop, the Kibitz screen keeps most things visible at the same time:
 
