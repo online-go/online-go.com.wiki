@@ -20,7 +20,7 @@ Games started via the ladder are [correspondence games](https://github.com/onlin
 
 Joining a Ladder
 ================
-Join a ladder by clicking on the "Join" button underneath it. You will start at the bottom of the ladder.
+Join a ladder by viewing its page and clicking on the "Join" button underneath its title on the Ladders page. You will start at the bottom of the ladder.
 
 Who can you challenge in a ladder?
 ==================================
