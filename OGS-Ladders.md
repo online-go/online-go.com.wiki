@@ -28,13 +28,17 @@ Who can you challenge in a ladder?
 Once you have joined, you can challenge another player on the ladder by clicking on their username. You can have at most three outgoing challenges open at once.
 
 You can challenge any player on the ladder who:
-* is one of the 40% of players above your position (e.g. if you are 100th, you could challenge the player in 60th place on the ladder) and
+* is a certain distance above your position (see below) and
 * you are not already challenging and
 * does not have too many other players challenging them (see below) and
 * you haven't had a recent ladder game with (see below) and
 * is not on vacation.
 
 Players you can't challenge appear in grey.
+
+You can challenge a player if they are either:
+* one of the ten players above your position or
+* one of the 40% of players above your position, e.g. if you are in 100th position, you could challenge players up to 60th place.
 
 You cannot challenge someone who is already being challenged by too many other players. The maximum number of incoming challenges a player can have depends on their ladder position:
 * 1st to 5th place: 5 
