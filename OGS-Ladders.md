@@ -16,7 +16,7 @@ Clicking on "Ladders" shows a condensed view of the three ladders (19 x 19, 13 x
 Ladder Games
 ============
 
-Games started via the ladder are [correspondence games](https://github.com/online-go/online-go.com/wiki/Finding-(starting)-a-game#automatch-quick-match-finder) with no handicap stones. They have the usual correspondence time control settings: [[Fischer|Finding-(starting)-a-game#basic-time-controls-explained]] with three-day start time, one-day increment and a maximum of three days. In most other respects, ladder games are like other games: they appear on your home screen, affect your site ranking and each has its own URL.
+Games started via the ladder are [correspondence games](https://github.com/online-go/online-go.com/wiki/Finding-&-Starting-a-Game#automatch-quick-match-finder) with no handicap stones. They have the usual correspondence time control settings: [Fischer](https://github.com/online-go/online-go.com/wiki/Finding-&-Starting-a-Game#basic-time-controls-explained) with three-day start time, one-day increment and a maximum of three days. In most other respects, ladder games are like other games: they appear on your home screen, affect your site ranking and each has its own URL.
 
 Joining a Ladder
 ================
