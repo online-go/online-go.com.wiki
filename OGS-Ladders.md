@@ -28,9 +28,7 @@ Who can you challenge in a ladder?
 Once you have joined, you can challenge another player on the ladder by clicking on their username. You can have at most three outgoing challenges open at once.
 
 You can challenge any player on the ladder who:
-* is higher than you and
-* is no more than 10 positions higher than you and
-* is within 40% of the players above your position (e.g. if you are 100th, you could challenge the player in 60th place on the ladder) and
+* is one of the 40% of players above your position (e.g. if you are 100th, you could challenge the player in 60th place on the ladder) and
 * you are not already challenging and
 * does not have too many other players challenging them (see below) and
 * you haven't had a recent ladder game with (see below) and
@@ -62,6 +60,6 @@ If you want to pause your ladder activities but do not want to withdraw, you can
 Timing-out in a Ladder
 ======================
 
-In a ladder game, when your clock reaches the point when it has only 15 minutes left, "Auto-vacation" automatically puts you in vacation mode. This prevents you timing out and losing the game.
+In most games, including ladder games, when your clock reaches the point when it has only 15 minutes left, "Auto-vacation" automatically puts you in vacation mode. This prevents you timing out and losing the game.
 
 If you turn off vacation mode and subsequently time-out in a ladder game, you will automatically withdraw from the ladder. The same conditions apply as if you had withdrawn from the ladder voluntarily (see above).
