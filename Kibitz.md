@@ -58,37 +58,45 @@ This makes it possible to keep the live game visible while looking at somebody's
 
 ### Creating a room on desktop
 
-![Creating a Kibitz room on desktop](<img width="2394" height="1527" alt="image" src="https://github.com/user-attachments/assets/44948e81-599f-4d83-86a1-05eea6a14078" />)
+<img alt="Creating a Kibitz room on desktop" src="https://github.com/user-attachments/assets/44948e81-599f-4d83-86a1-05eea6a14078" />
 
 Choose **Create room**. This will show you ongoing live-games. You can **select an ongoing game**, or you may paste a **game ID** or **OGS URL** in the top box. After selecting the game, you can choose the room name and description before creating the room. If you want to change the name or description later, you can do so with the gear icon left of the scoreboard.
 
-## Kibitz on mobile
+### Resizable chat pane
 
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/b7edae5b-fdfd-4fc7-879b-6204800912b2" />
+
+The size of the boards and the chat pane is adjustable by clicking and dragging the divider between the board and the chat. 
+
+## Kibitz on mobile
 Kibitz uses a different layout on smaller screens. You can choose to either watch the main game, or look at the variation screen. 
 
-<img width="390" height="844" alt="kibitz-mobile-overview-annotated" src="https://github.com/user-attachments/assets/0faac736-87ab-4184-8a40-c910ebd5fd2e" />
+<img width="390" alt="kibitz-mobile-overview" src="https://github.com/user-attachments/assets/9dfaa692-51f0-4825-aca9-a097a8dcac6a" />
 
-The room's main board takes most of the screen. Tap the **room name** to open the room list and switch rooms.
+<img width="390" alt="kibitz-mobile-overview-annotated" src="https://github.com/user-attachments/assets/0faac736-87ab-4184-8a40-c910ebd5fd2e" />
 
-<< needs image >>
+The room's main board takes most of the screen. The size of the board is adjustable by dragging the handle between the board and the chat.
+Tap the **room name** to open the room list and switch rooms:
+
+<img width="390" alt="Switching rooms on mobile" src="https://github.com/user-attachments/assets/1297c5bb-e550-4c89-9cd6-9b761f5c5a4c" />
 
 Use **Variations** to see lines that other people have shared or to create one yourself.
 
 Unlike desktop, mobile normally shows only **one board at a time**. When you open or create a variation, the variation board replaces the main board on screen. Use **Main board** to return to the room's live game, and **To Variations** to go back to the variation view.
 
-This only changes what *you* are looking at. It does not change the room's main board for anybody else.
-
 ### Creating a room on mobile
 
-![Creating a Kibitz room on mobile](images/kibitz/kibitz-mobile-create-room.png)
+Tapping the **room name** also shows the create room button. The mobile room picker first lets you choose a game and then shows a preview where you can confirm the game and room details.
 
-The mobile room picker first lets you choose a game and then shows a preview where you can confirm the game and room details.
+<img width="400" alt="Create a room step 1" src="https://github.com/user-attachments/assets/9cb7f49c-2d17-45a0-98b2-85e97eba6f84" />
+
+
+<img width="400" alt="Create a room step 2" src="https://github.com/user-attachments/assets/38397b0d-3d5e-4e59-a2c8-573f8ab22ae7" />
+
 
 ## Sharing a variation
 
 Variations let you show other people in the room what you think could happen next.
-
-![Creating and posting a variation on desktop](images/kibitz/kibitz-desktop-variation.png)
 
 To create one:
 
@@ -97,18 +105,21 @@ To create one:
 3. You can give the variation a name if you want.
 4. Select **Post variation**.
 
-The variation is then added to the room chat with the notification that you shared a variation. Others can open it by clicking it from the chat. Likewise, when others post variations in the chat, you can open those. The list of opened variations is in the bottom right of the screen, so you can quickly change between variations posted by you and others. A maximum of 7 variations can be loaded; if you have 7 variations loaded, you need to remove some to make place. You can remove variations by clicking the eye icon next to the variations. 
+The variation is then added to the room chat with the notification that you shared a variation. Others can open it by clicking it from the chat. Likewise, when others post variations in the chat, you can open those. The list of opened variations is in the bottom right of the screen, so you can quickly change between variations posted by you and others. A maximum of 7 variations can be loaded; if you have 7 variations loaded, you need to remove some to make place. You can **remove variations by clicking the eye icon** next to the variations. This removes them only from the short-list, you can add them again by clicking it in chat. 
 
 <img alt="create-variation1" src="https://github.com/user-attachments/assets/02c2a17d-1293-4ff5-86c6-a106d187f937" />
 <img alt="create-variation2" src="https://github.com/user-attachments/assets/ac45bb84-b827-4e72-b24f-7b70c6d4410d" />
 
-Posting a variation never changes the actual game on the main board.
+Posting a variation never changes the actual game on the main board. 
+
+In summary: **everyone** sees the same main game (board on the left on desktop). **Only you** sees the variation board (board on the right on desktop). If you want to share variations, you do so by posting it into chat. 
 
 ### Variations on mobile
 
-<img width="390" height="844" alt="kibitz-mobile-variation" src="https://github.com/user-attachments/assets/6d02ef4c-61e6-48c9-9ac0-132f6cfe66db" />
-
+<img width="390" alt="variations on mobile" src="https://github.com/user-attachments/assets/1685af2e-b0f8-448d-8c88-c8fed701b46b" />
 The same workflow is available on mobile, but the analysis board occupies the main board area while you are working on it. Select **Main board** whenever you want to check the live game again.
+
+It may happen that the main game switches to a next game, while you still have variations of previous games in the short-list. In that case, above the variation, it will show the game it belongs to, as is the case in this screenshot example. 
 
 You need to be signed in to post a variation.
 
@@ -154,7 +165,9 @@ You cannot create or join a Kibitz room for a game that you are currently playin
 Only public games can be used for Kibitz rooms.
 
 ## Help us improve
-Kibitz is a completely new feature. As such, it may not work as you expect, or you may encounter bugs. Please report your opinions and bug finds to the OGS forums or GitHub.
+Kibitz is a completely new feature. It combines Chat, Observe and Game pages, and adds the concept of Kibitz rooms. 
+It may not work as you expect, or you may encounter bugs. Please feel free to ask for advice and give your opinions and bug reports on the OGS forums. Bug reports may also be posted directly to the OGS GitHub.
 
 ## Known limitations
 It is currently not possible to save variations to SGF. 
+Chats are not saved forever.
