@@ -11,7 +11,7 @@ With the introduction of **Kibitz rooms**, OGS adds a place to hang out and watc
 Chatting and sharing variations is already possible in the regular game chat. However, the Kibitz rooms improve on this in three ways:
 - **The owner (creator) of the Kibitz room can change which game is being looked at. The others in the room can just sit and see the new game.** This way, after you are done discussing one game, you can easily move to a next game without having to coordinate with eachother. This makes it much easier to kibitz. It is also especially useful for teachers and for tournament organisers who want to control what their students / followers see.  
 - **The live on-going game and the created variations can be shown side-by-side** (desktop/laptop only). Never lose track of the live game just to explore variations. 
-- **Variations are kept in a _Variation short-list_ for easy navigation**. Imagine 10 people sharing variations in chat. Soon this becomes difficult to track. However, in a Kibitz room, you can add someones variation to your short-list by simply clicking it. You can have up to 7 variations in your short-list. 
+- **Active Variations is your personal shortlist of variations you have opened.** Imagine 10 people sharing variations in chat. Soon this becomes difficult to track. However, in a Kibitz room, you can add someones variation to your Active variations by simply clicking it. You can have up to 7 Active variations. 
 
 The goal is to have a social hangout place to watch and discuss games with a low barrier of entry. 
 
@@ -19,15 +19,14 @@ The goal is to have a social hangout place to watch and discuss games with a low
 A Kibitz room has four main parts:
 
 - **The main board** is the game everyone in the room is watching.
-- **Room chat** is where the people watching together can talk, and share variations.
+- **Room chat and Game chat**. Room chat is where the people watching together can talk, and share variations. **Game chat** shows the chat of the players. This is read-only, you cannot chat with the players. 
 - **Variations** are analysis lines shared by people in the room.
-- **Variation short-list** is the list of variations you clicked in chat for easy access.
+- **Active Variations** is the short-list of variations you clicked in chat for easy access.
 
 Each room keeps its own chat and variations. The game being shown on the main board can also be changed by the room owner without creating a new room. Also a few "OGS preset" rooms exist, which automatically show ongoing games. These are good rooms to get started in. 
 
 In addition each room has additional parts:
 
-- **Game chat** shows the chat of the players. This is read-only, you cannot chat with the players. 
 - **User list** shows who is currently in the room.
 - **Room browser** shows the list of rooms that you can join.
 - **Settings menu** lets room owners change the name and descripton of the room. 
@@ -105,21 +104,21 @@ To create one:
 3. You can give the variation a name if you want.
 4. Select **Post variation**.
 
-The variation is then added to the room chat with the notification that you shared a variation. Others can open it by clicking it from the chat. Likewise, when others post variations in the chat, you can open those. The list of opened variations is in the bottom right of the screen, so you can quickly change between variations posted by you and others. A maximum of 7 variations can be loaded; if you have 7 variations loaded, you need to remove some to make place. You can **remove variations by clicking the eye icon** next to the variations. This removes them only from the short-list, you can add them again by clicking it in chat. 
+The variation is then added to the room chat with the notification that you shared a variation. Others can open it by clicking it from the chat. Likewise, when others post variations in the chat, you can open those. The list of opened variations is in the bottom right of the screen, so you can quickly change between variations posted by you and others. A maximum of 7 variations can be loaded; if you have 7 variations loaded, you need to remove some to make place. You can **remove variations by clicking the eye icon** next to the variations. This removes them only from the Active Variations, you can add them again by clicking it in chat. 
 
 <img alt="create-variation1" src="https://github.com/user-attachments/assets/02c2a17d-1293-4ff5-86c6-a106d187f937" />
 <img alt="create-variation2" src="https://github.com/user-attachments/assets/ac45bb84-b827-4e72-b24f-7b70c6d4410d" />
 
 Posting a variation never changes the actual game on the main board. 
 
-In summary: **everyone** sees the same main game (board on the left on desktop). **Only you** sees the variation board (board on the right on desktop). If you want to share variations, you do so by posting it into chat. 
+In summary: The main board is shared by the room; your analysis view is personal. A variation becomes shared when you post it to Room chat.
 
 ### Variations on mobile
 
 <img width="390" alt="variations on mobile" src="https://github.com/user-attachments/assets/1685af2e-b0f8-448d-8c88-c8fed701b46b" />
 The same workflow is available on mobile, but the analysis board occupies the main board area while you are working on it. Select **Main board** whenever you want to check the live game again.
 
-It may happen that the main game switches to a next game, while you still have variations of previous games in the short-list. In that case, above the variation, it will show the game it belongs to, as is the case in this screenshot example. 
+It may happen that the main game switches to a new game, while you still have variations of previously watched games in the Active Variations. In that case, above the variation, it will show the game it belongs to, as is the case in this screenshot example. 
 
 You need to be signed in to post a variation.
 
@@ -165,8 +164,7 @@ You cannot create or join a Kibitz room for a game that you are currently playin
 Only public games can be used for Kibitz rooms.
 
 ## Help us improve
-Kibitz is a completely new feature. It combines Chat, Observe and Game pages, and adds the concept of Kibitz rooms. 
-It may not work as you expect, or you may encounter bugs. Please feel free to ask for advice and give your opinions and bug reports on the OGS forums. Bug reports may also be posted directly to the OGS GitHub.
+Kibitz is a new feature that brings together observing, chat and shared analysis. We'd love to hear how it works for you. If something feels unclear, you have an idea, or you encounter a bug, please let us know on the OGS forums. Bug reports can also be submitted directly on GitHub.
 
 ## Known limitations
 It is currently not possible to save variations to SGF. 
