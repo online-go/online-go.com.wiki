@@ -1,17 +1,36 @@
 👷‍♀️🛠️
 
 # Kibitz 
-Watch, Discuss and Analyze Games Together
+**Watch, Discuss and Analyze Games Together**
 
-Kibitz is a place to watch an OGS game together with others. Everyone in a Kibitz room follows the same game, while being able to chat and explore possible variations without affecting the game itself.
+_Kibitz verb/noun — To watch a game being played, especially chess or Go, and comment on or discuss the play, usually as a spectator rather than a participant. (Rougly paraphrased from [Merriam Webster: Kibitzer](https://www.merriam-webster.com/dictionary/kibitzer)_)
 
-A Kibitz room has three main parts:
+With the introduction of **Kibitz rooms**, OGS adds a place to hang out and watch a game together with others. A Kibitz room is a chat room with game viewer combined. In addition to chatting, you can create, share and explore variations. You may also host your own Kibitz room.
+
+### The difference with regular in-game chat
+Chatting and sharing variations is already possible in the regular game chat. However, the Kibitz rooms improve on this in three ways:
+- **The owner (creator) of the Kibitz room can change which game is being looked at. The others in the room can just sit and see the new game.** This way, after you are done discussing one game, you can easily move to a next game without having to coordinate with eachother. This makes it much easier to kibitz. It is also especially useful for teachers and for tournament organisers who want to control what their students / followers see.  
+- **The live on-going game and the created variations can be shown side-by-side** (desktop/laptop only). Never lose track of the live game just to explore variations. 
+- **Variations are kept in a _Variation short-list_ for easy navigation**. Imagine 10 people sharing variations in chat. Soon this becomes difficult to track. However, in a Kibitz room, you can add someones variation to your short-list by simply clicking it. You can have up to 7 variations in your short-list. 
+
+The goal is to have a social hangout place to watch and discuss games with a low barrier of entry. 
+
+## Kibitz rooms
+A Kibitz room has four main parts:
 
 - **The main board** is the game everyone in the room is watching.
-- **Room chat** is where the people watching together can talk.
+- **Room chat** is where the people watching together can talk, and share variations.
 - **Variations** are analysis lines shared by people in the room.
+- **Variation short-list** is the list of variations you clicked in chat for easy access.
 
-Each room keeps its own chat and variations. The game being shown on the main board can also be changed by the room owner without creating a new room. Also a few "OGS preset" rooms exist, which automatically show ongoing games. 
+Each room keeps its own chat and variations. The game being shown on the main board can also be changed by the room owner without creating a new room. Also a few "OGS preset" rooms exist, which automatically show ongoing games. These are good rooms to get started in. 
+
+In addition each room has additional parts:
+
+- **Game chat** shows the chat of the players. This is read-only, you cannot chat with the players. 
+- **User list** shows who is currently in the room.
+- **Room browser** shows the list of rooms that you can join.
+- **Settings menu** lets room owners change the name and descripton of the room. 
 
 ## Joining or creating a room
 
@@ -39,9 +58,9 @@ This makes it possible to keep the live game visible while looking at somebody's
 
 ### Creating a room on desktop
 
-![Creating a Kibitz room on desktop](images/kibitz/kibitz-desktop-create-room.png)
+![Creating a Kibitz room on desktop](<img width="2394" height="1527" alt="image" src="https://github.com/user-attachments/assets/44948e81-599f-4d83-86a1-05eea6a14078" />)
 
-Choose **Create room**, then select an ongoing game or paste its game ID or OGS URL. After selecting the game, you can choose the room name and description before creating the room. If you want to change the name or description later, you can do so with the gear icon left of the scoreboard.
+Choose **Create room**. This will show you ongoing live-games. You can **select an ongoing game**, or you may paste a **game ID** or **OGS URL** in the top box. After selecting the game, you can choose the room name and description before creating the room. If you want to change the name or description later, you can do so with the gear icon left of the scoreboard.
 
 ## Kibitz on mobile
 
@@ -133,3 +152,9 @@ Kibitz is for spectators and discussion, not for getting outside help during you
 You cannot create or join a Kibitz room for a game that you are currently playing. Such rooms remain unavailable to the players while their game is live.
 
 Only public games can be used for Kibitz rooms.
+
+## Help us improve
+Kibitz is a completely new feature. As such, it may not work as you expect, or you may encounter bugs. Please report your opinions and bug finds to the OGS forums or GitHub.
+
+## Known limitations
+It is currently not possible to save variations to SGF. 
