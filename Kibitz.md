@@ -71,6 +71,10 @@ It may happen that the main game switches to a new game, while you still have va
 
 The result is that everyone stays anchored to the same live game, while each viewer is free to explore different ideas. When an idea is worth sharing, post the variation to the room and others can open it themselves.
 
+
+***
+
+
 ## How to use Kibitz
 
 ### Joining or creating a room
