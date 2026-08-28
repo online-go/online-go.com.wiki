@@ -16,20 +16,22 @@ Chatting and sharing variations is already possible in the regular game chat. Ho
 The goal is to have a social hangout place to watch and discuss games with a low barrier of entry. 
 
 ## Kibitz rooms
-A Kibitz room has four main parts:
 
-- **The main board** is the game everyone in the room is watching.
-- **Room chat and Game chat** keep the spectators' discussion separate from the actual game's chat.
-- **Variations** are analysis lines shared by people in the room.
-- **Active Variations** is the short list of variations you clicked in chat for easy access.
+On desktop, Kibitz is designed so you can keep the game, discussion and analysis in view at the same time.
+
+<img alt="kibitz-desktop-overview-annotated" src="https://github.com/user-attachments/assets/69071162-d507-41ce-be43-bb7a65a08199" />
+
+The **room browser** on the left lets you move between Kibitz rooms, while the **user list** shows who else is currently watching with you. The main board stays focused on the game the room is following.
+
+Use the **Main board / Variations** switch to make more room for analysis. In Variations mode, the live game remains visible beside your analysis board, so you can explore a line without losing track of what is actually happening in the game.
+
+Variations shared in **Room chat** can be opened into your personal **Active Variations** list. From there you can quickly switch between several ideas, or remove one from your active view with the eye icon. Removing it does not delete the shared variation.
+
+The right-hand side also keeps **Game chat** and **Room chat** separate: Game chat lets you follow what was said in the actual game, while Room chat is the conversation between the kibitzers watching together.
+
+This makes the desktop layout especially useful for group analysis: the live game remains the common reference point, while everyone can independently explore and compare variations.
 
 Each room keeps its own chat and variations. The game being shown on the main board can also be changed by the room owner without creating a new room. Also a few "OGS preset" rooms exist, which automatically show ongoing games. These are good rooms to get started in. 
-
-A room also includes:
-
-- **User list** shows who is currently in the room.
-- **Room browser** shows the list of rooms that you can join.
-- **Settings menu** lets room owners change the name and description of the room. 
 
 ## Game chat and room chat
 
@@ -39,19 +41,6 @@ Kibitz keeps two kinds of conversation separate:
 - **Room chat** is where the people in the Kibitz room talk to each other.
 
 This means kibitzers can discuss the game freely without adding their discussion to the players' game chat.
-
-## Kibitz on desktop
-
-<img alt="kibitz-desktop-overview-annotated" src="https://github.com/user-attachments/assets/69071162-d507-41ce-be43-bb7a65a08199" />
-
-On desktop, the Kibitz screen keeps most things visible at the same time:
-
-1. **Rooms** are listed on the left. Click a room to switch to it.
-2. **The main board** shows the game the room is watching.
-3. **Variations** are shown alongside the main board and can be opened without changing it.
-4. **Chat** contains the conversation around the game.
-
-This makes it possible to keep the live game visible while looking at somebody's variation beside it.
 
 ## Kibitz on mobile
 Kibitz uses a different layout on smaller screens. You can choose to either watch the main game, or look at the variation screen. 
@@ -75,6 +64,7 @@ Variations let you show other people in the room what you think could happen nex
 
 ### Variations on mobile
 <img width="390" alt="variations on mobile" src="https://github.com/user-attachments/assets/1685af2e-b0f8-448d-8c88-c8fed701b46b" />
+
 The same workflow is available on mobile, but the analysis board occupies the main board area while you are working on it. Select **Main board** whenever you want to check the live game again.
 
 It may happen that the main game switches to a new game, while you still have variations of previously watched games in the Active Variations. In that case, above the variation, it will show the game it belongs to, as is the case in this screenshot example. 
@@ -143,7 +133,7 @@ If you want to continue exploring from somebody else's posted variation, select 
 
 <img width="500" alt="image" src="https://github.com/user-attachments/assets/b7edae5b-fdfd-4fc7-879b-6204800912b2" />
 
-The size of the boards and the chat pane is adjustable by clicking and dragging the divider between the board and the chat. 
+The room's main board takes most of the screen. You can **resize the board and chat areas** by dragging the handle between them.
 
 ### Going back to the live position
 
@@ -153,7 +143,7 @@ If new moves are played while you are looking at an earlier position, use **Back
 
 ### Room settings
 
-The room owner can open **Room settings** to manage the room.
+Room owners can open **Room settings** using the gear icon beside the scoreboard.
 
 The owner can edit the room name and description or select **Change live game** to put a different game on the room's main board.
 
