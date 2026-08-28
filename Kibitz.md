@@ -5,15 +5,15 @@
 
 _Kibitz verb/noun — To watch a game being played, especially chess or Go, and comment on or discuss the play, usually as a spectator rather than a participant. (Roughly paraphrased from [Merriam Webster: Kibitzer](https://www.merriam-webster.com/dictionary/kibitzer)_)
 
-With the introduction of **Kibitz rooms**, OGS adds a place to hang out and watch a game together with others. A Kibitz room is a chat room with game viewer combined. In addition to chatting, you can create, share and explore variations. You may also host your own Kibitz room.
+With the introduction of **Kibitz rooms**, OGS adds a place to hang out and watch a game together with others. A room brings the game, conversation and shared analysis into one place: follow the live board, discuss the position with other viewers, and explore or share variations without losing track of the game. You can join an existing room or host one yourself.
 
-### The difference with regular in-game chat
+### Why use Kibitz instead of regular game chat?
 Chatting and sharing variations is already possible in the regular game chat. However, the Kibitz rooms improve on this in three ways:
-- **The owner (creator) of the Kibitz room can change which game is being looked at. The others in the room can just sit and see the new game.** This way, after you are done discussing one game, you can easily move to a next game without having to coordinate with each other. This makes it much easier to kibitz. It is also especially useful for teachers and for tournament organisers who want to control what their students / followers see.  
+- **The room owner can change which game everyone is watching, and everyone else follows automatically.** This way, after you are done discussing one game, you can easily move on to a next game without having to coordinate with each other. This makes it much easier to kibitz. It is also especially useful for teachers and for tournament organisers who want to control what their students / followers see.  
 - **The live ongoing game and the created variations can be shown side-by-side** (desktop/laptop only). Never lose track of the live game just to explore variations. 
 - **Active Variations is your personal shortlist of variations you have opened.** Imagine 10 people sharing variations in chat. Soon this becomes difficult to track. However, in a Kibitz room, you can add someone's variation to your Active Variations by simply clicking it. You can have up to 7 Active Variations. 
 
-The goal is to have a social hangout place to watch and discuss games with a low barrier of entry. 
+The idea is simple: make watching and discussing games together feel as easy as gathering around the same board.
 
 ## Kibitz rooms
 
