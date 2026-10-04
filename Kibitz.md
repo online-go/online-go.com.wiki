@@ -19,7 +19,7 @@ The idea is simple: make watching and discussing games together feel as easy as 
 
 On desktop, Kibitz is designed so you can keep the game, discussion and analysis in view at the same time.
 
-<img alt="kibitz-desktop-overview-annotated" src="https://github.com/user-attachments/assets/69071162-d507-41ce-be43-bb7a65a08199" />
+<img alt="Kibitz on desktop, annotated" src="https://raw.githubusercontent.com/wiki/online-go/online-go.com/images/kibitz/kibitz-desktop-overview-annotated.png" />
 
 The **room browser** on the left lets you move between Kibitz rooms, while the **user list** shows who else is currently watching with you. The main board stays focused on the game the room is following.
 
@@ -45,14 +45,14 @@ This means kibitzers can discuss the game freely without adding their discussion
 ## Kibitz on mobile
 Kibitz uses a different layout on smaller screens. You can choose to either watch the main game, or look at the variation screen. 
 
-<img width="390" alt="kibitz-mobile-overview" src="https://github.com/user-attachments/assets/9dfaa692-51f0-4825-aca9-a097a8dcac6a" />
+<img width="390" alt="Kibitz on mobile" src="https://raw.githubusercontent.com/wiki/online-go/online-go.com/images/kibitz/kibitz-mobile-overview.png" />
 
-<img width="390" alt="kibitz-mobile-overview-annotated" src="https://github.com/user-attachments/assets/0faac736-87ab-4184-8a40-c910ebd5fd2e" />
+<img width="390" alt="Kibitz on mobile, annotated" src="https://raw.githubusercontent.com/wiki/online-go/online-go.com/images/kibitz/kibitz-mobile-overview-annotated.png" />
 
 The room's main board takes most of the screen. The size of the board is adjustable by dragging the handle between the board and the chat.
 Tap the **room name** to open the room list and switch rooms:
 
-<img width="390" alt="Switching rooms on mobile" src="https://github.com/user-attachments/assets/1297c5bb-e550-4c89-9cd6-9b761f5c5a4c" />
+<img width="390" alt="Switching rooms on mobile" src="https://raw.githubusercontent.com/wiki/online-go/online-go.com/images/kibitz/kibitz-mobile-rooms.png" />
 
 Use **Variations** to see lines that other people have shared or to create one yourself.
 
@@ -63,7 +63,7 @@ Unlike desktop, mobile normally shows only **one board at a time**. When you ope
 Variations let you show other people in the room what you think could happen next. Variations are shared through Room chat. Clicking somebody’s variation opens it in your personal analysis view and adds it to Active Variations, so you can easily switch between several ideas. On desktop you can compare a variation with the live game side by side; on mobile you switch between the main board and variation view.
 
 ### Variations on mobile
-<img width="390" alt="variations on mobile" src="https://github.com/user-attachments/assets/1685af2e-b0f8-448d-8c88-c8fed701b46b" />
+<img width="390" alt="Variations on mobile" src="https://raw.githubusercontent.com/wiki/online-go/online-go.com/images/kibitz/kibitz-mobile-variations.png" />
 
 The same workflow is available on mobile, but the analysis board occupies the main board area while you are working on it. Select **Main board** whenever you want to check the live game again.
 
@@ -90,7 +90,7 @@ You need to be signed in to create a room.
 
 ### Creating a room on desktop
 
-<img alt="Creating a Kibitz room on desktop" src="https://github.com/user-attachments/assets/44948e81-599f-4d83-86a1-05eea6a14078" />
+<img alt="Creating a Kibitz room on desktop" src="https://raw.githubusercontent.com/wiki/online-go/online-go.com/images/kibitz/kibitz-create-room-desktop.png" />
 
 Choose **Create room**. This will show you ongoing live games. You can **select an ongoing game**, or you may paste a **game ID** or **OGS URL** in the top box. After selecting the game, you can choose the room name and description before creating the room. If you want to change the name or description later, you can do so with the gear icon left of the scoreboard.
 
@@ -98,10 +98,10 @@ Choose **Create room**. This will show you ongoing live games. You can **select 
 
 Tapping the **room name** also shows the create room button. The mobile room picker first lets you choose a game and then shows a preview where you can confirm the game and room details.
 
-<img width="400" alt="Create a room step 1" src="https://github.com/user-attachments/assets/9cb7f49c-2d17-45a0-98b2-85e97eba6f84" />
+<img width="390" alt="Create a room on mobile, step 1" src="https://raw.githubusercontent.com/wiki/online-go/online-go.com/images/kibitz/kibitz-mobile-create-room-1.png" />
 
 
-<img width="400" alt="Create a room step 2" src="https://github.com/user-attachments/assets/38397b0d-3d5e-4e59-a2c8-573f8ab22ae7" />
+<img width="390" alt="Create a room on mobile, step 2" src="https://raw.githubusercontent.com/wiki/online-go/online-go.com/images/kibitz/kibitz-mobile-create-room-2.png" />
 
 ### Creating and posting a variation
 To create one:
@@ -115,8 +115,8 @@ The variation is then added to the room chat with the notification that you shar
 
 You can have up to 7 Active Variations. Click the eye icon to remove one from your active view; this does not delete the posted variation, and you can open it again from Room chat.
 
-<img alt="create-variation1" src="https://github.com/user-attachments/assets/02c2a17d-1293-4ff5-86c6-a106d187f937" />
-<img alt="create-variation2" src="https://github.com/user-attachments/assets/ac45bb84-b827-4e72-b24f-7b70c6d4410d" />
+<img alt="Creating a variation" src="https://raw.githubusercontent.com/wiki/online-go/online-go.com/images/kibitz/kibitz-create-variation-1.png" />
+<img alt="Viewing a posted variation" src="https://raw.githubusercontent.com/wiki/online-go/online-go.com/images/kibitz/kibitz-create-variation-2.png" />
 
 Posting a variation never changes the actual game on the main board. 
 You need to be signed in to post a variation.
@@ -135,7 +135,7 @@ If you want to continue exploring from somebody else's posted variation, select 
 
 ### Resizable chat pane
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/b7edae5b-fdfd-4fc7-879b-6204800912b2" />
+<img width="390" alt="Resize handle between the board and the chat" src="https://raw.githubusercontent.com/wiki/online-go/online-go.com/images/kibitz/kibitz-resize-handle.png" />
 
 The room's main board takes most of the screen. You can **resize the board and chat areas** by dragging the handle between them.
 
