@@ -31,7 +31,39 @@ The right-hand side also keeps **Game chat** and **Kibitz chat** separate: Game 
 
 This makes the desktop layout especially useful for group analysis: the live game remains the common reference point, while everyone can independently explore and compare variations.
 
-Each room keeps its own chat and variations. The game being shown on the main board can also be changed by the room owner without creating a new room. Also a few "OGS preset" rooms exist, which automatically show ongoing games. These are good rooms to get started in. 
+Each room keeps its own chat and variations. The game being shown on the main board can also be changed by the room owner without creating a new room. A few **preset rooms**, run by OGS, choose their game automatically. These are good rooms to get started in; see [Preset rooms](#preset-rooms) below.
+
+## Preset rooms
+
+A preset room is a Kibitz room that OGS runs itself. Nobody owns it, and it always shows a live game that OGS has picked automatically, so there is always something to watch and people to talk to. Preset rooms are listed under **Preset rooms** at the top of the room list.
+
+Because OGS chooses the game, nobody can change it, and there is no owner to ask. If you want to keep discussing a game after the room has moved on, or to watch a different game with the same people, create your own room from that game.
+
+### When the game changes
+
+A game stays on the board until it ends, even once it is past the point where the room would have picked it. When it ends, the result is posted in Kibitz chat, and the room keeps showing the finished game for a couple of minutes so the discussion can finish. The room then announces the next game in Kibitz chat and shows a **Next game in** countdown above the board. After about 20 seconds the new game appears. Variations you had open for the old game stay in your Variations list under the heading "Previous game".
+
+If the next game ends before the countdown finishes, the change is cancelled and the room picks again.
+
+### What every preset room looks for
+
+All preset rooms pick from the same pool of games:
+
+- public 19×19 games between two people (no bot games);
+- games slow enough to talk about: roughly the pace of a **Live** automatch game or slower. Blitz and rapid games are not picked;
+- games in the opening or early middle game, so there is plenty left to discuss, but past the first moves, so the players have committed to it.
+
+A game is shown in at most one preset room. The rooms pick in the order listed below, so a game already on another preset room's board is skipped.
+
+### The individual rooms
+
+| Room | How it chooses its game |
+|---|---|
+| **High-ranked game** | The strongest eligible game on the site. |
+| **Mid-ranked game** | The strongest eligible game where both players are kyu-ranked (below 1 dan). |
+| **English chat game** | The strongest eligible game where one of the players has been in the English chat room within the last hour. If no such game is being played, it shows the strongest eligible game not already in another preset room. This room also appears as a card at the bottom of the people list in the English chat room. |
+
+The High-ranked room picks first and then keeps its game until it ends. So it is a room where there is always a strong game, not necessarily the strongest game on the site at that moment. Another room may well be showing a stronger one.
 
 ## Game chat and Kibitz chat
 
@@ -86,7 +118,7 @@ The result is that everyone stays anchored to the same live game, while each vie
 
 ### Joining or creating a room
 
-When you open Kibitz, you can enter one of OGS Preset rooms, existing rooms made by others, or create your own.
+When you open Kibitz, you can enter one of the [preset rooms](#preset-rooms), existing rooms made by others, or create your own.
 
 If somebody has already created a Kibitz room for that game, you can simply join the existing room instead.
 We recommend you start in one of the existing rooms. 
