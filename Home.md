@@ -41,9 +41,10 @@ Below you should find answers to pretty much any question about using OGS servic
 
 
 ### [Chatting & Getting Involved in the Community](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community)
-* [Chat Room](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#chat-room)
+* [Chat Room](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#chat-room
 * [Personal Messages](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#personal-messages)
 * [Forums](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#forums)
+* [Kibitz](https://github.com/online-go/online-go.com/wiki/Kibitz)
 * [Solving Problems / Contacting Moderators](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#chat-related-problems)
 * [Groups and Being a Part of Them](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#being-a-part-of-a-group)
 * [Translation - contributing to community translation of OGS](https://github.com/online-go/online-go.com/wiki/Chatting-&-Getting-Involved-in-the-Community#translation)
